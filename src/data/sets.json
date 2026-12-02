@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.1.0",
  "sets": [
   {
    "id": "t1",
@@ -4347,6 +4347,917 @@
      ],
      "correct": 3,
      "explanation": "3 pojedyncze, 2 podwójne i 1 potrójny."
+    }
+   ]
+  },
+  {
+   "id": "mat1",
+   "name": "Matematyka 1",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "mat1.q1",
+     "points": 10,
+     "area": "mat",
+     "text": "37 + 25 = ?",
+     "options": [
+      "52",
+      "62",
+      "63",
+      "72"
+     ],
+     "correct": 1,
+     "explanation": "30 + 20 = 50, a 7 + 5 = 12. Razem 50 + 12 = 62."
+    },
+    {
+     "id": "mat1.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "81 − 46 = ?",
+     "options": [
+      "25",
+      "35",
+      "37",
+      "45"
+     ],
+     "correct": 1,
+     "explanation": "81 − 40 = 41, a 41 − 6 = 35."
+    },
+    {
+     "id": "mat1.q3",
+     "points": 10,
+     "area": "mat",
+     "text": "7 × 8 = ?",
+     "options": [
+      "48",
+      "54",
+      "56",
+      "63"
+     ],
+     "correct": 2,
+     "explanation": "7 × 8 = 56. Pomaga rymowanka: 5, 6, 7, 8 – czyli 56 = 7 × 8."
+    },
+    {
+     "id": "mat1.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "42 : 6 = ?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "correct": 1,
+     "explanation": "6 × 7 = 42, więc 42 : 6 = 7."
+    },
+    {
+     "id": "mat1.q5",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile centymetrów ma 1 metr?",
+     "options": [
+      "10",
+      "60",
+      "100",
+      "1000"
+     ],
+     "correct": 2,
+     "explanation": "1 m = 100 cm. 1000 to liczba metrów w kilometrze."
+    },
+    {
+     "id": "mat1.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Która liczba jest największa?",
+     "options": [
+      "94",
+      "409",
+      "449",
+      "490"
+     ],
+     "correct": 3,
+     "explanation": "Najpierw porównujemy setki: 4 setki mają 409, 449 i 490. Potem dziesiątki: 9 dziesiątek ma tylko 490."
+    },
+    {
+     "id": "mat1.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Połowa z 50 to:",
+     "options": [
+      "20",
+      "25",
+      "30",
+      "50"
+     ],
+     "correct": 1,
+     "explanation": "Połowa to podzielenie na 2 równe części: 50 : 2 = 25."
+    },
+    {
+     "id": "mat1.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "Ania ma 4 paczki po 6 naklejek. Ile ma naklejek razem?",
+     "options": [
+      "10",
+      "20",
+      "24",
+      "28"
+     ],
+     "correct": 2,
+     "explanation": "4 razy po 6 to 4 × 6 = 24. 10 wyszłoby, gdyby dodać 4 + 6."
+    },
+    {
+     "id": "mat1.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "Jaką liczbę zapisano cyframi rzymskimi: XIV?",
+     "options": [
+      "6",
+      "14",
+      "16",
+      "19"
+     ],
+     "correct": 1,
+     "explanation": "X = 10, a IV = 4 (jedynka przed piątką oznacza odejmowanie). 10 + 4 = 14."
+    },
+    {
+     "id": "mat1.q10",
+     "points": 15,
+     "area": "mat",
+     "text": "Bilet kosztuje 3 zł 50 gr. Ile zapłacisz za 2 bilety?",
+     "options": [
+      "7 zł",
+      "6 zł",
+      "6 zł 50 gr",
+      "7 zł 50 gr"
+     ],
+     "correct": 0,
+     "explanation": "3 zł + 3 zł = 6 zł, a 50 gr + 50 gr = 1 zł. Razem 7 zł."
+    },
+    {
+     "id": "mat1.q11",
+     "points": 15,
+     "area": "mat",
+     "text": "Ile wynosi obwód kwadratu o boku 5 cm?",
+     "options": [
+      "10 cm",
+      "15 cm",
+      "20 cm",
+      "25 cm"
+     ],
+     "correct": 2,
+     "explanation": "Kwadrat ma 4 równe boki: 4 × 5 cm = 20 cm. 25 to pole, a nie obwód."
+    },
+    {
+     "id": "mat1.q12",
+     "points": 15,
+     "area": "mat",
+     "text": "Film zaczął się o 16:45 i trwał 1 godzinę i 30 minut. O której się skończył?",
+     "options": [
+      "17:15",
+      "18:15",
+      "18:00",
+      "18:45"
+     ],
+     "correct": 1,
+     "explanation": "16:45 + 1 godzina = 17:45. 17:45 + 15 minut = 18:00, i jeszcze 15 minut to 18:15."
+    },
+    {
+     "id": "mat1.q13",
+     "points": 15,
+     "area": "mat",
+     "text": "Kilogram jabłek kosztuje 4 zł. Ile kosztują 3 i pół kilograma jabłek?",
+     "options": [
+      "12 zł",
+      "13 zł",
+      "14 zł",
+      "16 zł"
+     ],
+     "correct": 2,
+     "explanation": "3 kg to 3 × 4 zł = 12 zł. Pół kilograma to połowa z 4 zł, czyli 2 zł. Razem 14 zł."
+    },
+    {
+     "id": "mat1.q14",
+     "points": 15,
+     "area": "mat",
+     "text": "Jaką liczbę trzeba wpisać w okienko: □ − 18 = 27?",
+     "options": [
+      "9",
+      "35",
+      "45",
+      "55"
+     ],
+     "correct": 2,
+     "explanation": "Liczbę w okienku sprawdzamy dodawaniem: 27 + 18 = 45. Sprawdź: 45 − 18 = 27."
+    },
+    {
+     "id": "mat1.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Wzdłuż płotu długiego na 20 m wbito słupki co 4 m, także na obu końcach. Ile jest słupków?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 2,
+     "explanation": "Odstępów jest 20 : 4 = 5, a słupków zawsze o jeden więcej niż odstępów: 6.",
+     "picture": {
+      "t": "gaps",
+      "n": 6,
+      "d": "4 m"
+     }
+    },
+    {
+     "id": "mat1.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "W zagrodzie są kury i króliki. Razem mają 5 głów i 14 nóg. Ile jest królików?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 1,
+     "explanation": "Gdyby było 5 kur, nóg byłoby 10. Brakuje 4 nóg, a każdy królik ma o 2 nogi więcej niż kura. 4 : 2 = 2 króliki (i 3 kury: 6 + 8 = 14)."
+    },
+    {
+     "id": "mat1.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Suma trzech kolejnych liczb wynosi 33. Jaka jest największa z nich?",
+     "options": [
+      "10",
+      "11",
+      "12",
+      "13"
+     ],
+     "correct": 2,
+     "explanation": "Środkowa liczba to 33 : 3 = 11. Liczby to 10, 11 i 12, a największa jest 12."
+    },
+    {
+     "id": "mat1.q18",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile jest liczb dwucyfrowych, których suma cyfr wynosi 5?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "9"
+     ],
+     "correct": 1,
+     "explanation": "To liczby 14, 23, 32, 41 i 50. Pamiętaj o 50 – zero też jest cyfrą!"
+    },
+    {
+     "id": "mat1.q19",
+     "points": 20,
+     "area": "mat",
+     "text": "Tata jest 4 razy starszy od Kuby. Razem mają 40 lat. Ile lat ma Kuba?",
+     "options": [
+      "6",
+      "8",
+      "10",
+      "32"
+     ],
+     "correct": 1,
+     "explanation": "Kuba to 1 część, tata 4 części – razem 5 równych części. 40 : 5 = 8. Tata ma 32 lata."
+    },
+    {
+     "id": "mat1.q20",
+     "points": 20,
+     "area": "mat",
+     "text": "Prostokąt ma obwód 18 cm. Jeden jego bok ma 6 cm. Ile ma drugi bok?",
+     "options": [
+      "3 cm",
+      "6 cm",
+      "9 cm",
+      "12 cm"
+     ],
+     "correct": 0,
+     "explanation": "Połowa obwodu to dwa różne boki: 18 : 2 = 9 cm. 9 − 6 = 3 cm."
+    },
+    {
+     "id": "mat1.q21",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile wszystkich kwadratów widać w kwadracie podzielonym na 9 kratek (3 na 3)?",
+     "options": [
+      "9",
+      "10",
+      "13",
+      "14"
+     ],
+     "correct": 3,
+     "explanation": "Jest 9 małych kratek, 4 kwadraty 2 na 2 i 1 duży kwadrat 3 na 3. 9 + 4 + 1 = 14."
+    }
+   ]
+  },
+  {
+   "id": "mat2",
+   "name": "Matematyka 2",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "mat2.q1",
+     "points": 10,
+     "area": "mat",
+     "text": "56 + 38 = ?",
+     "options": [
+      "84",
+      "92",
+      "94",
+      "96"
+     ],
+     "correct": 2,
+     "explanation": "56 + 40 = 96, ale dodaliśmy o 2 za dużo: 96 − 2 = 94."
+    },
+    {
+     "id": "mat2.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "100 − 37 = ?",
+     "options": [
+      "53",
+      "63",
+      "67",
+      "73"
+     ],
+     "correct": 1,
+     "explanation": "100 − 30 = 70, a 70 − 7 = 63. Sprawdź: 63 + 37 = 100."
+    },
+    {
+     "id": "mat2.q3",
+     "points": 10,
+     "area": "mat",
+     "text": "9 × 6 = ?",
+     "options": [
+      "45",
+      "54",
+      "56",
+      "63"
+     ],
+     "correct": 1,
+     "explanation": "9 × 6 to 10 × 6 − 6 = 60 − 6 = 54."
+    },
+    {
+     "id": "mat2.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "36 : 4 = ?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "12"
+     ],
+     "correct": 2,
+     "explanation": "4 × 9 = 36, więc 36 : 4 = 9."
+    },
+    {
+     "id": "mat2.q5",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile minut trwa pół godziny?",
+     "options": [
+      "15",
+      "30",
+      "50",
+      "60"
+     ],
+     "correct": 1,
+     "explanation": "Godzina ma 60 minut, a połowa z 60 to 30. 15 minut to kwadrans."
+    },
+    {
+     "id": "mat2.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Jaka liczba jest o 10 większa od 95?",
+     "options": [
+      "85",
+      "96",
+      "105",
+      "115"
+     ],
+     "correct": 2,
+     "explanation": "95 + 10 = 105. 96 jest większa tylko o 1, a 85 jest mniejsza o 10."
+    },
+    {
+     "id": "mat2.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile groszy to 1 złoty?",
+     "options": [
+      "10 gr",
+      "50 gr",
+      "100 gr",
+      "1000 gr"
+     ],
+     "correct": 2,
+     "explanation": "1 zł = 100 gr, tak jak 1 m = 100 cm."
+    },
+    {
+     "id": "mat2.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "W klasie jest 28 uczniów. Ustawili się w pary. Ile jest par?",
+     "options": [
+      "7",
+      "12",
+      "14",
+      "56"
+     ],
+     "correct": 2,
+     "explanation": "Para to 2 osoby: 28 : 2 = 14 par."
+    },
+    {
+     "id": "mat2.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "Ile dni mają razem lipiec i sierpień?",
+     "options": [
+      "60",
+      "61",
+      "62",
+      "63"
+     ],
+     "correct": 2,
+     "explanation": "Lipiec i sierpień mają po 31 dni: 31 + 31 = 62. To jedyne dwa sąsiednie miesiące po 31 dni."
+    },
+    {
+     "id": "mat2.q10",
+     "points": 15,
+     "area": "mat",
+     "text": "Ola miała 15 zł. Kupiła 3 zeszyty po 4 zł. Ile pieniędzy jej zostało?",
+     "options": [
+      "3 zł",
+      "4 zł",
+      "7 zł",
+      "12 zł"
+     ],
+     "correct": 0,
+     "explanation": "Zeszyty kosztowały 3 × 4 zł = 12 zł. 15 zł − 12 zł = 3 zł."
+    },
+    {
+     "id": "mat2.q11",
+     "points": 15,
+     "area": "mat",
+     "text": "Ile gramów to pół kilograma?",
+     "options": [
+      "50 g",
+      "100 g",
+      "500 g",
+      "1000 g"
+     ],
+     "correct": 2,
+     "explanation": "1 kg = 1000 g, więc pół kilograma to 1000 : 2 = 500 g."
+    },
+    {
+     "id": "mat2.q12",
+     "points": 15,
+     "area": "mat",
+     "text": "Który wynik jest największy?",
+     "options": [
+      "3 × 9",
+      "4 × 8",
+      "5 × 6",
+      "7 × 4"
+     ],
+     "correct": 1,
+     "explanation": "Policz każdy: 3 × 9 = 27, 5 × 6 = 30, 7 × 4 = 28, 4 × 8 = 32. Największy jest 32."
+    },
+    {
+     "id": "mat2.q13",
+     "points": 15,
+     "area": "mat",
+     "text": "Jaką liczbę trzeba wpisać w okienko: 6 × □ = 42?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "36"
+     ],
+     "correct": 1,
+     "explanation": "Szukamy liczby, która razy 6 daje 42: 6 × 7 = 42."
+    },
+    {
+     "id": "mat2.q14",
+     "points": 15,
+     "area": "mat",
+     "text": "Trójkąt ma boki 4 cm, 5 cm i 6 cm. Ile wynosi jego obwód?",
+     "options": [
+      "11 cm",
+      "14 cm",
+      "15 cm",
+      "20 cm"
+     ],
+     "correct": 2,
+     "explanation": "Obwód to suma długości wszystkich boków: 4 + 5 + 6 = 15 cm."
+    },
+    {
+     "id": "mat2.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Pociąg odjechał o 9:40 i jechał 2 godziny i 35 minut. O której przyjechał?",
+     "options": [
+      "11:15",
+      "12:05",
+      "12:15",
+      "12:25"
+     ],
+     "correct": 2,
+     "explanation": "9:40 + 2 godziny = 11:40. 11:40 + 20 minut = 12:00, i jeszcze 15 minut to 12:15."
+    },
+    {
+     "id": "mat2.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "W poniedziałek Zosia przeczytała 12 stron, a każdego następnego dnia o 3 strony więcej. Ile stron przeczytała w czwartek?",
+     "options": [
+      "15",
+      "18",
+      "21",
+      "24"
+     ],
+     "correct": 2,
+     "explanation": "Poniedziałek 12, wtorek 15, środa 18, czwartek 21."
+    },
+    {
+     "id": "mat2.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Trzy jednakowe jabłka ważą tyle co jeden melon. Melon waży 600 g. Ile waży jedno jabłko?",
+     "options": [
+      "100 g",
+      "200 g",
+      "300 g",
+      "1800 g"
+     ],
+     "correct": 1,
+     "explanation": "600 g dzielimy na 3 równe części: 600 : 3 = 200 g."
+    },
+    {
+     "id": "mat2.q18",
+     "points": 20,
+     "area": "mat",
+     "text": "Pomyślałem liczbę. Pomnożyłem ją przez 3 i dodałem 5. Wyszło 32. Jaką liczbę pomyślałem?",
+     "options": [
+      "7",
+      "9",
+      "11",
+      "27"
+     ],
+     "correct": 1,
+     "explanation": "Liczymy od końca: 32 − 5 = 27, a 27 : 3 = 9. Sprawdź: 9 × 3 + 5 = 32."
+    },
+    {
+     "id": "mat2.q19",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile jest liczb parzystych większych od 11 i mniejszych od 31?",
+     "options": [
+      "9",
+      "10",
+      "11",
+      "20"
+     ],
+     "correct": 1,
+     "explanation": "To liczby 12, 14, 16, 18, 20, 22, 24, 26, 28, 30 – razem 10."
+    },
+    {
+     "id": "mat2.q20",
+     "points": 20,
+     "area": "mat",
+     "text": "Mama kupiła 2 kg ziemniaków po 3 zł i 3 kg cebuli po 4 zł. Zapłaciła banknotem 50 zł. Ile dostała reszty?",
+     "options": [
+      "18 zł",
+      "28 zł",
+      "32 zł",
+      "38 zł"
+     ],
+     "correct": 2,
+     "explanation": "Ziemniaki: 2 × 3 zł = 6 zł, cebula: 3 × 4 zł = 12 zł. Razem 18 zł. 50 zł − 18 zł = 32 zł."
+    },
+    {
+     "id": "mat2.q21",
+     "points": 20,
+     "area": "mat",
+     "text": "Z parteru na 1. piętro prowadzi 20 schodów. Na każde kolejne piętro też 20. Ile schodów jest z parteru na 4. piętro?",
+     "options": [
+      "60",
+      "80",
+      "100",
+      "120"
+     ],
+     "correct": 1,
+     "explanation": "Z parteru na 4. piętro pokonujemy 4 odcinki schodów: 4 × 20 = 80."
+    }
+   ]
+  },
+  {
+   "id": "mat3",
+   "name": "Matematyka 3",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "mat3.q1",
+     "points": 10,
+     "area": "mat",
+     "text": "125 + 60 = ?",
+     "options": [
+      "165",
+      "175",
+      "185",
+      "195"
+     ],
+     "correct": 2,
+     "explanation": "Dodajemy dziesiątki: 2 dziesiątki + 6 dziesiątek = 8 dziesiątek. 125 + 60 = 185."
+    },
+    {
+     "id": "mat3.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "300 − 120 = ?",
+     "options": [
+      "140",
+      "160",
+      "180",
+      "280"
+     ],
+     "correct": 2,
+     "explanation": "300 − 100 = 200, a 200 − 20 = 180."
+    },
+    {
+     "id": "mat3.q3",
+     "points": 10,
+     "area": "mat",
+     "text": "6 × 7 = ?",
+     "options": [
+      "36",
+      "42",
+      "48",
+      "49"
+     ],
+     "correct": 1,
+     "explanation": "6 × 7 = 42. 36 to 6 × 6, a 49 to 7 × 7."
+    },
+    {
+     "id": "mat3.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "63 : 9 = ?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+     ],
+     "correct": 2,
+     "explanation": "9 × 7 = 63, więc 63 : 9 = 7."
+    },
+    {
+     "id": "mat3.q5",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile minut to kwadrans?",
+     "options": [
+      "10 minut",
+      "15 minut",
+      "25 minut",
+      "30 minut"
+     ],
+     "correct": 1,
+     "explanation": "Kwadrans to ćwierć godziny: 60 : 4 = 15 minut."
+    },
+    {
+     "id": "mat3.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Jak zapisać cyframi liczbę „dwieście cztery”?",
+     "options": [
+      "24",
+      "42",
+      "204",
+      "240"
+     ],
+     "correct": 2,
+     "explanation": "Dwieście to 2 setki, dziesiątek nie ma (0), cztery to 4 jedności: 204."
+    },
+    {
+     "id": "mat3.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile boków ma sześciokąt?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 3,
+     "explanation": "Nazwa mówi wszystko: sześciokąt ma 6 kątów i 6 boków."
+    },
+    {
+     "id": "mat3.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "35 cukierków rozdzielono po równo między 5 dzieci. Ile dostało każde dziecko?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "35 : 5 = 7, bo 5 × 7 = 35."
+    },
+    {
+     "id": "mat3.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "Ile centymetrów to 3 m 20 cm?",
+     "options": [
+      "32 cm",
+      "302 cm",
+      "320 cm",
+      "3200 cm"
+     ],
+     "correct": 2,
+     "explanation": "3 m = 300 cm. 300 cm + 20 cm = 320 cm."
+    },
+    {
+     "id": "mat3.q10",
+     "points": 15,
+     "area": "mat",
+     "text": "W liczbie 583 cyfra 8 oznacza:",
+     "options": [
+      "8 jedności",
+      "8 setek",
+      "80 setek",
+      "8 dziesiątek"
+     ],
+     "correct": 3,
+     "explanation": "W liczbie 583: 5 to setki, 8 to dziesiątki, 3 to jedności."
+    },
+    {
+     "id": "mat3.q11",
+     "points": 15,
+     "area": "mat",
+     "text": "W wazonie jest 5 róż i 3 razy więcej tulipanów. Ile kwiatów jest w wazonie?",
+     "options": [
+      "8",
+      "15",
+      "18",
+      "20"
+     ],
+     "correct": 3,
+     "explanation": "Tulipanów jest 3 × 5 = 15. Razem z różami: 15 + 5 = 20."
+    },
+    {
+     "id": "mat3.q12",
+     "points": 15,
+     "area": "mat",
+     "text": "Dziś jest 28 lutego, a rok nie jest przestępny. Jaka data będzie za 3 dni?",
+     "options": [
+      "1 marca",
+      "2 marca",
+      "3 marca",
+      "4 marca"
+     ],
+     "correct": 2,
+     "explanation": "W takim roku luty ma 28 dni. Za 1 dzień jest 1 marca, za 2 dni – 2 marca, za 3 dni – 3 marca."
+    },
+    {
+     "id": "mat3.q13",
+     "points": 15,
+     "area": "mat",
+     "text": "W butelce był 1 litr soku. Nalano z niej 4 szklanki po 200 ml. Ile soku zostało?",
+     "options": [
+      "100 ml",
+      "200 ml",
+      "400 ml",
+      "800 ml"
+     ],
+     "correct": 1,
+     "explanation": "1 litr = 1000 ml. Nalano 4 × 200 ml = 800 ml. 1000 − 800 = 200 ml."
+    },
+    {
+     "id": "mat3.q14",
+     "points": 15,
+     "area": "mat",
+     "text": "Jaką liczbę zapisano cyframi rzymskimi: XIX?",
+     "options": [
+      "9",
+      "11",
+      "19",
+      "21"
+     ],
+     "correct": 2,
+     "explanation": "X = 10, a IX = 9 (jedynka przed dziesiątką oznacza odejmowanie). 10 + 9 = 19."
+    },
+    {
+     "id": "mat3.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile jest liczb trzycyfrowych zapisanych tylko cyframi 1 i 2 (np. 112)?",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "9"
+     ],
+     "correct": 2,
+     "explanation": "To 111, 112, 121, 122, 211, 212, 221, 222. Na każdym z 3 miejsc są 2 możliwości: 2 × 2 × 2 = 8."
+    },
+    {
+     "id": "mat3.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "Ania i Bartek mają razem 30 zł. Ania ma o 6 zł więcej niż Bartek. Ile ma Bartek?",
+     "options": [
+      "12 zł",
+      "15 zł",
+      "18 zł",
+      "24 zł"
+     ],
+     "correct": 0,
+     "explanation": "Odejmijmy nadwyżkę Ani: 30 − 6 = 24. Teraz po równo: 24 : 2 = 12 zł ma Bartek, a Ania 18 zł."
+    },
+    {
+     "id": "mat3.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile razy w ciągu doby wskazówka minutowa pokazuje na 12?",
+     "options": [
+      "2",
+      "12",
+      "24",
+      "48"
+     ],
+     "correct": 2,
+     "explanation": "Wskazówka minutowa pokazuje na 12 o każdej pełnej godzinie, a doba ma 24 godziny."
+    },
+    {
+     "id": "mat3.q18",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile małych kostek potrzeba, żeby zbudować dużą kostkę 3 na 3 na 3?",
+     "options": [
+      "9",
+      "18",
+      "27",
+      "36"
+     ],
+     "correct": 2,
+     "explanation": "Jedna warstwa to 3 × 3 = 9 kostek, a warstwy są 3: 3 × 9 = 27."
+    },
+    {
+     "id": "mat3.q19",
+     "points": 20,
+     "area": "mat",
+     "text": "Na parkingu stoi 8 pojazdów: samochody i rowery. Razem mają 22 koła. Ile jest samochodów?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 0,
+     "explanation": "Gdyby wszystkie były rowerami, kół byłoby 16. Brakuje 6 kół, a samochód ma o 2 koła więcej niż rower: 6 : 2 = 3 samochody (12 kół + 5 rowerów po 2 = 22)."
+    },
+    {
+     "id": "mat3.q20",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile razy napisano cyfrę 4, numerując strony od 1 do 50?",
+     "options": [
+      "5",
+      "14",
+      "15",
+      "16"
+     ],
+     "correct": 2,
+     "explanation": "Jedności: 4, 14, 24, 34, 44 – to 5 razy. Dziesiątki: 40, 41, …, 49 – to 10 razy. Razem 15 (w 44 czwórka jest dwa razy)."
+    },
+    {
+     "id": "mat3.q21",
+     "points": 20,
+     "area": "mat",
+     "text": "Ile wynosi suma 1 + 2 + 3 + … + 10?",
+     "options": [
+      "45",
+      "50",
+      "55",
+      "100"
+     ],
+     "correct": 2,
+     "explanation": "Łączymy w pary: 1 + 10, 2 + 9, 3 + 8, 4 + 7, 5 + 6 – to 5 par po 11. 5 × 11 = 55."
     }
    ]
   },

@@ -1,10 +1,10 @@
 # Testy próbne – Orzeł Edukacji Wczesnoszkolnej
 
 Aplikacja do ćwiczeń przed konkursem „Orzeł Edukacji Wczesnoszkolnej”.
-25 testów po 21 zadań (7 × 10 pkt, 7 × 15 pkt, 7 × 20 pkt, maks. 315 pkt):
+28 testów po 21 zadań (7 × 10 pkt, 7 × 15 pkt, 7 × 20 pkt, maks. 315 pkt):
 
 - **Testy ogólne – klasa 2:** Test 1–10 (testy 7–10 mają proporcje tematów zbliżone do oryginału).
-- **Testy tematyczne – klasa 3:** Logika 1–3, Język 1–3, Geografia 1–3, Historia 1–3, Przyroda 1–3.
+- **Testy tematyczne – klasa 3:** Logika 1–3, Matematyka 1–3, Język 1–3, Geografia 1–3, Historia 1–3, Przyroda 1–3.
 
 Funkcje:
 
