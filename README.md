@@ -93,3 +93,5 @@ Zapisywana jest pełna historia podejść, więc w v1.1 można pokazać postęp 
 - Jednorazowa migracja wyników z `localStorage` do Firestore.
 
 Uwaga: GitHub Pages to hosting statyczny – konfiguracja Firebase trafia do publicznego JS. To jest oczekiwane dla web config Firebase; dane chronią reguły Firestore, nie tajność klucza.
+
+:)
