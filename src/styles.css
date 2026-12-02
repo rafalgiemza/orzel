@@ -96,3 +96,25 @@ h1{font-size:clamp(28px,6vw,40px)}
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:grid;place-items:center;padding:16px}
 .modal .card{max-width:420px;text-align:center}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+/* logic comics */
+.comicbtn{display:flex;flex-direction:column;gap:4px;width:100%;margin-top:14px;padding:16px 18px;text-align:left;background:var(--card);color:inherit;font:inherit;border:2px dashed var(--red);border-radius:20px;cursor:pointer}
+.comicbtn:hover{border-style:solid}
+.comicbtn b{font-family:"Baloo 2";font-size:26px;color:var(--red)}.comicbtn span{color:var(--soft);font-size:15px}
+.ctoc{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+.chip{border:2px solid var(--line);background:transparent;color:inherit;border-radius:99px;padding:6px 12px;font:700 14px Nunito,sans-serif;cursor:pointer;text-align:left}
+.chip.cur{background:var(--sel);border-color:var(--sel);color:#fff}
+.ctitle{font-family:"Baloo 2",Nunito,sans-serif;font-size:24px;margin:18px 0 10px;line-height:1.1}
+.comic{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px}
+@media(min-width:600px){.panel:last-child:nth-child(odd){grid-column:1/-1}}
+.panel{position:relative;display:flex;flex-direction:column;gap:10px;justify-content:flex-end;border:3px solid var(--ink);border-radius:14px;padding:26px 10px 10px;background:var(--card)}
+.panel .pn{position:absolute;top:6px;left:8px;font:800 13px Nunito;color:var(--soft)}
+.bubble{position:relative;margin:0;background:light-dark(#fff,#22344f);border:2px solid var(--ink);border-radius:16px;padding:8px 11px;font-size:16px;line-height:1.35}
+.bubble::after{content:"";position:absolute;bottom:-11px;left:22px;border:10px solid transparent;border-top-color:var(--ink);border-bottom:0}
+.panel.tosia .bubble::after{left:auto;right:22px}
+.who{display:flex;align-items:center;gap:8px}.who b{font-family:"Baloo 2";font-size:18px}
+.panel.tosia .who{flex-direction:row-reverse}
+.board{background:#23432f;color:#f4f7ef;border:5px solid #8a5a2b;border-radius:8px;padding:8px 10px;font:700 13px/1.45 ui-monospace,Menlo,Consolas,monospace;white-space:pre;overflow-x:auto}
+.rule{margin:12px 0 0;background:color-mix(in srgb,var(--sun) 35%,transparent);border-left:6px solid var(--sun);border-radius:10px;padding:10px 12px}
+.cdet{border-top:2px dashed var(--line);padding-top:10px}
+.cdet summary{cursor:pointer;font-weight:800;color:var(--sel)}
+.cdet[open] summary{margin-bottom:10px}

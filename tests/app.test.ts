@@ -66,6 +66,28 @@ describe("app (end to end in jsdom)", () => {
     expect($("#atable").textContent).toContain("100%");
   });
 
+  it("opens the logic comic and pages through it", () => {
+    $("#cbtn").click();
+    expect(visible("comics")).toBe(true);
+    expect($$("#cstrip .panel").length).toBeGreaterThanOrEqual(3);
+    const first = $("#ctitle").textContent;
+    $("#cnext").click();
+    expect($("#ctitle").textContent).not.toBe(first);
+    $$("#ctoc .chip")[0].click();
+    expect($("#ctitle").textContent).toBe(first);
+    $("#cback").click();
+    expect(visible("home")).toBe(true);
+  });
+
+  it("adds a comic to the hint after a wrong answer on a logic question", () => {
+    const k = sets.findIndex((s) => s.id === "log1");
+    $$(".tcard")[k].click();
+    const q = sets[k].questions[0];
+    $$(".opt")[(q.correct + 1) % 4].click();
+    expect($("#hint .cdet")).not.toBeNull();
+    expect($$("#hint .panel").length).toBeGreaterThanOrEqual(3);
+  });
+
   it("asks before finishing with unanswered questions", () => {
     $$(".tcard")[0].click();
     $("#dots [data-d=\"20\"]").click();

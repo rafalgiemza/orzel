@@ -10,6 +10,7 @@ Funkcje:
 
 - tryb nauki (podpowiedź od razu po złej odpowiedzi, reguły ortograficzne, „Sprawdź się”, ilustracje) albo tryb konkursowy,
 - wynik z podziałem na progi punktowe i przegląd odpowiedzi,
+- „Komiks z logiki”: 13 historyjek (Orlik i Tosia) o sposobach na zagadki logiczne; pasujący komiks pojawia się też w podpowiedzi po złej odpowiedzi w zadaniu z logiki,
 - analiza wyników w 8 obszarach z przyciskiem „Kopiuj wynik”,
 - zapis wyników w przeglądarce (v1.0: `localStorage`).
 
@@ -45,6 +46,7 @@ src/
   storage/index.ts     # createStorage() – jedyne miejsce wyboru backendu
   ui/app.ts            # widoki i zdarzenia
   ui/pictures.ts       # ilustracje SVG do podpowiedzi
+  ui/comics.ts         # komiksy z logiki i przypisanie ich do pytań (id → komiks)
   types.ts             # typy domenowe
 tests/                 # vitest
 ```
@@ -59,6 +61,8 @@ Zasady:
 - **Nie zmieniaj `id` ani kolejności istniejących pytań** i nie używaj id ponownie dla innej treści – odpowiedzi są zapisywane według pozycji pytania w zestawie. Nowe pytania dodawaj jako nowy zestaw.
 - Po zmianie treści podnieś `version` w `sets.json` (każde podejście zapisuje `contentVersion`).
 - `npm test` sprawdza m.in. 21 pytań na zestaw, 4 unikalne odpowiedzi, poprawny indeks i obszar.
+
+Nowe pytanie z obszaru `log` trzeba przypisać do komiksu w `src/ui/comics.ts` (`byComic`), inaczej `npm test` je zgłosi.
 
 Opcjonalne pola pytania: `words` (ramki z wyrazami), `check` (mini-zadanie „Sprawdź się”), `picture` (`godlo`, `flaga`, `queue`, `gaps`, `cuts`, `pizza`). Zegar oraz paski dni i miesięcy dobierają się automatycznie, gdy prawidłowa odpowiedź to godzina, dzień tygodnia lub miesiąc.
 

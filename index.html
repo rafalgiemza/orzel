@@ -30,11 +30,27 @@
     <h2 class="sect">Testy tematyczne – klasa 3</h2>
     <p class="sub" style="margin:0 0 14px">Poziom konkursowy: trochę trudniej niż w szkole. Też 21 zadań i 315 pkt.</p>
     <div class="grid" id="topics"></div>
+    <button class="comicbtn" id="cbtn"><b>Komiks z logiki</b><span>Orlik i Tosia pokazują, jak rozwiązywać zagadki: ciągi, kolejki, kalendarz, „kto kłamie” i inne.</span></button>
     <div class="card prog">
       <p class="msg" id="donetxt"></p>
       <div class="bar"><i id="donebar"></i></div>
       <button class="btn main" id="abtn">Analiza</button>
     </div>
+  </section>
+
+  <section id="comics" class="hide">
+    <div class="card">
+      <h2 style="font-size:30px">Komiks z logiki</h2>
+      <p class="sub">Każda historyjka pokazuje jeden sposób na zagadki. Wybierz rozdział.</p>
+      <div class="ctoc" id="ctoc"></div>
+      <h3 class="ctitle" id="ctitle"></h3>
+      <div id="cstrip"></div>
+      <div class="nav">
+        <button class="btn" id="cprev">← Poprzedni</button>
+        <button class="btn main" id="cnext">Następny →</button>
+      </div>
+    </div>
+    <p style="margin-top:16px"><button class="btn" id="cback">Wróć do testów</button></p>
   </section>
 
   <section id="analysis" class="hide">

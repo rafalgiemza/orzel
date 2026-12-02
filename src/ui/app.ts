@@ -3,9 +3,10 @@ import { areaStats, bestBySet, correctByTier, latestBySet, resultMessage, scoreA
 import type { StorageProvider } from "../storage";
 import type { Answer, Attempt, Question, QuestionSet, Settings } from "../types";
 import { $, esc, LETTERS } from "./dom";
+import { comicHTML, comicHint, comics } from "./comics";
 import { pictureFor } from "./pictures";
 
-type View = "home" | "quiz" | "result" | "analysis";
+type View = "home" | "quiz" | "result" | "analysis" | "comics";
 
 interface QuizState {
   set: QuestionSet;
@@ -24,6 +25,7 @@ export class App {
   private settings: Settings = { learnMode: true };
   private quiz: QuizState | null = null;
   private onConfirm: (() => void) | null = null;
+  private comicIndex = 0;
 
   constructor(private readonly store: StorageProvider) {}
 
@@ -37,7 +39,7 @@ export class App {
   // ---------- navigation ----------
 
   private show(view: View): void {
-    for (const v of ["home", "quiz", "result", "analysis"] as View[]) $(v).classList.toggle("hide", v !== view);
+    for (const v of ["home", "quiz", "result", "analysis", "comics"] as View[]) $(v).classList.toggle("hide", v !== view);
     window.scrollTo?.(0, 0);
   }
 
@@ -121,7 +123,7 @@ export class App {
           .map((x, k) => `<button class="btn cb" data-c="${k}">${esc(x)}</button>`)
           .join("")}</div><p class="cfb" aria-live="polite"></p></div>`
       : "";
-    return `<p class="t">Prawie! Prawidłowa odpowiedź to ${correct}.</p><p>${esc(q.explanation)}</p>${pictureFor(q)}${check}`;
+    return `<p class="t">Prawie! Prawidłowa odpowiedź to ${correct}.</p><p>${esc(q.explanation)}</p>${pictureFor(q)}${comicHint(q)}${check}`;
   }
 
   private answer(k: number): void {
@@ -184,10 +186,23 @@ export class App {
         const line = ok
           ? `<span class="ok">Dobrze! +${q.points} pkt</span> · ${mine}`
           : `<span class="no">Twoja odpowiedź:</span> ${mine} · <span class="ok">Poprawna:</span> ${LETTERS[q.correct]}) ${esc(q.options[q.correct])}`;
-        return `<li class="${ok ? "y" : "n"}"><div class="h">${k + 1}. ${esc(q.text)}</div><div class="a">${line}</div><div class="e">${esc(q.explanation)}</div>${ok ? "" : pictureFor(q)}</li>`;
+        return `<li class="${ok ? "y" : "n"}"><div class="h">${k + 1}. ${esc(q.text)}</div><div class="a">${line}</div><div class="e">${esc(q.explanation)}</div>${ok ? "" : pictureFor(q) + comicHint(q)}</li>`;
       })
       .join("");
     this.show("result");
+  }
+
+  // ---------- comics ----------
+
+  private comics(index = this.comicIndex): void {
+    this.comicIndex = (index + comics.length) % comics.length;
+    const c = comics[this.comicIndex];
+    $("ctoc").innerHTML = comics
+      .map((x, k) => `<button class="chip${k === this.comicIndex ? " cur" : ""}" data-cj="${k}" aria-pressed="${k === this.comicIndex}">${k + 1}. ${esc(x.title)}</button>`)
+      .join("");
+    $("ctitle").textContent = `${this.comicIndex + 1}. ${c.title}`;
+    $("cstrip").innerHTML = comicHTML(c);
+    this.show("comics");
   }
 
   // ---------- analysis ----------
@@ -304,6 +319,14 @@ export class App {
     $("again").addEventListener("click", () => this.quiz && this.start(this.quiz.set));
     $("home2").addEventListener("click", () => this.home());
     $("abtn").addEventListener("click", () => this.analysis());
+    $("cbtn").addEventListener("click", () => this.comics());
+    $("ctoc").addEventListener("click", (e) => {
+      const b = (e.target as HTMLElement).closest<HTMLElement>("[data-cj]");
+      if (b) this.comics(Number(b.dataset.cj));
+    });
+    $("cprev").addEventListener("click", () => this.comics(this.comicIndex - 1));
+    $("cnext").addEventListener("click", () => this.comics(this.comicIndex + 1));
+    $("cback").addEventListener("click", () => this.home());
     $("aback").addEventListener("click", () => this.home());
     $("acopy").addEventListener("click", () => void this.copyResults());
     $("aclear").addEventListener("click", () =>
