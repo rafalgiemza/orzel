@@ -1,0 +1,7984 @@
+{
+ "version": "1.0.0",
+ "sets": [
+  {
+   "id": "t1",
+   "name": "Test 1",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t1.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Nos to narząd:",
+     "options": [
+      "wzroku",
+      "słuchu",
+      "węchu",
+      "smaku"
+     ],
+     "correct": 2,
+     "explanation": "Nosem czujemy zapachy, więc nos to narząd węchu. Oczy to wzrok, uszy to słuch, a język to smak."
+    },
+    {
+     "id": "t1.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Na drzewie siedziało 6 wróbli i 5 sikorek. Odleciały 3 ptaki. Ile ptaków zostało na drzewie?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "14"
+     ],
+     "correct": 1,
+     "explanation": "6 + 5 = 11, a 11 − 3 = 8."
+    },
+    {
+     "id": "t1.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Który dzień tygodnia jest po czwartku?",
+     "options": [
+      "piątek",
+      "środa",
+      "sobota",
+      "wtorek"
+     ],
+     "correct": 0,
+     "explanation": "Kolejność dni: poniedziałek, wtorek, środa, czwartek, piątek. Po czwartku zaczyna się już koniec tygodnia."
+    },
+    {
+     "id": "t1.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile nóg mają razem 3 kury?",
+     "options": [
+      "3",
+      "5",
+      "6",
+      "9"
+     ],
+     "correct": 2,
+     "explanation": "Kura ma 2 nogi, więc 3 × 2 = 6."
+    },
+    {
+     "id": "t1.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisaną nazwę owada.",
+     "options": [
+      "mrufka",
+      "mrówka",
+      "mrófka",
+      "mruwka"
+     ],
+     "correct": 1,
+     "explanation": "„Ó” w mrówce wymienia się na „o”: mrówka – mrowisko, mrowie. Gdy w innym słowie z tej rodziny słychać „o”, piszemy „ó”.",
+     "check": {
+      "prompt": "Jak napiszesz: st…ł? (podpowiedź: stoły)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Stół – stoły. Słychać „o”, więc piszemy „ó”."
+     }
+    },
+    {
+     "id": "t1.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o podobnym znaczeniu do wyrazu „wesoły”.",
+     "options": [
+      "radosny",
+      "smutny",
+      "zły",
+      "cichy"
+     ],
+     "correct": 0,
+     "explanation": "Radosny znaczy prawie to samo co wesoły."
+    },
+    {
+     "id": "t1.q7",
+     "points": 10,
+     "area": "cz",
+     "text": "Rok ma … miesięcy.",
+     "options": [
+      "10",
+      "7",
+      "24",
+      "12"
+     ],
+     "correct": 3,
+     "explanation": "Rok ma 12 miesięcy, od stycznia do grudnia. Pół roku to 6 miesięcy."
+    },
+    {
+     "id": "t1.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "Ola miała 14 cukierków. Dała po 3 cukierki dwóm koleżankom. Ile cukierków jej zostało?",
+     "options": [
+      "5",
+      "6",
+      "8",
+      "11"
+     ],
+     "correct": 2,
+     "explanation": "Rozdała 2 × 3 = 6, więc 14 − 6 = 8."
+    },
+    {
+     "id": "t1.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Który ptak odlatuje na zimę do ciepłych krajów?",
+     "options": [
+      "bocian",
+      "wróbel",
+      "sroka",
+      "wrona"
+     ],
+     "correct": 0,
+     "explanation": "Bocian leci na zimę do Afryki, bo u nas zimą nie znalazłby żab ani owadów. Wróbel, sroka i wrona zostają w Polsce."
+    },
+    {
+     "id": "t1.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Tomek jest wyższy od Kuby, a Kuba jest wyższy od Leny. Kto jest najniższy?",
+     "options": [
+      "Lena",
+      "Tomek",
+      "Kuba",
+      "nie da się tego ustalić"
+     ],
+     "correct": 0,
+     "explanation": "Od najwyższego: Tomek, Kuba, Lena."
+    },
+    {
+     "id": "t1.q11",
+     "points": 15,
+     "area": "kult",
+     "text": "W godle Polski znajduje się:",
+     "options": [
+      "lew",
+      "orzeł",
+      "niedźwiedź",
+      "smok"
+     ],
+     "correct": 1,
+     "explanation": "W godle Polski jest biały orzeł w złotej koronie na czerwonej tarczy. Orła widać też na monetach.",
+     "picture": {
+      "t": "godlo"
+     }
+    },
+    {
+     "id": "t1.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literami „rz”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Morze ma „rz”, bo mówimy „morski” – „rz” wymienia się na „r”. W grzybie „rz” stoi po literze g, a po spółgłoskach zwykle piszemy „rz”. Warzywa i kożuch trzeba zapamiętać.",
+     "words": [
+      "MO…E",
+      "KO…UCH",
+      "G…YB",
+      "WA…YWA"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: k…esło?",
+      "options": [
+       "rz",
+       "ż"
+      ],
+      "correct": 0,
+      "feedback": "Krzesło – po literze k piszemy „rz”."
+     }
+    },
+    {
+     "id": "t1.q13",
+     "points": 15,
+     "area": "cz",
+     "text": "Zegar pokazuje godzinę 8:30. Która godzina będzie za 45 minut?",
+     "options": [
+      "9:00",
+      "9:15",
+      "9:30",
+      "9:45"
+     ],
+     "correct": 1,
+     "explanation": "Za 30 minut będzie 9:00, a za kolejne 15 minut 9:15."
+    },
+    {
+     "id": "t1.q14",
+     "points": 15,
+     "area": "prz",
+     "text": "Zaznacz wyraz, który nie pasuje do pozostałych.",
+     "options": [
+      "marchewka",
+      "ogórek",
+      "pietruszka",
+      "jabłko"
+     ],
+     "correct": 3,
+     "explanation": "Jabłko jest owocem, a pozostałe to warzywa."
+    },
+    {
+     "id": "t1.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Ola zbiera do skarbonki tylko monety 2 zł. Ma ich już 7. Ile złotych musi jeszcze uzbierać, żeby kupić książkę za 20 zł?",
+     "options": [
+      "3 zł",
+      "6 zł",
+      "8 zł",
+      "13 zł"
+     ],
+     "correct": 1,
+     "explanation": "Ma już 7 × 2 = 14 zł, więc brakuje jej 20 − 14 = 6 zł."
+    },
+    {
+     "id": "t1.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "Wzdłuż ścieżki posadzono w jednym rzędzie 6 drzewek, co 2 metry. Ile metrów jest od pierwszego do ostatniego drzewka?",
+     "options": [
+      "6 m",
+      "8 m",
+      "10 m",
+      "12 m"
+     ],
+     "correct": 2,
+     "explanation": "Między 6 drzewkami jest tylko 5 odstępów. 5 × 2 m = 10 m.",
+     "picture": {
+      "t": "gaps",
+      "n": 6,
+      "d": "2 m"
+     }
+    },
+    {
+     "id": "t1.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Michał ma 7 lat, a jego tata jest 4 razy starszy. Ile lat będzie miał tata, gdy Michał skończy 10 lat?",
+     "options": [
+      "31",
+      "34",
+      "38",
+      "40"
+     ],
+     "correct": 0,
+     "explanation": "Tata ma teraz 28 lat. Za 3 lata będzie miał 31."
+    },
+    {
+     "id": "t1.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Wawel to:",
+     "options": [
+      "szczyt w Tatrach",
+      "rzeka w Warszawie",
+      "jezioro na Mazurach",
+      "wzgórze z zamkiem w Krakowie"
+     ],
+     "correct": 3,
+     "explanation": "Wawel to wzgórze z zamkiem królewskim w Krakowie."
+    },
+    {
+     "id": "t1.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz, który można uzupełnić literą „ż”.",
+     "options": [
+      "d…wi",
+      "…eka",
+      "wie…a",
+      "p…ecinek"
+     ],
+     "correct": 2,
+     "explanation": "Wieżę piszemy przez „ż” i to trzeba zapamiętać. W drzwiach i przecinku „rz” stoi po spółgłosce (d, p), a tam zwykle piszemy „rz”.",
+     "check": {
+      "prompt": "Jak napiszesz: t…y?",
+      "options": [
+       "rz",
+       "ż"
+      ],
+      "correct": 0,
+      "feedback": "Trzy – po literze t piszemy „rz”."
+     }
+    },
+    {
+     "id": "t1.q20",
+     "points": 20,
+     "area": "cz",
+     "text": "Dziś jest środa. Jaki dzień tygodnia będzie za 10 dni?",
+     "options": [
+      "piątek",
+      "sobota",
+      "niedziela",
+      "poniedziałek"
+     ],
+     "correct": 1,
+     "explanation": "Za 7 dni znów będzie środa, a 3 dni później sobota."
+    },
+    {
+     "id": "t1.q21",
+     "points": 20,
+     "area": "log",
+     "text": "Zuzia stoi w kolejce do kasy. Przed nią stoi 6 osób, a za nią 4 osoby. Ile osób stoi w kolejce?",
+     "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "correct": 2,
+     "explanation": "Policz osoby przed Zuzią, samą Zuzię i osoby za nią: 6 + 1 + 4 = 11. Łatwo zapomnieć o samej Zuzi.",
+     "picture": {
+      "t": "queue",
+      "n": 11,
+      "pos": 7
+     }
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "name": "Test 2",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t2.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Oko to narząd:",
+     "options": [
+      "słuchu",
+      "wzroku",
+      "dotyku",
+      "węchu"
+     ],
+     "correct": 1,
+     "explanation": "Oczami widzimy, więc oko to narząd wzroku. Uszy to słuch, a nos to węch."
+    },
+    {
+     "id": "t2.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Mama upiekła 8 babeczek. Dzieci zjadły 5. Ile babeczek zostało?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "13"
+     ],
+     "correct": 1,
+     "explanation": "8 − 5 = 3."
+    },
+    {
+     "id": "t2.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Który miesiąc jest przed majem?",
+     "options": [
+      "czerwiec",
+      "marzec",
+      "kwiecień",
+      "luty"
+     ],
+     "correct": 2,
+     "explanation": "Kolejność miesięcy: marzec, kwiecień, maj. Kwiecień jest tuż przed majem."
+    },
+    {
+     "id": "t2.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile kół mają razem 2 rowery?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "correct": 2,
+     "explanation": "Rower ma 2 koła, więc 2 × 2 = 4."
+    },
+    {
+     "id": "t2.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisaną nazwę zwierzęcia.",
+     "options": [
+      "żaba",
+      "rzaba",
+      "szaba",
+      "źaba"
+     ],
+     "correct": 0,
+     "explanation": "W „żabie” nie ma wymiany, więc pisownię trzeba zapamiętać. Pomaga skojarzenie: ż jak żaba, żółw i żyrafa.",
+     "check": {
+      "prompt": "Jak napiszesz: …ółw?",
+      "options": [
+       "ż",
+       "rz"
+      ],
+      "correct": 0,
+      "feedback": "Żółw – tak jak żaba, przez „ż”."
+     }
+    },
+    {
+     "id": "t2.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o przeciwnym znaczeniu do wyrazu „wysoki”.",
+     "options": [
+      "duży",
+      "niski",
+      "długi",
+      "gruby"
+     ],
+     "correct": 1,
+     "explanation": "Przeciwieństwem słowa wysoki jest niski."
+    },
+    {
+     "id": "t2.q7",
+     "points": 10,
+     "area": "cz",
+     "text": "Tydzień ma … dni.",
+     "options": [
+      "5",
+      "6",
+      "10",
+      "7"
+     ],
+     "correct": 3,
+     "explanation": "Tydzień ma 7 dni: od poniedziałku do niedzieli. Dwa tygodnie to 14 dni."
+    },
+    {
+     "id": "t2.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "W klasie jest 12 dziewczynek, a chłopców jest o 3 więcej. Ilu jest chłopców?",
+     "options": [
+      "9",
+      "15",
+      "12",
+      "27"
+     ],
+     "correct": 1,
+     "explanation": "12 + 3 = 15."
+    },
+    {
+     "id": "t2.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę jest ssakiem?",
+     "options": [
+      "wróbel",
+      "karp",
+      "wiewiórka",
+      "żaba"
+     ],
+     "correct": 2,
+     "explanation": "Wiewiórka karmi młode mlekiem."
+    },
+    {
+     "id": "t2.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Ania ma więcej naklejek niż Basia, a Basia ma więcej naklejek niż Celina. Kto ma najwięcej naklejek?",
+     "options": [
+      "Celina",
+      "Basia",
+      "Ania",
+      "nie da się tego ustalić"
+     ],
+     "correct": 2,
+     "explanation": "Najwięcej ma Ania, potem Basia, a najmniej Celina."
+    },
+    {
+     "id": "t2.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Stolicą Polski jest:",
+     "options": [
+      "Kraków",
+      "Warszawa",
+      "Gdańsk",
+      "Poznań"
+     ],
+     "correct": 1,
+     "explanation": "Stolicą Polski jest Warszawa, nad Wisłą. Dawniej stolicą był Kraków."
+    },
+    {
+     "id": "t2.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literą „ó”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Stół ma „ó”, bo mówimy „stoły”. Góra i król mają „ó”, którego nie da się wymienić – trzeba je zapamiętać. Mucha ma zwykłe „u”.",
+     "words": [
+      "G…RA",
+      "KR…L",
+      "M…CHA",
+      "ST…Ł"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: d…ł? (podpowiedź: doły)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Dół – doły. Słychać „o”, więc „ó”."
+     }
+    },
+    {
+     "id": "t2.q13",
+     "points": 15,
+     "area": "cz",
+     "text": "Film zaczął się o godzinie 16:15 i trwał 1 godzinę i 30 minut. O której godzinie się skończył?",
+     "options": [
+      "17:15",
+      "17:30",
+      "17:45",
+      "18:00"
+     ],
+     "correct": 2,
+     "explanation": "Po godzinie była 17:15, a po kolejnych 30 minutach 17:45."
+    },
+    {
+     "id": "t2.q14",
+     "points": 15,
+     "area": "kult",
+     "text": "Zaznacz wyraz, który nie pasuje do pozostałych.",
+     "options": [
+      "trąbka",
+      "skrzypce",
+      "pędzel",
+      "gitara"
+     ],
+     "correct": 2,
+     "explanation": "Trąbka, skrzypce i gitara to instrumenty muzyczne. Pędzlem się maluje, a nie gra."
+    },
+    {
+     "id": "t2.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Tomek miał 20 zł. Kupił 2 zeszyty po 4 zł i długopis za 3 zł. Ile złotych mu zostało?",
+     "options": [
+      "9 zł",
+      "11 zł",
+      "12 zł",
+      "13 zł"
+     ],
+     "correct": 0,
+     "explanation": "Wydał 4 + 4 + 3 = 11 zł, więc zostało mu 20 − 11 = 9 zł."
+    },
+    {
+     "id": "t2.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "Tata przeciął deskę na 4 równe części. Ile razy ciął deskę?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "Każde cięcie dodaje jeden kawałek. Żeby mieć 4 części, wystarczą 3 cięcia.",
+     "picture": {
+      "t": "cuts",
+      "parts": 4
+     }
+    },
+    {
+     "id": "t2.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Brat Oli jest od niej o 3 lata starszy. Ola ma 6 lat. Ile lat będzie miał brat za 5 lat?",
+     "options": [
+      "11",
+      "12",
+      "14",
+      "17"
+     ],
+     "correct": 2,
+     "explanation": "Brat ma teraz 9 lat, więc za 5 lat będzie miał 14."
+    },
+    {
+     "id": "t2.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Bałtyk to:",
+     "options": [
+      "pasmo górskie",
+      "morze",
+      "rzeka",
+      "jezioro"
+     ],
+     "correct": 1,
+     "explanation": "Bałtyk to morze, nad którym leży Polska. Nad Bałtykiem leżą m.in. Gdańsk i Gdynia."
+    },
+    {
+     "id": "t2.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz, który można uzupełnić literami „ch”.",
+     "options": [
+      "…erbata",
+      "…ulajnoga",
+      "mu…a",
+      "…armonijka"
+     ],
+     "correct": 2,
+     "explanation": "Muchę piszemy przez „ch”, bo mówimy „muszka” – „ch” wymienia się na „sz”. Herbata, hulajnoga i harmonijka mają „h”.",
+     "check": {
+      "prompt": "Jak napiszesz: u…o? (podpowiedź: uszko)",
+      "options": [
+       "ch",
+       "h"
+      ],
+      "correct": 0,
+      "feedback": "Ucho – uszko. „Ch” wymienia się na „sz”."
+     }
+    },
+    {
+     "id": "t2.q20",
+     "points": 20,
+     "area": "cz",
+     "text": "Dziś jest poniedziałek. Jaki dzień tygodnia był 3 dni temu?",
+     "options": [
+      "czwartek",
+      "piątek",
+      "sobota",
+      "środa"
+     ],
+     "correct": 1,
+     "explanation": "Liczymy wstecz: niedziela, sobota, piątek."
+    },
+    {
+     "id": "t2.q21",
+     "points": 20,
+     "area": "log",
+     "text": "W rzędzie stoi 9 dzieci. Kuba jest czwarty od lewej strony. Którym dzieckiem jest od prawej strony?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 2,
+     "explanation": "Po prawej stronie Kuby stoi 5 dzieci, więc od prawej jest szósty. Sprawdź: 9 − 4 + 1 = 6.",
+     "picture": {
+      "t": "queue",
+      "n": 9,
+      "pos": 4,
+      "both": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "name": "Test 3",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t3.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Język to narząd:",
+     "options": [
+      "smaku",
+      "wzroku",
+      "słuchu",
+      "węchu"
+     ],
+     "correct": 0,
+     "explanation": "Językiem czujemy smak: słodki, słony, kwaśny i gorzki. Nos to węch, a uszy to słuch."
+    },
+    {
+     "id": "t3.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Na parkingu stało 7 aut. Przyjechały jeszcze 4. Ile aut stoi teraz na parkingu?",
+     "options": [
+      "3",
+      "11",
+      "10",
+      "12"
+     ],
+     "correct": 1,
+     "explanation": "7 + 4 = 11."
+    },
+    {
+     "id": "t3.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Która pora roku jest po zimie?",
+     "options": [
+      "lato",
+      "jesień",
+      "wiosna",
+      "zima"
+     ],
+     "correct": 2,
+     "explanation": "Pory roku idą po kolei: wiosna, lato, jesień, zima. Po zimie znowu przychodzi wiosna."
+    },
+    {
+     "id": "t3.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile palców mają razem dwie ręce?",
+     "options": [
+      "10",
+      "5",
+      "8",
+      "20"
+     ],
+     "correct": 0,
+     "explanation": "5 + 5 = 10."
+    },
+    {
+     "id": "t3.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "hleb",
+      "chleb",
+      "chlep",
+      "hlep"
+     ],
+     "correct": 1,
+     "explanation": "Chleb piszemy przez „ch” na początku – to trzeba zapamiętać. Na końcu jest „b”, bo mówimy „chleba”.",
+     "check": {
+      "prompt": "Jak napiszesz: dą…? (podpowiedź: dęby)",
+      "options": [
+       "b",
+       "p"
+      ],
+      "correct": 0,
+      "feedback": "Dąb – dęby. Słychać „b”, więc piszemy „b”."
+     }
+    },
+    {
+     "id": "t3.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz, który oznacza wiele kotów.",
+     "options": [
+      "koty",
+      "kota",
+      "kotek",
+      "kocie"
+     ],
+     "correct": 0,
+     "explanation": "Wiele kotów to koty."
+    },
+    {
+     "id": "t3.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 5 + 5 + 5?",
+     "options": [
+      "10",
+      "20",
+      "15",
+      "25"
+     ],
+     "correct": 2,
+     "explanation": "5 + 5 + 5 = 15."
+    },
+    {
+     "id": "t3.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "W pudełku jest 20 kredek. Połowa z nich to kredki czerwone. Ile kredek nie jest czerwonych?",
+     "options": [
+      "5",
+      "10",
+      "15",
+      "20"
+     ],
+     "correct": 1,
+     "explanation": "Połowa z 20 to 10."
+    },
+    {
+     "id": "t3.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Ser robi się:",
+     "options": [
+      "z mleka",
+      "z mąki",
+      "z jajek",
+      "z soku"
+     ],
+     "correct": 0,
+     "explanation": "Ser robi się z mleka, na przykład krowiego. Z mąki robi się chleb."
+    },
+    {
+     "id": "t3.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Jaś jest młodszy od Ali, a Ala jest młodsza od Tomka. Kto jest najstarszy?",
+     "options": [
+      "Jaś",
+      "Ala",
+      "Tomek",
+      "nie da się tego ustalić"
+     ],
+     "correct": 2,
+     "explanation": "Od najmłodszego: Jaś, Ala, Tomek."
+    },
+    {
+     "id": "t3.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Najwyższe góry w Polsce to:",
+     "options": [
+      "Tatry",
+      "Sudety",
+      "Bieszczady",
+      "Alpy"
+     ],
+     "correct": 0,
+     "explanation": "Tatry. Alpy nie leżą w Polsce."
+    },
+    {
+     "id": "t3.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów trzeba zapisać wielką literą?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Wielką literą piszemy imiona (Ola), nazwy miast (Kraków) i rzek (Wisła). Pies to zwykłe słowo, więc piszemy go małą literą.",
+     "words": [
+      "kraków",
+      "pies",
+      "ola",
+      "wisła"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz nazwę miasta?",
+      "options": [
+       "Gdańsk",
+       "gdańsk"
+      ],
+      "correct": 0,
+      "feedback": "Nazwy miast zawsze piszemy wielką literą."
+     }
+    },
+    {
+     "id": "t3.q13",
+     "points": 15,
+     "area": "cz",
+     "text": "Lekcja trwa 45 minut. Zaczęła się o godzinie 9:50. O której godzinie się skończy?",
+     "options": [
+      "10:25",
+      "10:35",
+      "10:45",
+      "10:50"
+     ],
+     "correct": 1,
+     "explanation": "Po 10 minutach jest 10:00, a po kolejnych 35 minutach 10:35."
+    },
+    {
+     "id": "t3.q14",
+     "points": 15,
+     "area": "cz",
+     "text": "Zaznacz wyraz, który nie pasuje do pozostałych.",
+     "options": [
+      "styczeń",
+      "luty",
+      "sobota",
+      "marzec"
+     ],
+     "correct": 2,
+     "explanation": "Sobota to dzień tygodnia, a reszta to miesiące."
+    },
+    {
+     "id": "t3.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Bilet do kina dla dorosłego kosztuje 12 zł, a bilet dla dziecka jest o 4 zł tańszy. Ile zapłaci mama za bilety dla siebie i dwójki dzieci?",
+     "options": [
+      "24 zł",
+      "28 zł",
+      "32 zł",
+      "36 zł"
+     ],
+     "correct": 1,
+     "explanation": "Bilet dziecka kosztuje 8 zł, więc 12 + 8 + 8 = 28 zł."
+    },
+    {
+     "id": "t3.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "Wczoraj Ania przeczytała w książce strony od 5. do 12. (obie strony też). Ile stron przeczytała?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "17"
+     ],
+     "correct": 2,
+     "explanation": "Strony 5, 6, 7, 8, 9, 10, 11 i 12 to 8 stron."
+    },
+    {
+     "id": "t3.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Za 3 lata Kuba będzie miał 11 lat. Ile lat miał 2 lata temu?",
+     "options": [
+      "6",
+      "8",
+      "9",
+      "14"
+     ],
+     "correct": 0,
+     "explanation": "Teraz ma 8 lat, a 2 lata temu miał 6."
+    },
+    {
+     "id": "t3.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "Mikołaj Kopernik był:",
+     "options": [
+      "królem Polski",
+      "astronomem",
+      "kompozytorem",
+      "malarzem"
+     ],
+     "correct": 1,
+     "explanation": "Kopernik był astronomem, czyli badał gwiazdy i planety. Ogłosił, że Ziemia krąży wokół Słońca."
+    },
+    {
+     "id": "t3.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz zapisany z błędem.",
+     "options": [
+      "góra",
+      "żółw",
+      "ogórek",
+      "rzuraw"
+     ],
+     "correct": 3,
+     "explanation": "Żuraw piszemy przez „ż”. Nie ma tu wymiany, więc trzeba to zapamiętać, tak jak w żabie i żółwiu.",
+     "check": {
+      "prompt": "Jak napiszesz: …ółty?",
+      "options": [
+       "ż",
+       "rz"
+      ],
+      "correct": 0,
+      "feedback": "Żółty – przez „ż”."
+     }
+    },
+    {
+     "id": "t3.q20",
+     "points": 20,
+     "area": "cz",
+     "text": "Pociąg wyjechał o godzinie 10:40 i jechał 2 godziny i 30 minut. O której godzinie dojechał na miejsce?",
+     "options": [
+      "12:10",
+      "12:70",
+      "13:10",
+      "13:40"
+     ],
+     "correct": 2,
+     "explanation": "Po 2 godzinach była 12:40, a po 30 minutach 13:10."
+    },
+    {
+     "id": "t3.q21",
+     "points": 20,
+     "area": "mat",
+     "text": "Na płocie siedziały wróble. Najpierw 4 odleciały, a potem przyleciało 6 i wtedy na płocie było 10 wróbli. Ile wróbli siedziało na płocie na początku?",
+     "options": [
+      "6",
+      "8",
+      "12",
+      "20"
+     ],
+     "correct": 1,
+     "explanation": "Liczymy od końca: 10 − 6 = 4, a 4 + 4 = 8."
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "name": "Test 4",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t4.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Skóra to narząd:",
+     "options": [
+      "dotyku",
+      "smaku",
+      "słuchu",
+      "wzroku"
+     ],
+     "correct": 0,
+     "explanation": "Skórą czujemy dotyk, ciepło, zimno i ból. To największy narząd człowieka."
+    },
+    {
+     "id": "t4.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 10 − 4 + 3?",
+     "options": [
+      "3",
+      "9",
+      "11",
+      "17"
+     ],
+     "correct": 1,
+     "explanation": "10 − 4 = 6, a 6 + 3 = 9."
+    },
+    {
+     "id": "t4.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Ile miesięcy ma pół roku?",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "12"
+     ],
+     "correct": 2,
+     "explanation": "Połowa z 12 to 6."
+    },
+    {
+     "id": "t4.q4",
+     "points": 10,
+     "area": "prz",
+     "text": "Ile nóg ma pająk?",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "correct": 2,
+     "explanation": "Pająk ma 8 nóg, więc nie jest owadem. Owady mają 6 nóg."
+    },
+    {
+     "id": "t4.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "huśtawka",
+      "chuśtawka",
+      "huśdawka",
+      "chusztawka"
+     ],
+     "correct": 0,
+     "explanation": "Huśtawkę piszemy przez „h” i to trzeba zapamiętać, tak jak hak i herbatę. W środku jest „t”, bo tak słyszymy: huś-taw-ka.",
+     "check": {
+      "prompt": "Jak napiszesz: …ałas?",
+      "options": [
+       "h",
+       "ch"
+      ],
+      "correct": 0,
+      "feedback": "Hałas – przez „h”."
+     }
+    },
+    {
+     "id": "t4.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz zdrobnienie wyrazu „dom”.",
+     "options": [
+      "domek",
+      "domy",
+      "domowy",
+      "domownik"
+     ],
+     "correct": 0,
+     "explanation": "Zdrobnienie to nazwa czegoś małego albo miłego: dom – domek. Domy to liczba mnoga."
+    },
+    {
+     "id": "t4.q7",
+     "points": 10,
+     "area": "prz",
+     "text": "Które zwierzę żyje w wodzie?",
+     "options": [
+      "koń",
+      "kura",
+      "kot",
+      "karp"
+     ],
+     "correct": 3,
+     "explanation": "Karp to ryba, więc żyje w wodzie. Koń, kura i kot żyją na lądzie."
+    },
+    {
+     "id": "t4.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "Jaś ma 5 kulek, a Staś ma 3 razy więcej. Ile kulek mają razem?",
+     "options": [
+      "8",
+      "15",
+      "20",
+      "18"
+     ],
+     "correct": 2,
+     "explanation": "Staś ma 15 kulek, więc razem mają 5 + 15 = 20."
+    },
+    {
+     "id": "t4.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Kasztany to owoce:",
+     "options": [
+      "dębu",
+      "kasztanowca",
+      "buka",
+      "lipy"
+     ],
+     "correct": 1,
+     "explanation": "Kasztany rosną na kasztanowcu."
+    },
+    {
+     "id": "t4.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Basia biegła szybciej niż Ola, ale wolniej niż Ela. Kto przybiegł pierwszy?",
+     "options": [
+      "Ela",
+      "Ola",
+      "Basia",
+      "nie da się tego ustalić"
+     ],
+     "correct": 0,
+     "explanation": "Najszybciej biegła Ela, potem Basia, a na końcu Ola."
+    },
+    {
+     "id": "t4.q11",
+     "points": 15,
+     "area": "kult",
+     "text": "Hymn Polski to:",
+     "options": [
+      "„Rota”",
+      "„Mazurek Dąbrowskiego”",
+      "„Bogurodzica”",
+      "„Sto lat”"
+     ],
+     "correct": 1,
+     "explanation": "Hymn Polski to „Mazurek Dąbrowskiego”. Śpiewamy go na stojąco."
+    },
+    {
+     "id": "t4.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literą „h”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Hak, herbata i hałas mają „h” – te wyrazy trzeba zapamiętać. Chomik ma „ch”.",
+     "words": [
+      "…AK",
+      "…ERBATA",
+      "…OMIK",
+      "…AŁAS"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: …ulajnoga?",
+      "options": [
+       "h",
+       "ch"
+      ],
+      "correct": 0,
+      "feedback": "Hulajnoga – przez „h”."
+     }
+    },
+    {
+     "id": "t4.q13",
+     "points": 15,
+     "area": "cz",
+     "text": "Ola zasnęła o godzinie 21:30, a obudziła się o 6:30. Ile godzin spała?",
+     "options": [
+      "8",
+      "9",
+      "10",
+      "15"
+     ],
+     "correct": 1,
+     "explanation": "Od 21:30 do 6:30 mija 9 godzin."
+    },
+    {
+     "id": "t4.q14",
+     "points": 15,
+     "area": "jez",
+     "text": "Zaznacz wyraz, który nie pasuje do pozostałych.",
+     "options": [
+      "czerwony",
+      "zielony",
+      "okrągły",
+      "żółty"
+     ],
+     "correct": 2,
+     "explanation": "Okrągły to kształt, a nie kolor."
+    },
+    {
+     "id": "t4.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "W sklepie 3 bułki kosztują 6 zł. Ile kosztuje 5 takich bułek?",
+     "options": [
+      "8 zł",
+      "10 zł",
+      "12 zł",
+      "15 zł"
+     ],
+     "correct": 1,
+     "explanation": "Jedna bułka kosztuje 2 zł, więc 5 bułek kosztuje 10 zł."
+    },
+    {
+     "id": "t4.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "Ogrodnik posadził w rzędzie 10 krzaczków róż. Co drugi krzaczek, licząc od pierwszego, ma czerwone kwiaty. Ile krzaczków ma czerwone kwiaty?",
+     "options": [
+      "5",
+      "4",
+      "6",
+      "10"
+     ],
+     "correct": 0,
+     "explanation": "Czerwone są krzaczki 1, 3, 5, 7 i 9."
+    },
+    {
+     "id": "t4.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Babcia jest o 50 lat starsza od Zosi. O ile lat babcia będzie starsza od Zosi za 10 lat?",
+     "options": [
+      "40",
+      "50",
+      "60",
+      "70"
+     ],
+     "correct": 1,
+     "explanation": "Różnica wieku się nie zmienia, bo obie są starsze o tyle samo lat."
+    },
+    {
+     "id": "t4.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "Według legendy smok wawelski mieszkał w:",
+     "options": [
+      "Warszawie",
+      "Gdańsku",
+      "Poznaniu",
+      "Krakowie"
+     ],
+     "correct": 3,
+     "explanation": "Smok mieszkał w jamie pod Wawelem w Krakowie."
+    },
+    {
+     "id": "t4.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz zdanie zapisane poprawnie.",
+     "options": [
+      "ala ma kota.",
+      "Ala ma Kota.",
+      "Ala ma kota.",
+      "Ala ma kota"
+     ],
+     "correct": 2,
+     "explanation": "Każde zdanie zaczynamy wielką literą i kończymy kropką. Wyraz „kot” w środku zdania piszemy małą literą.",
+     "check": {
+      "prompt": "Które zdanie jest zapisane dobrze?",
+      "options": [
+       "Tomek gra w piłkę.",
+       "tomek gra w piłkę."
+      ],
+      "correct": 0,
+      "feedback": "Wielka litera na początku i kropka na końcu."
+     }
+    },
+    {
+     "id": "t4.q20",
+     "points": 20,
+     "area": "cz",
+     "text": "W tym roku luty ma 28 dni. Dziś jest 27 lutego. Jaka data będzie za 3 dni?",
+     "options": [
+      "30 lutego",
+      "1 marca",
+      "2 marca",
+      "3 marca"
+     ],
+     "correct": 2,
+     "explanation": "Kolejne dni to 28 lutego, 1 marca i 2 marca."
+    },
+    {
+     "id": "t4.q21",
+     "points": 20,
+     "area": "mat",
+     "text": "Okrągłą pizzę przecięto 3 razy przez sam środek. Ile kawałków pizzy powstało?",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "Każde cięcie przez środek dzieli pizzę na 2 kawałki więcej. Po 3 cięciach jest 6 kawałków.",
+     "picture": {
+      "t": "pizza",
+      "cuts": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "name": "Test 5",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t5.q1",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 7 + 8?",
+     "options": [
+      "13",
+      "15",
+      "14",
+      "16"
+     ],
+     "correct": 1,
+     "explanation": "7 + 3 = 10, a 10 + 5 = 15."
+    },
+    {
+     "id": "t5.q2",
+     "points": 10,
+     "area": "prz",
+     "text": "Zapach czujemy:",
+     "options": [
+      "węchem",
+      "wzrokiem",
+      "słuchem",
+      "dotykiem"
+     ],
+     "correct": 0,
+     "explanation": "Zapach czujemy nosem, czyli węchem. Wzrok to oczy, a słuch to uszy."
+    },
+    {
+     "id": "t5.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Który miesiąc jest ostatni w roku?",
+     "options": [
+      "listopad",
+      "styczeń",
+      "grudzień",
+      "październik"
+     ],
+     "correct": 2,
+     "explanation": "Ostatni miesiąc roku to grudzień. Po nim zaczyna się nowy rok i styczeń."
+    },
+    {
+     "id": "t5.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile boków ma trójkąt?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "Trójkąt ma 3 boki i 3 wierzchołki. Kwadrat ma 4 boki."
+    },
+    {
+     "id": "t5.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "żeka",
+      "zeka",
+      "rzega",
+      "rzeka"
+     ],
+     "correct": 3,
+     "explanation": "Rzekę piszemy przez „rz”. To „rz” jest niewymienne, więc trzeba je zapamiętać, tak jak w słowie rzodkiewka.",
+     "check": {
+      "prompt": "Jak napiszesz: …odkiewka?",
+      "options": [
+       "rz",
+       "ż"
+      ],
+      "correct": 0,
+      "feedback": "Rzodkiewka – przez „rz”."
+     }
+    },
+    {
+     "id": "t5.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz jest nazwą zwierzęcia?",
+     "options": [
+      "biegać",
+      "zając",
+      "zielony",
+      "szybko"
+     ],
+     "correct": 1,
+     "explanation": "Zając to zwierzę. Biegać to czynność, zielony to kolor, a szybko mówi, jak coś się dzieje."
+    },
+    {
+     "id": "t5.q7",
+     "points": 10,
+     "area": "kult",
+     "text": "Jaki kolor powstanie po zmieszaniu żółtej i niebieskiej farby?",
+     "options": [
+      "zielony",
+      "fioletowy",
+      "pomarańczowy",
+      "brązowy"
+     ],
+     "correct": 0,
+     "explanation": "Z żółtej i niebieskiej farby powstaje zielony."
+    },
+    {
+     "id": "t5.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "Na 4 talerzach leży po 5 ciastek. Ile ciastek leży na wszystkich talerzach?",
+     "options": [
+      "9",
+      "15",
+      "20",
+      "25"
+     ],
+     "correct": 2,
+     "explanation": "4 × 5 = 20."
+    },
+    {
+     "id": "t5.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Z jajka wykluwa się:",
+     "options": [
+      "kotek",
+      "kurczątko",
+      "cielę",
+      "źrebię"
+     ],
+     "correct": 1,
+     "explanation": "Z jajka wykluwa się kurczątko. Cielę, źrebię i kotek rodzą się z brzucha mamy."
+    },
+    {
+     "id": "t5.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Paczka A jest cięższa od paczki B, a paczka C jest lżejsza od paczki B. Która paczka jest najlżejsza?",
+     "options": [
+      "A",
+      "B",
+      "C",
+      "nie da się tego ustalić"
+     ],
+     "correct": 2,
+     "explanation": "Od najcięższej: A, B, C."
+    },
+    {
+     "id": "t5.q11",
+     "points": 15,
+     "area": "kult",
+     "text": "Jaki kolor jest na dole flagi Polski?",
+     "options": [
+      "biały",
+      "czerwony",
+      "niebieski",
+      "zielony"
+     ],
+     "correct": 1,
+     "explanation": "Flaga Polski ma dwa pasy: biały na górze i czerwony na dole. Kolor biały zawsze jest u góry.",
+     "picture": {
+      "t": "flaga"
+     }
+    },
+    {
+     "id": "t5.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literą „u”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 3,
+     "explanation": "Na początku wyrazu piszemy „u”, jak w ulicy (wyjątek: ósmy). W gumie, kruku i bucie nie ma wymiany na „o”, więc piszemy zwykłe „u”.",
+     "words": [
+      "G…MA",
+      "KR…K",
+      "B…T",
+      "…LICA"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: …cho?",
+      "options": [
+       "u",
+       "ó"
+      ],
+      "correct": 0,
+      "feedback": "Ucho – na początku wyrazu piszemy „u”."
+     }
+    },
+    {
+     "id": "t5.q13",
+     "points": 15,
+     "area": "cz",
+     "text": "Zegar pokazuje godzinę 7:50. Która godzina będzie za 25 minut?",
+     "options": [
+      "8:05",
+      "8:15",
+      "8:25",
+      "7:75"
+     ],
+     "correct": 1,
+     "explanation": "Po 10 minutach jest 8:00, a po kolejnych 15 minutach 8:15."
+    },
+    {
+     "id": "t5.q14",
+     "points": 15,
+     "area": "geo",
+     "text": "Zaznacz wyraz, który nie pasuje do pozostałych.",
+     "options": [
+      "Wisła",
+      "Odra",
+      "Warta",
+      "Tatry"
+     ],
+     "correct": 3,
+     "explanation": "Tatry to góry, a pozostałe to rzeki."
+    },
+    {
+     "id": "t5.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Mama ma w portfelu 2 banknoty po 10 zł i 3 monety po 5 zł. Ile pieniędzy ma mama?",
+     "options": [
+      "15 zł",
+      "25 zł",
+      "35 zł",
+      "30 zł"
+     ],
+     "correct": 2,
+     "explanation": "20 zł + 15 zł = 35 zł."
+    },
+    {
+     "id": "t5.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "Schody mają 12 stopni. Kuba stoi na 5. stopniu. Na ile stopni musi jeszcze wejść, żeby stanąć na ostatnim stopniu?",
+     "options": [
+      "7",
+      "6",
+      "8",
+      "17"
+     ],
+     "correct": 0,
+     "explanation": "12 − 5 = 7."
+    },
+    {
+     "id": "t5.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Ola i Ela to bliźniaczki. Razem mają 16 lat. Ile lat będą miały razem za 2 lata?",
+     "options": [
+      "18",
+      "20",
+      "22",
+      "24"
+     ],
+     "correct": 1,
+     "explanation": "Każda z nich będzie starsza o 2 lata, więc 16 + 2 + 2 = 20."
+    },
+    {
+     "id": "t5.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "Maria Skłodowska-Curie była:",
+     "options": [
+      "królową",
+      "pisarką",
+      "piosenkarką",
+      "uczoną"
+     ],
+     "correct": 3,
+     "explanation": "Była uczoną i dostała dwie Nagrody Nobla."
+    },
+    {
+     "id": "t5.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz zapisany z błędem.",
+     "options": [
+      "ogród",
+      "gura",
+      "żółty",
+      "kruk"
+     ],
+     "correct": 1,
+     "explanation": "Poprawnie jest „góra”, przez „ó”. To „ó” jest niewymienne, ale łatwo je zapamiętać: góra, górka, górski – zawsze „ó”.",
+     "check": {
+      "prompt": "Jak napiszesz: g…rka?",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Górka – tak jak góra."
+     }
+    },
+    {
+     "id": "t5.q20",
+     "points": 20,
+     "area": "cz",
+     "text": "1 grudnia był poniedziałek. Jakim dniem tygodnia będzie 15 grudnia?",
+     "options": [
+      "wtorek",
+      "niedziela",
+      "poniedziałek",
+      "sobota"
+     ],
+     "correct": 2,
+     "explanation": "15 grudnia jest dokładnie 2 tygodnie później."
+    },
+    {
+     "id": "t5.q21",
+     "points": 20,
+     "area": "mat",
+     "text": "W kolejce stoi 12 dzieci. Marek jest piąty od początku kolejki. Ile dzieci stoi za Markiem?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "Marek jest piąty, więc przed nim stoją 4 osoby. Za nim stoi 12 − 5 = 7 dzieci.",
+     "picture": {
+      "t": "queue",
+      "n": 12,
+      "pos": 5
+     }
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "name": "Test 6",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t6.q1",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 20 − 7?",
+     "options": [
+      "12",
+      "13",
+      "14",
+      "27"
+     ],
+     "correct": 1,
+     "explanation": "20 − 7 = 13."
+    },
+    {
+     "id": "t6.q2",
+     "points": 10,
+     "area": "prz",
+     "text": "Serce pompuje:",
+     "options": [
+      "krew",
+      "powietrze",
+      "wodę",
+      "jedzenie"
+     ],
+     "correct": 0,
+     "explanation": "Serce pompuje krew do całego ciała. Bije bez przerwy przez całe życie."
+    },
+    {
+     "id": "t6.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "W którym miesiącu są wakacje letnie?",
+     "options": [
+      "w styczniu",
+      "w lipcu",
+      "w marcu",
+      "w listopadzie"
+     ],
+     "correct": 1,
+     "explanation": "Wakacje letnie trwają w lipcu i sierpniu. W styczniu są ferie zimowe."
+    },
+    {
+     "id": "t6.q4",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile łap mają razem 2 psy?",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "correct": 2,
+     "explanation": "Pies ma 4 łapy, więc 2 × 4 = 8."
+    },
+    {
+     "id": "t6.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "kórtka",
+      "kurdka",
+      "kurtka",
+      "kórdka"
+     ],
+     "correct": 2,
+     "explanation": "W kurtce piszemy „u”, bo nie da się go wymienić na „o”. W środku jest „t”, tak jak słyszymy: kurt-ka.",
+     "check": {
+      "prompt": "Jak napiszesz: k…rczak?",
+      "options": [
+       "u",
+       "ó"
+      ],
+      "correct": 0,
+      "feedback": "Kurczak – zwykłe „u”."
+     }
+    },
+    {
+     "id": "t6.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o przeciwnym znaczeniu do wyrazu „gorący”.",
+     "options": [
+      "ciepły",
+      "zimny",
+      "mokry",
+      "ciężki"
+     ],
+     "correct": 1,
+     "explanation": "Przeciwieństwem słowa gorący jest zimny."
+    },
+    {
+     "id": "t6.q7",
+     "points": 10,
+     "area": "prz",
+     "text": "Jesienią liście na drzewach liściastych:",
+     "options": [
+      "zakwitają",
+      "rosną",
+      "zamieniają się w igły",
+      "żółkną i opadają"
+     ],
+     "correct": 3,
+     "explanation": "Jesienią liście żółkną i opadają."
+    },
+    {
+     "id": "t6.q8",
+     "points": 15,
+     "area": "mat",
+     "text": "Babcia ma 3 wnuczki i 2 wnuków. Każdemu dała po 4 cukierki. Ile cukierków rozdała?",
+     "options": [
+      "9",
+      "12",
+      "20",
+      "24"
+     ],
+     "correct": 2,
+     "explanation": "Ma 5 wnucząt, więc 5 × 4 = 20."
+    },
+    {
+     "id": "t6.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę zapada w sen zimowy?",
+     "options": [
+      "jeż",
+      "sarna",
+      "zając",
+      "lis"
+     ],
+     "correct": 0,
+     "explanation": "Jeż przesypia zimę."
+    },
+    {
+     "id": "t6.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Piotr ma więcej kredek niż Jan, a Jan ma tyle samo kredek co Adam. Kto ma najmniej kredek?",
+     "options": [
+      "Piotr",
+      "tylko Jan",
+      "tylko Adam",
+      "Jan i Adam"
+     ],
+     "correct": 3,
+     "explanation": "Jan i Adam mają tyle samo, a obaj mniej niż Piotr."
+    },
+    {
+     "id": "t6.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Gdańsk leży nad:",
+     "options": [
+      "Morzem Bałtyckim",
+      "jeziorem Śniardwy",
+      "Morzem Czarnym",
+      "rzeką Odrą"
+     ],
+     "correct": 0,
+     "explanation": "Gdańsk leży nad Morzem Bałtyckim."
+    },
+    {
+     "id": "t6.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literą „ż”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Żaba, żółw i żołądź mają „ż” – te wyrazy trzeba zapamiętać. Rzeka ma „rz”.",
+     "words": [
+      "…ABA",
+      "…EKA",
+      "…ÓŁW",
+      "…OŁĄDŹ"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: …uk (owad)?",
+      "options": [
+       "ż",
+       "rz"
+      ],
+      "correct": 0,
+      "feedback": "Żuk – przez „ż”."
+     }
+    },
+    {
+     "id": "t6.q13",
+     "points": 15,
+     "area": "cz",
+     "text": "Kasia wyszła z domu o godzinie 7:35 i szła do szkoły 20 minut. O której godzinie była w szkole?",
+     "options": [
+      "7:45",
+      "7:55",
+      "8:05",
+      "8:15"
+     ],
+     "correct": 1,
+     "explanation": "7:35 + 20 minut = 7:55."
+    },
+    {
+     "id": "t6.q14",
+     "points": 15,
+     "area": "mat",
+     "text": "Zaznacz wyraz, który nie pasuje do pozostałych.",
+     "options": [
+      "trójkąt",
+      "kwadrat",
+      "koło",
+      "sześć"
+     ],
+     "correct": 3,
+     "explanation": "Sześć to liczba, a pozostałe to figury."
+    },
+    {
+     "id": "t6.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Gałka lodów kosztuje 4 zł. Zosia kupiła 3 gałki i zapłaciła banknotem 20 zł. Ile reszty dostała?",
+     "options": [
+      "6 zł",
+      "8 zł",
+      "12 zł",
+      "16 zł"
+     ],
+     "correct": 1,
+     "explanation": "Lody kosztowały 3 × 4 = 12 zł, więc reszta to 20 − 12 = 8 zł."
+    },
+    {
+     "id": "t6.q16",
+     "points": 20,
+     "area": "mat",
+     "text": "W rzędzie stoi 5 słupków. Między każdymi dwoma sąsiednimi słupkami są 3 metry. Ile metrów jest od pierwszego do ostatniego słupka?",
+     "options": [
+      "12 m",
+      "15 m",
+      "18 m",
+      "9 m"
+     ],
+     "correct": 0,
+     "explanation": "Między 5 słupkami są tylko 4 odstępy. 4 × 3 m = 12 m.",
+     "picture": {
+      "t": "gaps",
+      "n": 5,
+      "d": "3 m"
+     }
+    },
+    {
+     "id": "t6.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Kot Mruczek jest 2 razy starszy od kota Puszka, który ma 4 lata. Ile lat będą miały oba koty razem za rok?",
+     "options": [
+      "12",
+      "13",
+      "14",
+      "16"
+     ],
+     "correct": 2,
+     "explanation": "Teraz razem mają 8 + 4 = 12 lat. Za rok każdy kot będzie starszy o 1 rok, czyli razem 14."
+    },
+    {
+     "id": "t6.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "Kraków przez wiele lat był:",
+     "options": [
+      "stolicą Polski",
+      "portem morskim",
+      "stolicą Niemiec",
+      "wyspą"
+     ],
+     "correct": 0,
+     "explanation": "Kraków przez setki lat był stolicą Polski. Na Wawelu mieszkali królowie."
+    },
+    {
+     "id": "t6.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz, który można uzupełnić literą „ó”.",
+     "options": [
+      "k…ra",
+      "…lica",
+      "r…ża",
+      "b…t"
+     ],
+     "correct": 2,
+     "explanation": "Różę piszemy przez „ó” – to trzeba zapamiętać. Kura, ulica i but mają zwykłe „u”.",
+     "check": {
+      "prompt": "Jak napiszesz: r…g? (podpowiedź: rogi)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Róg – rogi. Słychać „o”, więc „ó”."
+     }
+    },
+    {
+     "id": "t6.q20",
+     "points": 20,
+     "area": "cz",
+     "text": "Dziś jest sobota. Jaki dzień tygodnia był 9 dni temu?",
+     "options": [
+      "środa",
+      "czwartek",
+      "piątek",
+      "niedziela"
+     ],
+     "correct": 1,
+     "explanation": "7 dni temu też była sobota, a 2 dni wcześniej czwartek."
+    },
+    {
+     "id": "t6.q21",
+     "points": 20,
+     "area": "cz",
+     "text": "Ile razy w ciągu całej doby zegar ze wskazówkami pokazuje godzinę 3:00?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "24"
+     ],
+     "correct": 1,
+     "explanation": "Raz w nocy i raz po południu."
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "name": "Test 7",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t7.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Ile nóg ma owad, na przykład biedronka?",
+     "options": [
+      "6",
+      "4",
+      "8",
+      "10"
+     ],
+     "correct": 0,
+     "explanation": "Każdy owad ma 6 nóg, na przykład biedronka, mrówka i pszczoła. Pająk ma 8 nóg, więc owadem nie jest."
+    },
+    {
+     "id": "t7.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 9 + 6?",
+     "options": [
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "correct": 2,
+     "explanation": "9 + 1 = 10, a 10 + 5 = 15."
+    },
+    {
+     "id": "t7.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Który miesiąc jest pierwszy w roku?",
+     "options": [
+      "grudzień",
+      "luty",
+      "styczeń",
+      "marzec"
+     ],
+     "correct": 2,
+     "explanation": "Rok zaczyna się 1 stycznia. Ostatni miesiąc to grudzień."
+    },
+    {
+     "id": "t7.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o przeciwnym znaczeniu do wyrazu „mokry”.",
+     "options": [
+      "suchy",
+      "zimny",
+      "brudny",
+      "ciężki"
+     ],
+     "correct": 0,
+     "explanation": "Przeciwieństwem słowa mokry jest suchy."
+    },
+    {
+     "id": "t7.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "ołówek",
+      "ołuwek",
+      "olówek",
+      "ołófek"
+     ],
+     "correct": 0,
+     "explanation": "Ołówek ma „ó”, bo pochodzi od słowa ołów – ołowiu. Słychać „o”, więc piszemy „ó”.",
+     "check": {
+      "prompt": "Jak napiszesz: kr…wka? (podpowiedź: krowa)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Krówka – krowa."
+     }
+    },
+    {
+     "id": "t7.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Na półce stało 15 książek. Kasia zdjęła 6. Ile książek zostało na półce?",
+     "options": [
+      "8",
+      "9",
+      "10",
+      "21"
+     ],
+     "correct": 1,
+     "explanation": "15 − 6 = 9."
+    },
+    {
+     "id": "t7.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Jaki znak trzeba wstawić w miejsce kropek: 7 … 4 = 11?",
+     "options": [
+      "−",
+      "+",
+      "<",
+      ">"
+     ],
+     "correct": 1,
+     "explanation": "7 + 4 = 11."
+    },
+    {
+     "id": "t7.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Instrument z klawiszami to:",
+     "options": [
+      "bęben",
+      "fortepian",
+      "flet",
+      "trąbka"
+     ],
+     "correct": 1,
+     "explanation": "Fortepian ma klawisze, białe i czarne. W bęben się uderza, a we flet i trąbkę dmucha."
+    },
+    {
+     "id": "t7.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "Kasia ma 4 pudełka, a w każdym są 3 piłki. Ile piłek ma Kasia?",
+     "options": [
+      "7",
+      "10",
+      "12",
+      "15"
+     ],
+     "correct": 2,
+     "explanation": "4 × 3 = 12."
+    },
+    {
+     "id": "t7.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Ewa przyszła do szkoły przed Martą, a Marta przed Zosią. Która dziewczynka przyszła ostatnia?",
+     "options": [
+      "Ewa",
+      "Marta",
+      "Zosia",
+      "nie da się tego ustalić"
+     ],
+     "correct": 2,
+     "explanation": "Kolejność: Ewa, Marta, Zosia."
+    },
+    {
+     "id": "t7.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Stolicą Włoch jest:",
+     "options": [
+      "Rzym",
+      "Paryż",
+      "Madryt",
+      "Londyn"
+     ],
+     "correct": 0,
+     "explanation": "Stolicą Włoch jest Rzym. Jest tam słynne Koloseum."
+    },
+    {
+     "id": "t7.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literą „ó”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 1,
+     "explanation": "Wóz ma „ó”, bo wozy, a dół ma „ó”, bo doły. Kura i burza mają zwykłe „u”.",
+     "words": [
+      "K…RA",
+      "W…Z",
+      "B…RZA",
+      "D…Ł"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: n…żka? (podpowiedź: noga)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Nóżka – noga."
+     }
+    },
+    {
+     "id": "t7.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Z czego pszczoły robią miód?",
+     "options": [
+      "z liści",
+      "z nektaru kwiatów",
+      "z wody",
+      "z kory drzew"
+     ],
+     "correct": 1,
+     "explanation": "Pszczoły zbierają nektar z kwiatów."
+    },
+    {
+     "id": "t7.q14",
+     "points": 15,
+     "area": "cz",
+     "text": "Ile minut ma pół godziny?",
+     "options": [
+      "15",
+      "20",
+      "30",
+      "50"
+     ],
+     "correct": 2,
+     "explanation": "Godzina ma 60 minut, a połowa to 30."
+    },
+    {
+     "id": "t7.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Ola ma 6 znaczków, a Kuba ma 3 razy więcej. Ile znaczków mają razem?",
+     "options": [
+      "18",
+      "21",
+      "24",
+      "27"
+     ],
+     "correct": 2,
+     "explanation": "Kuba ma 18 znaczków, więc razem mają 6 + 18 = 24."
+    },
+    {
+     "id": "t7.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Który ptak nie potrafi latać?",
+     "options": [
+      "struś",
+      "orzeł",
+      "jaskółka",
+      "sowa"
+     ],
+     "correct": 0,
+     "explanation": "Struś biega szybko, ale nie lata."
+    },
+    {
+     "id": "t7.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Ania ułożyła klocki w 4 rzędach po 5 klocków. Potem dołożyła jeszcze jeden taki sam rząd. Ile klocków ułożyła?",
+     "options": [
+      "20",
+      "24",
+      "25",
+      "30"
+     ],
+     "correct": 2,
+     "explanation": "Teraz ma 5 rzędów po 5 klocków, czyli 25."
+    },
+    {
+     "id": "t7.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Piramidy w Gizie znajdują się w:",
+     "options": [
+      "Grecji",
+      "Egipcie",
+      "Meksyku",
+      "Chinach"
+     ],
+     "correct": 1,
+     "explanation": "Piramidy w Gizie są w Egipcie, w Afryce. Zbudowano je tysiące lat temu."
+    },
+    {
+     "id": "t7.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Który wyraz trzeba zapisać wielką literą?",
+     "options": [
+      "poniedziałek",
+      "lipiec",
+      "tatry",
+      "rower"
+     ],
+     "correct": 2,
+     "explanation": "Nazwy gór, jak Tatry, piszemy wielką literą. Dni tygodnia i miesiące piszemy małą literą.",
+     "check": {
+      "prompt": "Jak napiszesz nazwę morza?",
+      "options": [
+       "Bałtyk",
+       "bałtyk"
+      ],
+      "correct": 0,
+      "feedback": "Nazwy mórz piszemy wielką literą."
+     }
+    },
+    {
+     "id": "t7.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Wiersz „Lokomotywa” napisał:",
+     "options": [
+      "Jan Brzechwa",
+      "Julian Tuwim",
+      "Maria Konopnicka",
+      "Adam Mickiewicz"
+     ],
+     "correct": 1,
+     "explanation": "„Lokomotywę” napisał Julian Tuwim. Napisał też „Ptasie radio”."
+    },
+    {
+     "id": "t7.q21",
+     "points": 20,
+     "area": "ort",
+     "text": "Ile razy trzeba wpisać „rz” w zdaniu: „Na mo…u p…ypłynął …ółw do b…egu”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Morzu – bo morski. Przypłynął i brzegu – „rz” po spółgłoskach p i b. Żółw ma „ż”.",
+     "check": {
+      "prompt": "Jak napiszesz: k…ak?",
+      "options": [
+       "rz",
+       "ż"
+      ],
+      "correct": 0,
+      "feedback": "Krzak – po literze k piszemy „rz”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "name": "Test 8",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t8.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Rośliny do życia potrzebują:",
+     "options": [
+      "wody i światła",
+      "tylko ciemności",
+      "tylko piasku",
+      "soli"
+     ],
+     "correct": 0,
+     "explanation": "Rośliny potrzebują wody i światła, a także powietrza. Bez światła słabną i żółkną."
+    },
+    {
+     "id": "t8.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 16 − 9?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "16 − 6 = 10, a 10 − 3 = 7."
+    },
+    {
+     "id": "t8.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Który dzień tygodnia jest przed niedzielą?",
+     "options": [
+      "poniedziałek",
+      "sobota",
+      "piątek",
+      "wtorek"
+     ],
+     "correct": 1,
+     "explanation": "Przed niedzielą jest sobota. Sobota i niedziela to weekend."
+    },
+    {
+     "id": "t8.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz zdrobnienie wyrazu „kot”.",
+     "options": [
+      "kocur",
+      "kotek",
+      "koty",
+      "kotara"
+     ],
+     "correct": 1,
+     "explanation": "Zdrobnienie to nazwa czegoś małego albo miłego: kot – kotek. Kocur to dorosły kot samiec."
+    },
+    {
+     "id": "t8.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "chomik",
+      "homik",
+      "chomig",
+      "homig"
+     ],
+     "correct": 0,
+     "explanation": "Chomika piszemy przez „ch” – to trzeba zapamiętać. Na końcu jest „k”, bo mówimy „chomika”.",
+     "check": {
+      "prompt": "Jak napiszesz: …mura?",
+      "options": [
+       "ch",
+       "h"
+      ],
+      "correct": 0,
+      "feedback": "Chmura – przez „ch”."
+     }
+    },
+    {
+     "id": "t8.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest połowa z 18?",
+     "options": [
+      "6",
+      "8",
+      "9",
+      "12"
+     ],
+     "correct": 2,
+     "explanation": "9 + 9 = 18."
+    },
+    {
+     "id": "t8.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Która liczba jest największa?",
+     "options": [
+      "45",
+      "54",
+      "44",
+      "49"
+     ],
+     "correct": 1,
+     "explanation": "54 ma najwięcej dziesiątek."
+    },
+    {
+     "id": "t8.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Dyrygent pracuje w:",
+     "options": [
+      "szpitalu",
+      "orkiestrze",
+      "piekarni",
+      "banku"
+     ],
+     "correct": 1,
+     "explanation": "Dyrygent prowadzi orkiestrę i pokazuje muzykom, kiedy i jak grać. Używa do tego batuty."
+    },
+    {
+     "id": "t8.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "W autobusie jechało 12 osób. Na przystanku 5 osób wysiadło, a 3 wsiadły. Ile osób jedzie teraz autobusem?",
+     "options": [
+      "7",
+      "9",
+      "10",
+      "20"
+     ],
+     "correct": 2,
+     "explanation": "12 − 5 = 7, a 7 + 3 = 10."
+    },
+    {
+     "id": "t8.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Mama jest starsza od taty, a babcia jest starsza od mamy. Kto jest najmłodszy?",
+     "options": [
+      "babcia",
+      "mama",
+      "tata",
+      "nie da się tego ustalić"
+     ],
+     "correct": 2,
+     "explanation": "Od najstarszej: babcia, mama, tata."
+    },
+    {
+     "id": "t8.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Morskie Oko to:",
+     "options": [
+      "miasto nad morzem",
+      "jezioro w Tatrach",
+      "rzeka",
+      "wyspa"
+     ],
+     "correct": 1,
+     "explanation": "Morskie Oko to jezioro w Tatrach. Mimo nazwy nie ma nic wspólnego z morzem."
+    },
+    {
+     "id": "t8.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literami „ch”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 1,
+     "explanation": "Mucha ma „ch”, bo muszka, a chmurę trzeba zapamiętać. Herbata i harcerz mają „h”.",
+     "words": [
+      "MU…A",
+      "…ERBATA",
+      "…MURA",
+      "…ARCERZ"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: da…? (podpowiedź: daszek)",
+      "options": [
+       "ch",
+       "h"
+      ],
+      "correct": 0,
+      "feedback": "Dach – daszek. „Ch” wymienia się na „sz”."
+     }
+    },
+    {
+     "id": "t8.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę jest owadem?",
+     "options": [
+      "mrówka",
+      "pająk",
+      "ślimak",
+      "żaba"
+     ],
+     "correct": 0,
+     "explanation": "Mrówka ma 6 nóg, a pająk ma 8."
+    },
+    {
+     "id": "t8.q14",
+     "points": 15,
+     "area": "cz",
+     "text": "Ile dni mają 3 tygodnie?",
+     "options": [
+      "14",
+      "21",
+      "24",
+      "30"
+     ],
+     "correct": 1,
+     "explanation": "3 × 7 = 21."
+    },
+    {
+     "id": "t8.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Zeszyt kosztuje 3 zł, a książka jest 4 razy droższa. Ile trzeba zapłacić za zeszyt i książkę?",
+     "options": [
+      "12 zł",
+      "15 zł",
+      "16 zł",
+      "7 zł"
+     ],
+     "correct": 1,
+     "explanation": "Książka kosztuje 12 zł, więc 3 + 12 = 15 zł."
+    },
+    {
+     "id": "t8.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Od którego zwierzęcia mamy wełnę?",
+     "options": [
+      "kura",
+      "owca",
+      "świnia",
+      "koń"
+     ],
+     "correct": 1,
+     "explanation": "Wełnę daje owca. Z wełny robi się swetry i czapki."
+    },
+    {
+     "id": "t8.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Ola podzieliła 20 cukierków po równo między siebie i 4 koleżanki. Ile cukierków dostała każda dziewczynka?",
+     "options": [
+      "4",
+      "5",
+      "10",
+      "16"
+     ],
+     "correct": 0,
+     "explanation": "Dziewczynek jest 5, a 20 : 5 = 4. Pamiętaj o samej Oli."
+    },
+    {
+     "id": "t8.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Wieża Eiffla znajduje się w:",
+     "options": [
+      "Londynie",
+      "Rzymie",
+      "Paryżu",
+      "Berlinie"
+     ],
+     "correct": 2,
+     "explanation": "Wieża Eiffla stoi w Paryżu, stolicy Francji. Jest z żelaza i ma ponad 300 metrów."
+    },
+    {
+     "id": "t8.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz zapisany z błędem.",
+     "options": [
+      "żeka",
+      "burza",
+      "żaba",
+      "może"
+     ],
+     "correct": 0,
+     "explanation": "Poprawnie piszemy „rzeka”, przez „rz”. To „rz” jest niewymienne, więc trzeba je zapamiętać.",
+     "check": {
+      "prompt": "Jak napiszesz: mo…e? (podpowiedź: mogę)",
+      "options": [
+       "ż",
+       "rz"
+      ],
+      "correct": 0,
+      "feedback": "Może – mogę. „Ż” wymienia się na „g”."
+     }
+    },
+    {
+     "id": "t8.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Wiersz „Na straganie” napisał:",
+     "options": [
+      "Julian Tuwim",
+      "Jan Brzechwa",
+      "Maria Konopnicka",
+      "Adam Mickiewicz"
+     ],
+     "correct": 1,
+     "explanation": "„Na straganie” napisał Jan Brzechwa. Napisał też „Kaczkę dziwaczkę”."
+    },
+    {
+     "id": "t8.q21",
+     "points": 20,
+     "area": "ort",
+     "text": "Ile błędów jest w zdaniu: „Hłopiec kópił żułtą kurtkę”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Poprawnie: Chłopiec kupił żółtą kurtkę. Chłopiec ma „ch”, kupić ma zwykłe „u”, a żółty ma „ż” i „ó”.",
+     "check": {
+      "prompt": "Jak napiszesz: k…pić?",
+      "options": [
+       "u",
+       "ó"
+      ],
+      "correct": 0,
+      "feedback": "Kupić – zwykłe „u”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t9",
+   "name": "Test 9",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t9.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Które warzywo rośnie pod ziemią?",
+     "options": [
+      "pomidor",
+      "marchewka",
+      "ogórek",
+      "papryka"
+     ],
+     "correct": 1,
+     "explanation": "Marchewka rośnie pod ziemią, a nad ziemią widać tylko liście. Pomidor, ogórek i papryka rosną nad ziemią."
+    },
+    {
+     "id": "t9.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 8 + 8?",
+     "options": [
+      "16",
+      "14",
+      "15",
+      "18"
+     ],
+     "correct": 0,
+     "explanation": "8 + 8 = 16."
+    },
+    {
+     "id": "t9.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Jaka pora roku zaczyna się w czerwcu?",
+     "options": [
+      "wiosna",
+      "lato",
+      "jesień",
+      "zima"
+     ],
+     "correct": 1,
+     "explanation": "Lato zaczyna się w czerwcu, około 21 czerwca. To najdłuższy dzień w roku."
+    },
+    {
+     "id": "t9.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz nazywa czynność?",
+     "options": [
+      "czytać",
+      "stół",
+      "zielony",
+      "szybki"
+     ],
+     "correct": 0,
+     "explanation": "Czasownik nazywa czynność: co robi? – czyta. Stół to rzecz, a zielony to cecha."
+    },
+    {
+     "id": "t9.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "wiewiórka",
+      "wiewiurka",
+      "wiewióka",
+      "wiewiórga"
+     ],
+     "correct": 0,
+     "explanation": "Wiewiórkę piszemy przez „ó” i to trzeba zapamiętać. Tak samo jest w słowach ogórek i żółw – tam też „ó” się nie wymienia.",
+     "check": {
+      "prompt": "Jak napiszesz: w…z? (podpowiedź: wozy)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Wóz – wozy."
+     }
+    },
+    {
+     "id": "t9.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 3 × 3?",
+     "options": [
+      "6",
+      "9",
+      "12",
+      "33"
+     ],
+     "correct": 1,
+     "explanation": "3 + 3 + 3 = 9."
+    },
+    {
+     "id": "t9.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 50 − 20?",
+     "options": [
+      "30",
+      "20",
+      "40",
+      "70"
+     ],
+     "correct": 0,
+     "explanation": "5 dziesiątek − 2 dziesiątki = 3 dziesiątki, czyli 30."
+    },
+    {
+     "id": "t9.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Mazur, krakowiak i polonez to:",
+     "options": [
+      "potrawy",
+      "polskie tańce",
+      "rzeki",
+      "góry"
+     ],
+     "correct": 1,
+     "explanation": "To polskie tańce narodowe."
+    },
+    {
+     "id": "t9.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "Kasia ma 18 zł, a Bartek o 5 zł mniej. Ile złotych ma Bartek?",
+     "options": [
+      "11 zł",
+      "13 zł",
+      "23 zł",
+      "15 zł"
+     ],
+     "correct": 1,
+     "explanation": "18 − 5 = 13."
+    },
+    {
+     "id": "t9.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Lalka stoi na prawo od misia, a miś na prawo od piłki. Co stoi najbardziej na lewo?",
+     "options": [
+      "lalka",
+      "miś",
+      "piłka",
+      "nie da się tego ustalić"
+     ],
+     "correct": 2,
+     "explanation": "Od lewej: piłka, miś, lalka."
+    },
+    {
+     "id": "t9.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Polska graniczy z:",
+     "options": [
+      "Niemcami",
+      "Hiszpanią",
+      "Francją",
+      "Włochami"
+     ],
+     "correct": 0,
+     "explanation": "Niemcy są naszym sąsiadem od zachodu."
+    },
+    {
+     "id": "t9.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów można uzupełnić literą „ż”?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2,
+     "explanation": "Może ma „ż”, bo mogę – „ż” wymienia się na „g”. Żyrafę i żółty trzeba zapamiętać. Warzywa mają „rz”.",
+     "words": [
+      "MO…E",
+      "…YRAFA",
+      "WA…YWA",
+      "…ÓŁTY"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz: ksią…ka? (podpowiedź: księga)",
+      "options": [
+       "ż",
+       "rz"
+      ],
+      "correct": 0,
+      "feedback": "Książka – księga. „Ż” wymienia się na „g”."
+     }
+    },
+    {
+     "id": "t9.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Kijanka to młode:",
+     "options": [
+      "ryby",
+      "żaby",
+      "ptaka",
+      "motyla"
+     ],
+     "correct": 1,
+     "explanation": "Z kijanki wyrasta żaba."
+    },
+    {
+     "id": "t9.q14",
+     "points": 15,
+     "area": "cz",
+     "text": "Zegar pokazuje godzinę 10:45. Ile minut brakuje do godziny 11:00?",
+     "options": [
+      "15",
+      "5",
+      "25",
+      "45"
+     ],
+     "correct": 0,
+     "explanation": "Od 10:45 do 11:00 jest 15 minut."
+    },
+    {
+     "id": "t9.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "Piotr ma 4 paczki po 6 naklejek. Rozdał kolegom 5 naklejek. Ile naklejek mu zostało?",
+     "options": [
+      "15",
+      "19",
+      "20",
+      "24"
+     ],
+     "correct": 1,
+     "explanation": "4 × 6 = 24, a 24 − 5 = 19."
+    },
+    {
+     "id": "t9.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Które zwierzę jest ssakiem i żyje w morzu?",
+     "options": [
+      "delfin",
+      "rekin",
+      "karp",
+      "krab"
+     ],
+     "correct": 0,
+     "explanation": "Delfin karmi młode mlekiem, a rekin jest rybą."
+    },
+    {
+     "id": "t9.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "W klasie są 24 osoby. Ławki są dwuosobowe i wszystkie są zajęte. Ile jest ławek?",
+     "options": [
+      "6",
+      "8",
+      "12",
+      "48"
+     ],
+     "correct": 2,
+     "explanation": "24 : 2 = 12."
+    },
+    {
+     "id": "t9.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Kraków leży nad rzeką:",
+     "options": [
+      "Wisłą",
+      "Odrą",
+      "Wartą",
+      "Bugiem"
+     ],
+     "correct": 0,
+     "explanation": "Kraków leży nad Wisłą. Nad Wisłą leży też Warszawa."
+    },
+    {
+     "id": "t9.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz zdanie zapisane poprawnie.",
+     "options": [
+      "W lipcu pojadę do zakopanego.",
+      "W Lipcu pojadę do Zakopanego.",
+      "W lipcu pojadę do Zakopanego.",
+      "w lipcu pojadę do Zakopanego."
+     ],
+     "correct": 2,
+     "explanation": "Nazwy miejscowości, jak Zakopane, piszemy wielką literą. Nazwy miesięcy, jak lipiec, piszemy małą literą.",
+     "check": {
+      "prompt": "Jak napiszesz?",
+      "options": [
+       "w maju",
+       "w Maju"
+      ],
+      "correct": 0,
+      "feedback": "Miesiące piszemy małą literą."
+     }
+    },
+    {
+     "id": "t9.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Pierwszym królem Polski był:",
+     "options": [
+      "Mieszko I",
+      "Bolesław Chrobry",
+      "Kazimierz Wielki",
+      "Jan III Sobieski"
+     ],
+     "correct": 1,
+     "explanation": "Mieszko I był księciem, a pierwszym królem był Bolesław Chrobry."
+    },
+    {
+     "id": "t9.q21",
+     "points": 20,
+     "area": "ort",
+     "text": "W którym wyrazie „ó” wymienia się na „o”?",
+     "options": [
+      "stół",
+      "wiewiórka",
+      "żółw",
+      "ogórek"
+     ],
+     "correct": 0,
+     "explanation": "Stół – stoły: tu „ó” wymienia się na „o”. W wiewiórce, żółwiu i ogórku nie ma wymiany.",
+     "check": {
+      "prompt": "Jak napiszesz: s…l? (podpowiedź: solić)",
+      "options": [
+       "ó",
+       "u"
+      ],
+      "correct": 0,
+      "feedback": "Sól – solić."
+     }
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "name": "Test 10",
+   "group": "general",
+   "grade": 2,
+   "questions": [
+    {
+     "id": "t10.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Liście roślin są najczęściej koloru:",
+     "options": [
+      "niebieskiego",
+      "zielonego",
+      "czarnego",
+      "fioletowego"
+     ],
+     "correct": 1,
+     "explanation": "Liście są zielone, bo mają zielony barwnik – chlorofil. Jesienią wiele liści żółknie."
+    },
+    {
+     "id": "t10.q2",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 13 + 7?",
+     "options": [
+      "20",
+      "19",
+      "21",
+      "10"
+     ],
+     "correct": 0,
+     "explanation": "13 + 7 = 20."
+    },
+    {
+     "id": "t10.q3",
+     "points": 10,
+     "area": "cz",
+     "text": "Który miesiąc jest po sierpniu?",
+     "options": [
+      "wrzesień",
+      "lipiec",
+      "październik",
+      "czerwiec"
+     ],
+     "correct": 0,
+     "explanation": "Po sierpniu jest wrzesień. We wrześniu zaczyna się szkoła."
+    },
+    {
+     "id": "t10.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o podobnym znaczeniu do wyrazu „mały”.",
+     "options": [
+      "ogromny",
+      "niewielki",
+      "wysoki",
+      "ciężki"
+     ],
+     "correct": 1,
+     "explanation": "Niewielki znaczy prawie to samo co mały."
+    },
+    {
+     "id": "t10.q5",
+     "points": 10,
+     "area": "ort",
+     "text": "Zaznacz poprawnie zapisany wyraz.",
+     "options": [
+      "gżyb",
+      "grzyb",
+      "grzyp",
+      "gżyp"
+     ],
+     "correct": 1,
+     "explanation": "Grzyb ma „rz”, bo stoi ono po literze g, a po spółgłoskach zwykle piszemy „rz”. Na końcu jest „b”, bo mówimy „grzyby”.",
+     "check": {
+      "prompt": "Jak napiszesz: g…mot?",
+      "options": [
+       "rz",
+       "ż"
+      ],
+      "correct": 0,
+      "feedback": "Grzmot – po literze g piszemy „rz”."
+     }
+    },
+    {
+     "id": "t10.q6",
+     "points": 10,
+     "area": "mat",
+     "text": "Ile to jest 4 + 4 + 4 + 4?",
+     "options": [
+      "12",
+      "16",
+      "20",
+      "44"
+     ],
+     "correct": 1,
+     "explanation": "4 × 4 = 16."
+    },
+    {
+     "id": "t10.q7",
+     "points": 10,
+     "area": "mat",
+     "text": "Jak zapisać cyframi liczbę „trzydzieści cztery”?",
+     "options": [
+      "43",
+      "34",
+      "304",
+      "340"
+     ],
+     "correct": 1,
+     "explanation": "3 dziesiątki i 4 jedności to 34."
+    },
+    {
+     "id": "t10.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Rzeźbiarz tworzy:",
+     "options": [
+      "rzeźby",
+      "piosenki",
+      "wiersze",
+      "filmy"
+     ],
+     "correct": 0,
+     "explanation": "Rzeźbiarz tworzy rzeźby z kamienia, drewna albo metalu. Piosenki tworzy kompozytor, a wiersze poeta."
+    },
+    {
+     "id": "t10.q9",
+     "points": 15,
+     "area": "mat",
+     "text": "Ola ma 7 lat, a jej mama jest 5 razy starsza. Ile lat ma mama?",
+     "options": [
+      "12",
+      "30",
+      "35",
+      "40"
+     ],
+     "correct": 2,
+     "explanation": "5 × 7 = 35."
+    },
+    {
+     "id": "t10.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Antek jest wyższy od Bartka, Bartek jest wyższy od Czarka, a Czarek jest wyższy od Darka. Kto jest drugi od najwyższego?",
+     "options": [
+      "Antek",
+      "Bartek",
+      "Czarek",
+      "Darek"
+     ],
+     "correct": 1,
+     "explanation": "Od najwyższego: Antek, Bartek, Czarek, Darek."
+    },
+    {
+     "id": "t10.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Na którym kontynencie żyją dziko kangury?",
+     "options": [
+      "w Europie",
+      "w Afryce",
+      "w Australii",
+      "w Azji"
+     ],
+     "correct": 2,
+     "explanation": "Dzikie kangury żyją tylko w Australii. Małe kangury rosną w torbie mamy."
+    },
+    {
+     "id": "t10.q12",
+     "points": 15,
+     "area": "ort",
+     "text": "Ile z tych wyrazów trzeba zapisać wielką literą?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 1,
+     "explanation": "Wielką literą piszemy nazwy miast (Warszawa) i imiona (Ania). Dni tygodnia, jak poniedziałek, piszemy małą literą.",
+     "words": [
+      "warszawa",
+      "kot",
+      "ania",
+      "poniedziałek"
+     ],
+     "check": {
+      "prompt": "Jak napiszesz?",
+      "options": [
+       "w poniedziałek",
+       "w Poniedziałek"
+      ],
+      "correct": 0,
+      "feedback": "Dni tygodnia piszemy małą literą."
+     }
+    },
+    {
+     "id": "t10.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Która część rośliny jest zwykle pod ziemią?",
+     "options": [
+      "kwiat",
+      "liść",
+      "korzeń",
+      "łodyga"
+     ],
+     "correct": 2,
+     "explanation": "Korzeń rośnie pod ziemią i pobiera wodę. Kwiat, liść i łodyga są nad ziemią."
+    },
+    {
+     "id": "t10.q14",
+     "points": 15,
+     "area": "cz",
+     "text": "Ile godzin ma doba?",
+     "options": [
+      "12",
+      "24",
+      "30",
+      "60"
+     ],
+     "correct": 1,
+     "explanation": "Doba ma 24 godziny: dzień i noc razem. Na zegarze wskazówka godzinowa obiega tarczę dwa razy w ciągu doby."
+    },
+    {
+     "id": "t10.q15",
+     "points": 20,
+     "area": "mat",
+     "text": "W ogródku są kury i króliki. Razem mają 5 głów i 14 nóg. Ile jest królików?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 1,
+     "explanation": "3 kury mają 6 nóg, a 2 króliki mają 8 nóg. Razem 14."
+    },
+    {
+     "id": "t10.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Które zwierzę nie jest ssakiem?",
+     "options": [
+      "nietoperz",
+      "wieloryb",
+      "pingwin",
+      "delfin"
+     ],
+     "correct": 2,
+     "explanation": "Pingwin to ptak, choć nie lata. Nietoperz, wieloryb i delfin to ssaki."
+    },
+    {
+     "id": "t10.q17",
+     "points": 20,
+     "area": "mat",
+     "text": "Kubek i talerz kosztują razem 10 zł. Talerz jest o 2 zł droższy od kubka. Ile kosztuje kubek?",
+     "options": [
+      "4 zł",
+      "2 zł",
+      "6 zł",
+      "8 zł"
+     ],
+     "correct": 0,
+     "explanation": "Kubek kosztuje 4 zł, a talerz 6 zł. Razem 10 zł."
+    },
+    {
+     "id": "t10.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Stolicą Niemiec jest:",
+     "options": [
+      "Wiedeń",
+      "Berlin",
+      "Praga",
+      "Monachium"
+     ],
+     "correct": 1,
+     "explanation": "Stolicą Niemiec jest Berlin. Monachium to duże niemieckie miasto, ale nie stolica."
+    },
+    {
+     "id": "t10.q19",
+     "points": 20,
+     "area": "ort",
+     "text": "Zaznacz wyraz, który można uzupełnić literą „h”.",
+     "options": [
+      "mu…a",
+      "…omik",
+      "…ulajnoga",
+      "…mura"
+     ],
+     "correct": 2,
+     "explanation": "Hulajnogę piszemy przez „h” – to trzeba zapamiętać. Mucha ma „ch”, bo muszka, a chomika i chmurę zapamiętujemy.",
+     "check": {
+      "prompt": "Jak napiszesz: …erbata?",
+      "options": [
+       "h",
+       "ch"
+      ],
+      "correct": 0,
+      "feedback": "Herbata – przez „h”."
+     }
+    },
+    {
+     "id": "t10.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Fryderyk Chopin grał najczęściej na:",
+     "options": [
+      "skrzypcach",
+      "fortepianie",
+      "flecie",
+      "gitarze"
+     ],
+     "correct": 1,
+     "explanation": "Chopin był pianistą i grał na fortepianie. Skomponował wiele mazurków i polonezów."
+    },
+    {
+     "id": "t10.q21",
+     "points": 20,
+     "area": "ort",
+     "text": "W którym wyrazie „rz” wymienia się na „r”?",
+     "options": [
+      "rzeka",
+      "morze",
+      "grzyb",
+      "brzeg"
+     ],
+     "correct": 1,
+     "explanation": "Morze – morski: „rz” wymienia się na „r”. Grzyb i brzeg mają „rz” po spółgłosce, a rzekę trzeba zapamiętać.",
+     "check": {
+      "prompt": "Jak napiszesz: dwo…ec? (podpowiedź: dwór)",
+      "options": [
+       "rz",
+       "ż"
+      ],
+      "correct": 0,
+      "feedback": "Dworzec – dwór. „Rz” wymienia się na „r”."
+     }
+    }
+   ]
+  },
+  {
+   "id": "log1",
+   "name": "Logika 1",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "log1.q1",
+     "points": 10,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 2, 4, 6, 8, …?",
+     "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "correct": 1,
+     "explanation": "Każda liczba jest o 2 większa."
+    },
+    {
+     "id": "log1.q2",
+     "points": 10,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 5, 10, 15, 20, …?",
+     "options": [
+      "21",
+      "24",
+      "25",
+      "30"
+     ],
+     "correct": 2,
+     "explanation": "Liczby rosną co 5."
+    },
+    {
+     "id": "log1.q3",
+     "points": 10,
+     "area": "log",
+     "text": "Ptak jest do gniazda, jak pies do…",
+     "options": [
+      "budy",
+      "kości",
+      "smyczy",
+      "ogona"
+     ],
+     "correct": 0,
+     "explanation": "Ptak mieszka w gnieździe, a pies w budzie."
+    },
+    {
+     "id": "log1.q4",
+     "points": 10,
+     "area": "log",
+     "text": "Która figura nie pasuje do pozostałych?",
+     "options": [
+      "kwadrat",
+      "koło",
+      "prostokąt",
+      "trójkąt"
+     ],
+     "correct": 1,
+     "explanation": "Tylko koło nie ma boków ani rogów."
+    },
+    {
+     "id": "log1.q5",
+     "points": 10,
+     "area": "log",
+     "text": "Co będzie dalej: ○ △ ○ △ ○ …?",
+     "options": [
+      "△",
+      "◇",
+      "□",
+      "○"
+     ],
+     "correct": 0,
+     "explanation": "Figury powtarzają się na zmianę."
+    },
+    {
+     "id": "log1.q6",
+     "points": 10,
+     "area": "log",
+     "text": "Każdy kot ma ogon. Mruczek jest kotem. Co z tego wynika?",
+     "options": [
+      "Mruczek jest psem",
+      "nie wiadomo, czy Mruczek ma ogon",
+      "Mruczek ma ogon",
+      "Mruczek nie ma ogona"
+     ],
+     "correct": 2,
+     "explanation": "Skoro każdy kot ma ogon, to Mruczek też."
+    },
+    {
+     "id": "log1.q7",
+     "points": 10,
+     "area": "log",
+     "text": "Ile dni liczymy od poniedziałku do środy, razem z tymi dniami?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "Poniedziałek, wtorek, środa."
+    },
+    {
+     "id": "log1.q8",
+     "points": 15,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 1, 2, 4, 8, …?",
+     "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+     ],
+     "correct": 3,
+     "explanation": "Każda liczba jest 2 razy większa od poprzedniej."
+    },
+    {
+     "id": "log1.q9",
+     "points": 15,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 20, 17, 14, 11, …?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "correct": 1,
+     "explanation": "Liczby maleją co 3."
+    },
+    {
+     "id": "log1.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Ala, Ola i Ela mają psa, kota i rybkę, każda inne zwierzę. Ala nie ma psa ani kota. Ola nie ma psa. Kto ma psa?",
+     "options": [
+      "Ala",
+      "nie da się tego ustalić",
+      "Ela",
+      "Ola"
+     ],
+     "correct": 2,
+     "explanation": "Ala ma rybkę, więc Ola ma kota, a Ela psa."
+    },
+    {
+     "id": "log1.q11",
+     "points": 15,
+     "area": "log",
+     "text": "W szufladzie są 3 czerwone i 3 niebieskie skarpetki. Ile najmniej trzeba wyjąć po ciemku, żeby na pewno mieć dwie w tym samym kolorze?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "correct": 1,
+     "explanation": "Dwie mogą być różne, ale trzecia na pewno pasuje do jednej z nich."
+    },
+    {
+     "id": "log1.q12",
+     "points": 15,
+     "area": "log",
+     "text": "Książka jest do czytania, jak łyżka do…",
+     "options": [
+      "nakrywania",
+      "krojenia",
+      "mycia",
+      "jedzenia"
+     ],
+     "correct": 3,
+     "explanation": "Łyżką jemy."
+    },
+    {
+     "id": "log1.q13",
+     "points": 15,
+     "area": "log",
+     "text": "Wczoraj był wtorek. Jaki dzień będzie pojutrze?",
+     "options": [
+      "czwartek",
+      "piątek",
+      "sobota",
+      "środa"
+     ],
+     "correct": 1,
+     "explanation": "Dziś jest środa, więc pojutrze będzie piątek."
+    },
+    {
+     "id": "log1.q14",
+     "points": 15,
+     "area": "log",
+     "text": "Tomek jest wyższy od Ani, a Basia jest wyższa od Tomka. Kto jest najwyższy?",
+     "options": [
+      "Tomek",
+      "nie da się tego ustalić",
+      "Ania",
+      "Basia"
+     ],
+     "correct": 3,
+     "explanation": "Od najwyższej: Basia, Tomek, Ania."
+    },
+    {
+     "id": "log1.q15",
+     "points": 20,
+     "area": "log",
+     "text": "Ślimak wspina się na słupek wysoki na 5 m. W dzień wchodzi 3 m, a w nocy zsuwa się 2 m. Którego dnia dotrze na szczyt?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "Po 2 dniach i nocach jest na 2 m, a trzeciego dnia wchodzi 3 m i jest na 5 m."
+    },
+    {
+     "id": "log1.q16",
+     "points": 20,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 1, 4, 9, 16, …?",
+     "options": [
+      "20",
+      "24",
+      "25",
+      "32"
+     ],
+     "correct": 2,
+     "explanation": "1×1, 2×2, 3×3, 4×4, więc dalej 5×5 = 25."
+    },
+    {
+     "id": "log1.q17",
+     "points": 20,
+     "area": "log",
+     "text": "Mama ma 3 córki. Każda córka ma jednego brata. Ile dzieci ma mama?",
+     "options": [
+      "3",
+      "4",
+      "6",
+      "7"
+     ],
+     "correct": 1,
+     "explanation": "Wszystkie córki mają tego samego brata, więc są 3 córki i 1 syn."
+    },
+    {
+     "id": "log1.q18",
+     "points": 20,
+     "area": "log",
+     "text": "Kasia stoi w rzędzie. Jest trzecia od lewej i piąta od prawej. Ile dzieci stoi w rzędzie?",
+     "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+     ],
+     "correct": 1,
+     "explanation": "Po lewej stronie Kasi stoją 2 osoby, a po prawej 4. Razem z Kasią jest 2 + 1 + 4 = 7.",
+     "picture": {
+      "t": "queue",
+      "n": 7,
+      "pos": 3,
+      "both": 1
+     }
+    },
+    {
+     "id": "log1.q19",
+     "points": 20,
+     "area": "log",
+     "text": "Zegar spóźnia się 5 minut na każdą godzinę. Ustawiono go dobrze o 8:00. Co pokaże, gdy naprawdę będzie 11:00?",
+     "options": [
+      "10:55",
+      "11:05",
+      "11:15",
+      "10:45"
+     ],
+     "correct": 3,
+     "explanation": "Przez 3 godziny spóźni się 15 minut."
+    },
+    {
+     "id": "log1.q20",
+     "points": 20,
+     "area": "log",
+     "text": "Pod jednym z trzech kubków jest piłka. Na kubku 1 napisano: „Piłka jest tutaj”, na kubku 2: „Piłki tu nie ma”, na kubku 3: „Piłki nie ma pod kubkiem 1”. Tylko jeden napis jest prawdziwy. Gdzie jest piłka?",
+     "options": [
+      "nie da się tego ustalić",
+      "pod kubkiem 2",
+      "pod kubkiem 3",
+      "pod kubkiem 1"
+     ],
+     "correct": 1,
+     "explanation": "Tylko gdy piłka jest pod kubkiem 2, prawdziwy jest dokładnie jeden napis (na kubku 3)."
+    },
+    {
+     "id": "log1.q21",
+     "points": 20,
+     "area": "log",
+     "text": "4 osoby przywitały się uściskiem dłoni, każda z każdą. Ile było uścisków?",
+     "options": [
+      "4",
+      "6",
+      "8",
+      "12"
+     ],
+     "correct": 1,
+     "explanation": "Pierwsza osoba wita 3 osoby, druga jeszcze 2, trzecia 1: 3 + 2 + 1 = 6."
+    }
+   ]
+  },
+  {
+   "id": "log2",
+   "name": "Logika 2",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "log2.q1",
+     "points": 10,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 3, 6, 9, 12, …?",
+     "options": [
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "correct": 2,
+     "explanation": "Liczby rosną co 3."
+    },
+    {
+     "id": "log2.q2",
+     "points": 10,
+     "area": "log",
+     "text": "Co nie pasuje do pozostałych?",
+     "options": [
+      "ziemniak",
+      "gruszka",
+      "jabłko",
+      "śliwka"
+     ],
+     "correct": 0,
+     "explanation": "Ziemniak to warzywo, a reszta to owoce."
+    },
+    {
+     "id": "log2.q3",
+     "points": 10,
+     "area": "log",
+     "text": "Ryba jest do wody, jak ptak do…",
+     "options": [
+      "jajka",
+      "powietrza",
+      "pióra",
+      "gniazda"
+     ],
+     "correct": 1,
+     "explanation": "Ryba pływa w wodzie, a ptak lata w powietrzu."
+    },
+    {
+     "id": "log2.q4",
+     "points": 10,
+     "area": "log",
+     "text": "Co będzie dalej: 1, 1, 2, 2, 3, 3, …?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 1,
+     "explanation": "Każda liczba powtarza się dwa razy."
+    },
+    {
+     "id": "log2.q5",
+     "points": 10,
+     "area": "log",
+     "text": "Wszystkie róże w tym ogrodzie są czerwone. Ta róża rośnie w tym ogrodzie. Jaka jest?",
+     "options": [
+      "nie wiadomo",
+      "czerwona",
+      "biała",
+      "żółta"
+     ],
+     "correct": 1,
+     "explanation": "Skoro wszystkie są czerwone, ta też."
+    },
+    {
+     "id": "log2.q6",
+     "points": 10,
+     "area": "log",
+     "text": "Jaki dzień tygodnia jest trzy dni po piątku?",
+     "options": [
+      "wtorek",
+      "niedziela",
+      "sobota",
+      "poniedziałek"
+     ],
+     "correct": 3,
+     "explanation": "Sobota, niedziela, poniedziałek."
+    },
+    {
+     "id": "log2.q7",
+     "points": 10,
+     "area": "log",
+     "text": "Mam więcej niż 5, a mniej niż 7 cukierków. Ile mam cukierków?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "12"
+     ],
+     "correct": 1,
+     "explanation": "Między 5 a 7 jest tylko 6."
+    },
+    {
+     "id": "log2.q8",
+     "points": 15,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 2, 5, 8, 11, …?",
+     "options": [
+      "12",
+      "13",
+      "14",
+      "15"
+     ],
+     "correct": 2,
+     "explanation": "Liczby rosną co 3."
+    },
+    {
+     "id": "log2.q9",
+     "points": 15,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 64, 32, 16, 8, …?",
+     "options": [
+      "0",
+      "2",
+      "4",
+      "6"
+     ],
+     "correct": 2,
+     "explanation": "Każda liczba to połowa poprzedniej."
+    },
+    {
+     "id": "log2.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Kuba, Tomek i Jaś stoją w kolejce. Tomek nie jest ani pierwszy, ani ostatni. Jaś stoi przed Tomkiem. Kto jest ostatni?",
+     "options": [
+      "Tomek",
+      "Kuba",
+      "Jaś",
+      "nie da się tego ustalić"
+     ],
+     "correct": 1,
+     "explanation": "Tomek jest w środku, Jaś pierwszy, a Kuba ostatni."
+    },
+    {
+     "id": "log2.q11",
+     "points": 15,
+     "area": "log",
+     "text": "Lekarz jest do szpitala, jak nauczyciel do…",
+     "options": [
+      "tablicy",
+      "szkoły",
+      "książki",
+      "ucznia"
+     ],
+     "correct": 1,
+     "explanation": "Lekarz pracuje w szpitalu, a nauczyciel w szkole."
+    },
+    {
+     "id": "log2.q12",
+     "points": 15,
+     "area": "log",
+     "text": "Jutro będzie sobota. Jaki dzień był przedwczoraj?",
+     "options": [
+      "wtorek",
+      "piątek",
+      "środa",
+      "czwartek"
+     ],
+     "correct": 2,
+     "explanation": "Dziś jest piątek, a przedwczoraj była środa."
+    },
+    {
+     "id": "log2.q13",
+     "points": 15,
+     "area": "log",
+     "text": "W pudełku są 4 białe i 5 czarnych kulek. Ile najmniej trzeba wyjąć bez patrzenia, żeby na pewno mieć czarną?",
+     "options": [
+      "2",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 2,
+     "explanation": "Najpierw możesz wyciągnąć wszystkie 4 białe, więc piąta na pewno będzie czarna."
+    },
+    {
+     "id": "log2.q14",
+     "points": 15,
+     "area": "log",
+     "text": "Ile jest liczb dwucyfrowych z dwiema takimi samymi cyframi, jak 11 albo 22?",
+     "options": [
+      "8",
+      "9",
+      "10",
+      "11"
+     ],
+     "correct": 1,
+     "explanation": "11, 22, 33, 44, 55, 66, 77, 88, 99."
+    },
+    {
+     "id": "log2.q15",
+     "points": 20,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 1, 1, 2, 3, 5, 8, …?",
+     "options": [
+      "11",
+      "12",
+      "13",
+      "16"
+     ],
+     "correct": 2,
+     "explanation": "Każda liczba to suma dwóch poprzednich: 5 + 8 = 13."
+    },
+    {
+     "id": "log2.q16",
+     "points": 20,
+     "area": "log",
+     "text": "Celina ma 10 lat. Basia jest od niej o 3 lata młodsza, a Ania o 2 lata starsza od Basi. Ile lat ma Ania?",
+     "options": [
+      "7",
+      "9",
+      "11",
+      "12"
+     ],
+     "correct": 1,
+     "explanation": "Basia ma 7 lat, a Ania 9."
+    },
+    {
+     "id": "log2.q17",
+     "points": 20,
+     "area": "log",
+     "text": "Kasia zjadła połowę swoich cukierków, a potem jeszcze 2. Zostały jej 3. Ile miała na początku?",
+     "options": [
+      "8",
+      "10",
+      "12",
+      "14"
+     ],
+     "correct": 1,
+     "explanation": "Liczymy od końca: 3 + 2 = 5, a 5 to połowa, więc było 10."
+    },
+    {
+     "id": "log2.q18",
+     "points": 20,
+     "area": "log",
+     "text": "Pięcioro dzieci stoi w kółku i każde trzyma za ręce dwoje sąsiadów. Ile jest par trzymających się za ręce?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "10"
+     ],
+     "correct": 1,
+     "explanation": "W kółku z 5 osób jest 5 miejsc, gdzie łączą się ręce."
+    },
+    {
+     "id": "log2.q19",
+     "points": 20,
+     "area": "log",
+     "text": "Tydzień temu był czwartek. Jaki dzień tygodnia będzie za 15 dni?",
+     "options": [
+      "sobota",
+      "niedziela",
+      "czwartek",
+      "piątek"
+     ],
+     "correct": 3,
+     "explanation": "Dziś jest czwartek, a 15 dni to 2 tygodnie i 1 dzień."
+    },
+    {
+     "id": "log2.q20",
+     "points": 20,
+     "area": "log",
+     "text": "Ktoś zjadł ciastko. Ola mówi: „To Ela”. Ela mówi: „To nie ja”. Ula mówi: „To nie ja”. Tylko jedno zdanie jest prawdziwe. Kto zjadł ciastko?",
+     "options": [
+      "nie da się tego ustalić",
+      "Ula",
+      "Ola",
+      "Ela"
+     ],
+     "correct": 1,
+     "explanation": "Tylko gdy zjadła Ula, prawdziwe jest jedno zdanie (Eli)."
+    },
+    {
+     "id": "log2.q21",
+     "points": 20,
+     "area": "log",
+     "text": "Ile kwadratów widać w kwadracie podzielonym na 4 małe kratki (2 na 2)?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+     ],
+     "correct": 1,
+     "explanation": "4 małe kwadraty i 1 duży."
+    }
+   ]
+  },
+  {
+   "id": "log3",
+   "name": "Logika 3",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "log3.q1",
+     "points": 10,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 10, 20, 30, 40, …?",
+     "options": [
+      "41",
+      "45",
+      "50",
+      "60"
+     ],
+     "correct": 2,
+     "explanation": "Liczby rosną co 10."
+    },
+    {
+     "id": "log3.q2",
+     "points": 10,
+     "area": "log",
+     "text": "Co nie pasuje do pozostałych?",
+     "options": [
+      "pies",
+      "krowa",
+      "kot",
+      "wróbel"
+     ],
+     "correct": 3,
+     "explanation": "Wróbel to ptak, a reszta to ssaki."
+    },
+    {
+     "id": "log3.q3",
+     "points": 10,
+     "area": "log",
+     "text": "Nożyczki są do cięcia, jak młotek do…",
+     "options": [
+      "szycia",
+      "krojenia",
+      "wbijania gwoździ",
+      "malowania"
+     ],
+     "correct": 2,
+     "explanation": "Młotkiem wbijamy gwoździe."
+    },
+    {
+     "id": "log3.q4",
+     "points": 10,
+     "area": "log",
+     "text": "Co będzie dalej: ▲ ▲ ● ▲ ▲ ● ▲ ▲ …?",
+     "options": [
+      "●",
+      "■",
+      "▲",
+      "◆"
+     ],
+     "correct": 0,
+     "explanation": "Powtarza się układ: dwa trójkąty i kółko."
+    },
+    {
+     "id": "log3.q5",
+     "points": 10,
+     "area": "log",
+     "text": "Ola jest starsza od Ani. Jaka jest Ania w porównaniu z Olą?",
+     "options": [
+      "starsza",
+      "w tym samym wieku",
+      "młodsza",
+      "nie wiadomo"
+     ],
+     "correct": 2,
+     "explanation": "Jeśli Ola jest starsza, to Ania jest młodsza."
+    },
+    {
+     "id": "log3.q6",
+     "points": 10,
+     "area": "log",
+     "text": "Które zdanie jest zawsze prawdziwe?",
+     "options": [
+      "Każde drzewo ma igły.",
+      "Każdy kwadrat ma 4 boki.",
+      "Każdy ptak lata.",
+      "Każdy kot jest czarny."
+     ],
+     "correct": 1,
+     "explanation": "Kwadrat zawsze ma 4 boki, a struś to ptak, który nie lata."
+    },
+    {
+     "id": "log3.q7",
+     "points": 10,
+     "area": "log",
+     "text": "Jutro będzie czwartek. Jaki dzień był wczoraj?",
+     "options": [
+      "piątek",
+      "wtorek",
+      "poniedziałek",
+      "środa"
+     ],
+     "correct": 1,
+     "explanation": "Dziś jest środa, więc wczoraj był wtorek."
+    },
+    {
+     "id": "log3.q8",
+     "points": 15,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 1, 3, 6, 10, …?",
+     "options": [
+      "13",
+      "14",
+      "15",
+      "16"
+     ],
+     "correct": 2,
+     "explanation": "Dodajemy kolejno 2, 3, 4, a teraz 5."
+    },
+    {
+     "id": "log3.q9",
+     "points": 15,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 100, 90, 81, 73, …?",
+     "options": [
+      "63",
+      "64",
+      "65",
+      "66"
+     ],
+     "correct": 3,
+     "explanation": "Odejmujemy kolejno 10, 9, 8, a teraz 7."
+    },
+    {
+     "id": "log3.q10",
+     "points": 15,
+     "area": "log",
+     "text": "Ewa jest mamą Ali. Ala jest mamą Kuby. Kim jest Ewa dla Kuby?",
+     "options": [
+      "mamą",
+      "ciocią",
+      "babcią",
+      "siostrą"
+     ],
+     "correct": 2,
+     "explanation": "Mama mamy to babcia."
+    },
+    {
+     "id": "log3.q11",
+     "points": 15,
+     "area": "log",
+     "text": "Ciepło jest do zimna, jak dzień do…",
+     "options": [
+      "tygodnia",
+      "nocy",
+      "rana",
+      "słońca"
+     ],
+     "correct": 1,
+     "explanation": "To pary przeciwieństw."
+    },
+    {
+     "id": "log3.q12",
+     "points": 15,
+     "area": "log",
+     "text": "Na półce stoi 5 książek. Zielona stoi w środku. Czerwona stoi na prawo od zielonej, ale nie na końcu. Na którym miejscu od lewej stoi czerwona?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 2,
+     "explanation": "Zielona jest trzecia, więc czerwona może być tylko czwarta."
+    },
+    {
+     "id": "log3.q13",
+     "points": 15,
+     "area": "log",
+     "text": "Dwóch ojców i dwóch synów poszło na ryby. Każdy złowił 1 rybę, a razem złowili 3 ryby. Ile osób łowiło?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "correct": 1,
+     "explanation": "Dziadek, tata i syn: tata jest jednocześnie ojcem i synem."
+    },
+    {
+     "id": "log3.q14",
+     "points": 15,
+     "area": "log",
+     "text": "W ilu liczbach od 1 do 20 występuje cyfra 1?",
+     "options": [
+      "2",
+      "10",
+      "11",
+      "12"
+     ],
+     "correct": 2,
+     "explanation": "1 oraz 10, 11, …, 19, czyli 11 liczb."
+    },
+    {
+     "id": "log3.q15",
+     "points": 20,
+     "area": "log",
+     "text": "Jaka liczba będzie następna: 2, 3, 5, 9, 17, …?",
+     "options": [
+      "25",
+      "26",
+      "33",
+      "34"
+     ],
+     "correct": 2,
+     "explanation": "Dodajemy 1, 2, 4, 8, a teraz 16."
+    },
+    {
+     "id": "log3.q16",
+     "points": 20,
+     "area": "log",
+     "text": "Wiewiórka każdego dnia zbiera 2 razy więcej orzechów niż poprzedniego. Pierwszego dnia zebrała 3. Ile zebrała razem przez 3 dni?",
+     "options": [
+      "12",
+      "18",
+      "21",
+      "24"
+     ],
+     "correct": 2,
+     "explanation": "3 + 6 + 12 = 21."
+    },
+    {
+     "id": "log3.q17",
+     "points": 20,
+     "area": "log",
+     "text": "Za 4 lata Ola będzie 2 razy starsza niż była 2 lata temu. Ile lat ma teraz Ola?",
+     "options": [
+      "6",
+      "8",
+      "10",
+      "12"
+     ],
+     "correct": 1,
+     "explanation": "Sprawdź: 2 lata temu miała 6, a za 4 lata będzie miała 12, czyli 2 razy więcej."
+    },
+    {
+     "id": "log3.q18",
+     "points": 20,
+     "area": "log",
+     "text": "Przed Kasią w kolejce stoją 4 osoby, a za nią 2 razy więcej. Ile osób jest w kolejce?",
+     "options": [
+      "8",
+      "9",
+      "12",
+      "13"
+     ],
+     "correct": 3,
+     "explanation": "Za Kasią stoi 2 × 4 = 8 osób. Razem: 4 przed nią, Kasia i 8 za nią, czyli 13.",
+     "picture": {
+      "t": "queue",
+      "n": 13,
+      "pos": 5
+     }
+    },
+    {
+     "id": "log3.q19",
+     "points": 20,
+     "area": "log",
+     "text": "Pociąg ma 6 wagonów. Wagon Tomka jest czwarty, licząc od lokomotywy. Którym jest, licząc od końca?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "Od końca liczymy: 6, 5, 4, 3 – wagon Tomka jest trzeci. Sprawdź: 6 − 4 + 1 = 3.",
+     "picture": {
+      "t": "queue",
+      "n": 6,
+      "pos": 4,
+      "both": 1
+     }
+    },
+    {
+     "id": "log3.q20",
+     "points": 20,
+     "area": "log",
+     "text": "W jednym z trzech pudełek jest nagroda. Na pudełku A napisano: „Nagroda jest w B”, na B: „Nagroda jest w C”, na C: „Nagroda jest tutaj”. Tylko jeden napis jest prawdziwy. Gdzie jest nagroda?",
+     "options": [
+      "w pudełku C",
+      "w pudełku A",
+      "nie da się tego ustalić",
+      "w pudełku B"
+     ],
+     "correct": 3,
+     "explanation": "Gdyby była w C, prawdziwe byłyby dwa napisy, a w A żaden. Zostaje B."
+    },
+    {
+     "id": "log3.q21",
+     "points": 20,
+     "area": "log",
+     "text": "Ile prostokątów widać w pasku z 3 kratek ułożonych w rzędzie: □□□?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 3,
+     "explanation": "3 pojedyncze, 2 podwójne i 1 potrójny."
+    }
+   ]
+  },
+  {
+   "id": "jez1",
+   "name": "Język 1",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "jez1.q1",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o przeciwnym znaczeniu do „wesoły”.",
+     "options": [
+      "radosny",
+      "głośny",
+      "smutny",
+      "miły"
+     ],
+     "correct": 2,
+     "explanation": "Wesoły – smutny."
+    },
+    {
+     "id": "jez1.q2",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz jest rzeczownikiem (kto? co?)?",
+     "options": [
+      "czytać",
+      "książka",
+      "ładny",
+      "szybko"
+     ],
+     "correct": 1,
+     "explanation": "Książka odpowiada na pytanie „co?”."
+    },
+    {
+     "id": "jez1.q3",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz jest czasownikiem (co robi?)?",
+     "options": [
+      "biegać",
+      "szybki",
+      "wysoko",
+      "droga"
+     ],
+     "correct": 0,
+     "explanation": "Czasownik nazywa czynność i odpowiada na pytanie „co robi?”: biega. Droga to rzecz, a szybki to cecha."
+    },
+    {
+     "id": "jez1.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Ile sylab ma wyraz „samochód”?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "sa-mo-chód."
+    },
+    {
+     "id": "jez1.q5",
+     "points": 10,
+     "area": "jez",
+     "text": "Jak brzmi liczba mnoga wyrazu „dziecko”?",
+     "options": [
+      "dzieciom",
+      "dzieciaki",
+      "dziecka",
+      "dzieci"
+     ],
+     "correct": 3,
+     "explanation": "Jedno dziecko, dużo dzieci."
+    },
+    {
+     "id": "jez1.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz zdrobnienie wyrazu „ręka”.",
+     "options": [
+      "ręczny",
+      "ręce",
+      "rączka",
+      "rękaw"
+     ],
+     "correct": 2,
+     "explanation": "Rączka to mała ręka."
+    },
+    {
+     "id": "jez1.q7",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz jest pierwszy w kolejności alfabetycznej?",
+     "options": [
+      "banan",
+      "daktyl",
+      "arbuz",
+      "cytryna"
+     ],
+     "correct": 2,
+     "explanation": "A jest przed B, C i D."
+    },
+    {
+     "id": "jez1.q8",
+     "points": 15,
+     "area": "jez",
+     "text": "Zaznacz wyraz o podobnym znaczeniu do „mądry”.",
+     "options": [
+      "wesoły",
+      "inteligentny",
+      "silny",
+      "głupi"
+     ],
+     "correct": 1,
+     "explanation": "Mądry i inteligentny znaczą podobnie."
+    },
+    {
+     "id": "jez1.q9",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz jest przymiotnikiem (jaki?)?",
+     "options": [
+      "zieleń",
+      "zielenieć",
+      "zielono",
+      "zielony"
+     ],
+     "correct": 3,
+     "explanation": "Zielony odpowiada na pytanie „jaki?”."
+    },
+    {
+     "id": "jez1.q10",
+     "points": 15,
+     "area": "jez",
+     "text": "Co znaczy „mieć głowę w chmurach”?",
+     "options": [
+      "lecieć samolotem",
+      "marzyć i nie uważać",
+      "być bardzo wysokim",
+      "mieć katar"
+     ],
+     "correct": 1,
+     "explanation": "To związek frazeologiczny o kimś zamyślonym."
+    },
+    {
+     "id": "jez1.q11",
+     "points": 15,
+     "area": "jez",
+     "text": "Które zdanie jest pytające?",
+     "options": [
+      "Czy pójdziesz ze mną do kina?",
+      "Jak pięknie w kinie!",
+      "Idę do kina.",
+      "Idź do kina!"
+     ],
+     "correct": 0,
+     "explanation": "Zdanie pytające kończy się znakiem zapytania."
+    },
+    {
+     "id": "jez1.q12",
+     "points": 15,
+     "area": "jez",
+     "text": "Jaki rodzaj ma rzeczownik „okno”?",
+     "options": [
+      "męski",
+      "żeński",
+      "nie ma rodzaju",
+      "nijaki"
+     ],
+     "correct": 3,
+     "explanation": "Mówimy „to okno”."
+    },
+    {
+     "id": "jez1.q13",
+     "points": 15,
+     "area": "jez",
+     "text": "Który z wyrazów: kot, koń, kawa, kura jest pierwszy w kolejności alfabetycznej?",
+     "options": [
+      "kura",
+      "kawa",
+      "koń",
+      "kot"
+     ],
+     "correct": 1,
+     "explanation": "Druga litera: a jest przed o i u."
+    },
+    {
+     "id": "jez1.q14",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz należy do rodziny wyrazu „las”?",
+     "options": [
+      "laska",
+      "lis",
+      "łasica",
+      "leśniczy"
+     ],
+     "correct": 3,
+     "explanation": "Leśniczy pracuje w lesie."
+    },
+    {
+     "id": "jez1.q15",
+     "points": 20,
+     "area": "jez",
+     "text": "W zdaniu „Mały kotek pije mleko” orzeczeniem jest:",
+     "options": [
+      "pije",
+      "kotek",
+      "mleko",
+      "mały"
+     ],
+     "correct": 0,
+     "explanation": "Orzeczenie mówi, co robi podmiot."
+    },
+    {
+     "id": "jez1.q16",
+     "points": 20,
+     "area": "jez",
+     "text": "W zdaniu „Wczoraj Ania czytała książkę” podmiotem jest:",
+     "options": [
+      "Ania",
+      "książkę",
+      "wczoraj",
+      "czytała"
+     ],
+     "correct": 0,
+     "explanation": "Podmiot mówi, kto wykonuje czynność."
+    },
+    {
+     "id": "jez1.q17",
+     "points": 20,
+     "area": "jez",
+     "text": "Co znaczy „wpaść jak śliwka w kompot”?",
+     "options": [
+      "lubić owoce",
+      "znaleźć się w kłopotach",
+      "szybko biegać",
+      "wpaść do wody"
+     ],
+     "correct": 1,
+     "explanation": "To znaczy wpaść w tarapaty."
+    },
+    {
+     "id": "jez1.q18",
+     "points": 20,
+     "area": "jez",
+     "text": "Ile sylab ma wyraz „hulajnoga”?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 1,
+     "explanation": "hu-laj-no-ga."
+    },
+    {
+     "id": "jez1.q19",
+     "points": 20,
+     "area": "jez",
+     "text": "Liczba mnoga którego wyrazu to „ludzie”?",
+     "options": [
+      "lud",
+      "człowiek",
+      "osoba",
+      "ludek"
+     ],
+     "correct": 1,
+     "explanation": "Jeden człowiek, wielu ludzi."
+    },
+    {
+     "id": "jez1.q20",
+     "points": 20,
+     "area": "jez",
+     "text": "Który wyraz naśladuje dźwięk?",
+     "options": [
+      "pianie",
+      "kukuryku",
+      "dziób",
+      "kogut"
+     ],
+     "correct": 1,
+     "explanation": "Kukuryku naśladuje głos koguta."
+    },
+    {
+     "id": "jez1.q21",
+     "points": 20,
+     "area": "jez",
+     "text": "W którym zdaniu jest błąd?",
+     "options": [
+      "Zjadłem jedno jabłko.",
+      "Kupiłem dwa jabłki.",
+      "Widzę pięć jabłek.",
+      "Mam dwa jabłka."
+     ],
+     "correct": 1,
+     "explanation": "Poprawnie: dwa jabłka."
+    }
+   ]
+  },
+  {
+   "id": "jez2",
+   "name": "Język 2",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "jez2.q1",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o przeciwnym znaczeniu do „ciemny”.",
+     "options": [
+      "mroczny",
+      "jasny",
+      "czarny",
+      "szary"
+     ],
+     "correct": 1,
+     "explanation": "Ciemny – jasny."
+    },
+    {
+     "id": "jez2.q2",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz jest czasownikiem?",
+     "options": [
+      "basen",
+      "mokry",
+      "pływać",
+      "szybko"
+     ],
+     "correct": 2,
+     "explanation": "Czasownik nazywa czynność: co robi? – pływa. Basen to rzecz, a mokry to cecha."
+    },
+    {
+     "id": "jez2.q3",
+     "points": 10,
+     "area": "jez",
+     "text": "Ile sylab ma wyraz „pomidor”?",
+     "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1,
+     "explanation": "po-mi-dor."
+    },
+    {
+     "id": "jez2.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Jak brzmi liczba mnoga wyrazu „pies”?",
+     "options": [
+      "psów",
+      "piesy",
+      "pieski",
+      "psy"
+     ],
+     "correct": 3,
+     "explanation": "Jeden pies, dwa psy."
+    },
+    {
+     "id": "jez2.q5",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz zgrubienie wyrazu „pies”.",
+     "options": [
+      "psisko",
+      "psiak",
+      "piesio",
+      "piesek"
+     ],
+     "correct": 0,
+     "explanation": "Psisko to duży pies, a reszta to zdrobnienia."
+    },
+    {
+     "id": "jez2.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o podobnym znaczeniu do „szybki”.",
+     "options": [
+      "prędki",
+      "cichy",
+      "wolny",
+      "ciężki"
+     ],
+     "correct": 0,
+     "explanation": "Szybki i prędki znaczą podobnie."
+    },
+    {
+     "id": "jez2.q7",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz nazywa uczucie?",
+     "options": [
+      "stół",
+      "radość",
+      "zielony",
+      "biegać"
+     ],
+     "correct": 1,
+     "explanation": "Radość to uczucie."
+    },
+    {
+     "id": "jez2.q8",
+     "points": 15,
+     "area": "jez",
+     "text": "Które zdanie jest rozkazujące?",
+     "options": [
+      "Okno jest zamknięte.",
+      "Czy okno jest zamknięte?",
+      "Jakie ładne okno.",
+      "Zamknij okno!"
+     ],
+     "correct": 3,
+     "explanation": "Zdanie rozkazujące wydaje polecenie."
+    },
+    {
+     "id": "jez2.q9",
+     "points": 15,
+     "area": "jez",
+     "text": "Który rzeczownik jest rodzaju żeńskiego?",
+     "options": [
+      "stół",
+      "książka",
+      "okno",
+      "kot"
+     ],
+     "correct": 1,
+     "explanation": "Mówimy „ta książka”."
+    },
+    {
+     "id": "jez2.q10",
+     "points": 15,
+     "area": "jez",
+     "text": "Co znaczy „trzymać język za zębami”?",
+     "options": [
+      "mieć chory ząb",
+      "ugryźć się w język",
+      "nie mówić za dużo",
+      "myć zęby"
+     ],
+     "correct": 2,
+     "explanation": "To znaczy dochować tajemnicy."
+    },
+    {
+     "id": "jez2.q11",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz odpowiada na pytanie „jak?”",
+     "options": [
+      "szybkość",
+      "szybki",
+      "przyspieszać",
+      "szybko"
+     ],
+     "correct": 3,
+     "explanation": "Jak biegnie? Szybko."
+    },
+    {
+     "id": "jez2.q12",
+     "points": 15,
+     "area": "jez",
+     "text": "Który z wyrazów: mama, malina, mak, miś będzie ostatni w kolejności alfabetycznej?",
+     "options": [
+      "malina",
+      "miś",
+      "mama",
+      "mak"
+     ],
+     "correct": 1,
+     "explanation": "Druga litera: i jest po a."
+    },
+    {
+     "id": "jez2.q13",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz NIE należy do rodziny wyrazu „szkoła”?",
+     "options": [
+      "szkolny",
+      "szkółka",
+      "przedszkole",
+      "szkło"
+     ],
+     "correct": 3,
+     "explanation": "Szkło nie ma związku ze szkołą."
+    },
+    {
+     "id": "jez2.q14",
+     "points": 15,
+     "area": "jez",
+     "text": "Ile liter ma wyraz „chmura”?",
+     "options": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 2,
+     "explanation": "c-h-m-u-r-a to 6 liter."
+    },
+    {
+     "id": "jez2.q15",
+     "points": 20,
+     "area": "jez",
+     "text": "Ile głosek ma wyraz „szczur”?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 1,
+     "explanation": "Głoski: sz, cz, u, r. Liter jest 6, ale głoski są 4."
+    },
+    {
+     "id": "jez2.q16",
+     "points": 20,
+     "area": "jez",
+     "text": "W zdaniu „Pies głośno szczekał na listonosza” orzeczeniem jest:",
+     "options": [
+      "listonosza",
+      "szczekał",
+      "pies",
+      "głośno"
+     ],
+     "correct": 1,
+     "explanation": "Co robił pies? Szczekał."
+    },
+    {
+     "id": "jez2.q17",
+     "points": 20,
+     "area": "jez",
+     "text": "Co znaczy „mieć złote ręce”?",
+     "options": [
+      "być bogatym",
+      "mieć brudne ręce",
+      "nosić złote pierścionki",
+      "umieć dobrze wszystko zrobić"
+     ],
+     "correct": 3,
+     "explanation": "Tak mówimy o kimś zdolnym i zręcznym."
+    },
+    {
+     "id": "jez2.q18",
+     "points": 20,
+     "area": "jez",
+     "text": "Która para to wyrazy o przeciwnym znaczeniu?",
+     "options": [
+      "iść – kroczyć",
+      "wejść – wyjść",
+      "mały – niewielki",
+      "dom – budynek"
+     ],
+     "correct": 1,
+     "explanation": "Wejść i wyjść to przeciwieństwa."
+    },
+    {
+     "id": "jez2.q19",
+     "points": 20,
+     "area": "jez",
+     "text": "Które zdanie jest wykrzyknikowe?",
+     "options": [
+      "Czy słońce już zaszło?",
+      "Słońce zachodzi.",
+      "Słońce zaszło o siódmej.",
+      "Ale piękny zachód słońca!"
+     ],
+     "correct": 3,
+     "explanation": "Zdanie wykrzyknikowe wyraża emocje i kończy się wykrzyknikiem."
+    },
+    {
+     "id": "jez2.q20",
+     "points": 20,
+     "area": "jez",
+     "text": "Rzeczownik „drzwi” występuje:",
+     "options": [
+      "tylko w liczbie mnogiej",
+      "tylko w liczbie pojedynczej",
+      "wcale się nie odmienia",
+      "w obu liczbach"
+     ],
+     "correct": 0,
+     "explanation": "Mówimy „te drzwi”, nawet gdy są jedne."
+    },
+    {
+     "id": "jez2.q21",
+     "points": 20,
+     "area": "jez",
+     "text": "W zdaniu „Na drzewie siedzi mała wiewiórka” podmiotem jest:",
+     "options": [
+      "siedzi",
+      "drzewie",
+      "mała",
+      "wiewiórka"
+     ],
+     "correct": 3,
+     "explanation": "Kto siedzi? Wiewiórka."
+    }
+   ]
+  },
+  {
+   "id": "jez3",
+   "name": "Język 3",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "jez3.q1",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o przeciwnym znaczeniu do „ciepły”.",
+     "options": [
+      "letni",
+      "gorący",
+      "chłodny",
+      "ciepławy"
+     ],
+     "correct": 2,
+     "explanation": "Ciepły – chłodny."
+    },
+    {
+     "id": "jez3.q2",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz jest rzeczownikiem?",
+     "options": [
+      "jechać",
+      "daleko",
+      "rower",
+      "szybki"
+     ],
+     "correct": 2,
+     "explanation": "Rower odpowiada na pytanie „co?”."
+    },
+    {
+     "id": "jez3.q3",
+     "points": 10,
+     "area": "jez",
+     "text": "Ile sylab ma wyraz „lokomotywa”?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 2,
+     "explanation": "lo-ko-mo-ty-wa."
+    },
+    {
+     "id": "jez3.q4",
+     "points": 10,
+     "area": "jez",
+     "text": "Jak brzmi liczba mnoga wyrazu „brat”?",
+     "options": [
+      "bratowie",
+      "brata",
+      "braty",
+      "bracia"
+     ],
+     "correct": 3,
+     "explanation": "Jeden brat, dwaj bracia."
+    },
+    {
+     "id": "jez3.q5",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz zdrobnienie wyrazu „kwiat”.",
+     "options": [
+      "kwiaty",
+      "kwiaciarnia",
+      "kwiecisty",
+      "kwiatek"
+     ],
+     "correct": 3,
+     "explanation": "Kwiatek to mały kwiat."
+    },
+    {
+     "id": "jez3.q6",
+     "points": 10,
+     "area": "jez",
+     "text": "Zaznacz wyraz o podobnym znaczeniu do „dom”.",
+     "options": [
+      "szkoła",
+      "mieszkanie",
+      "ogród",
+      "ulica"
+     ],
+     "correct": 1,
+     "explanation": "W domu i w mieszkaniu się mieszka."
+    },
+    {
+     "id": "jez3.q7",
+     "points": 10,
+     "area": "jez",
+     "text": "Który wyraz nazywa cechę (jaki?)?",
+     "options": [
+      "rosnąć",
+      "wysokość",
+      "wysoki",
+      "wysoko"
+     ],
+     "correct": 2,
+     "explanation": "Jaki? Wysoki."
+    },
+    {
+     "id": "jez3.q8",
+     "points": 15,
+     "area": "jez",
+     "text": "Które zdanie jest oznajmujące?",
+     "options": [
+      "Weź parasol!",
+      "Ale leje!",
+      "Czy pada deszcz?",
+      "Dziś pada deszcz."
+     ],
+     "correct": 3,
+     "explanation": "Zdanie oznajmujące coś stwierdza i kończy się kropką."
+    },
+    {
+     "id": "jez3.q9",
+     "points": 15,
+     "area": "jez",
+     "text": "Który rzeczownik jest rodzaju męskiego?",
+     "options": [
+      "krzesło",
+      "stół",
+      "ławka",
+      "lampa"
+     ],
+     "correct": 1,
+     "explanation": "Mówimy „ten stół”."
+    },
+    {
+     "id": "jez3.q10",
+     "points": 15,
+     "area": "jez",
+     "text": "Co znaczy „mieć muchy w nosie”?",
+     "options": [
+      "mieć katar",
+      "lubić muchy",
+      "być głodnym",
+      "być w złym humorze"
+     ],
+     "correct": 3,
+     "explanation": "Tak mówimy o kimś obrażonym."
+    },
+    {
+     "id": "jez3.q11",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz ma najwięcej sylab?",
+     "options": [
+      "motyl",
+      "rower",
+      "kot",
+      "telewizor"
+     ],
+     "correct": 3,
+     "explanation": "te-le-wi-zor ma 4 sylaby."
+    },
+    {
+     "id": "jez3.q12",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz jest pierwszy w kolejności alfabetycznej?",
+     "options": [
+      "zając",
+      "żaba",
+      "zebra",
+      "źrebak"
+     ],
+     "correct": 0,
+     "explanation": "Kolejność liter to z, ź, ż, a za jest przed ze."
+    },
+    {
+     "id": "jez3.q13",
+     "points": 15,
+     "area": "jez",
+     "text": "Który wyraz należy do rodziny wyrazu „pisać”?",
+     "options": [
+      "pisk",
+      "pisarz",
+      "pies",
+      "piasek"
+     ],
+     "correct": 1,
+     "explanation": "Pisarz pisze książki."
+    },
+    {
+     "id": "jez3.q14",
+     "points": 15,
+     "area": "jez",
+     "text": "Która część mowy odpowiada na pytanie „co robi?”",
+     "options": [
+      "przymiotnik",
+      "liczebnik",
+      "rzeczownik",
+      "czasownik"
+     ],
+     "correct": 3,
+     "explanation": "Czasowniki nazywają czynności."
+    },
+    {
+     "id": "jez3.q15",
+     "points": 20,
+     "area": "jez",
+     "text": "Ile głosek ma wyraz „chleb”?",
+     "options": [
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "correct": 1,
+     "explanation": "Głoski: ch, l, e, b. Liter jest 5."
+    },
+    {
+     "id": "jez3.q16",
+     "points": 20,
+     "area": "jez",
+     "text": "W zdaniu „Wysoki chłopiec kopnął piłkę” przymiotnikiem jest:",
+     "options": [
+      "chłopiec",
+      "kopnął",
+      "wysoki",
+      "piłkę"
+     ],
+     "correct": 2,
+     "explanation": "Jaki chłopiec? Wysoki."
+    },
+    {
+     "id": "jez3.q17",
+     "points": 20,
+     "area": "jez",
+     "text": "Co znaczy „obiecywać gruszki na wierzbie”?",
+     "options": [
+      "dawać prezenty",
+      "dzielić się owocami",
+      "sadzić drzewa",
+      "obiecywać coś niemożliwego"
+     ],
+     "correct": 3,
+     "explanation": "Na wierzbie gruszki nie rosną."
+    },
+    {
+     "id": "jez3.q18",
+     "points": 20,
+     "area": "jez",
+     "text": "Która para to wyrazy o podobnym znaczeniu?",
+     "options": [
+      "dzień – noc",
+      "wysoki – niski",
+      "smutny – przygnębiony",
+      "ciepły – zimny"
+     ],
+     "correct": 2,
+     "explanation": "Smutny i przygnębiony znaczą prawie to samo."
+    },
+    {
+     "id": "jez3.q19",
+     "points": 20,
+     "area": "jez",
+     "text": "W którym zdaniu słowo „zamek” oznacza budowlę?",
+     "options": [
+      "Zamek w kurtce się zepsuł.",
+      "Zapnij zamek w plecaku.",
+      "Król mieszkał w zamku na wzgórzu.",
+      "Klucz nie pasuje do zamka."
+     ],
+     "correct": 2,
+     "explanation": "Zamek ma kilka znaczeń, a budowla to zamek króla."
+    },
+    {
+     "id": "jez3.q20",
+     "points": 20,
+     "area": "jez",
+     "text": "Który wyraz jest liczebnikiem?",
+     "options": [
+      "siedem",
+      "często",
+      "cały",
+      "tydzień"
+     ],
+     "correct": 0,
+     "explanation": "Liczebnik nazywa liczbę."
+    },
+    {
+     "id": "jez3.q21",
+     "points": 20,
+     "area": "jez",
+     "text": "Które zdanie jest złożone?",
+     "options": [
+      "Kuba rysuje kota.",
+      "Ola czyta książkę.",
+      "Ola czyta, a Kuba rysuje.",
+      "Mama gotuje obiad."
+     ],
+     "correct": 2,
+     "explanation": "Zdanie złożone ma dwa orzeczenia: czyta i rysuje."
+    }
+   ]
+  },
+  {
+   "id": "geo1",
+   "name": "Geografia 1",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "geo1.q1",
+     "points": 10,
+     "area": "geo",
+     "text": "Najwyższy szczyt Polski to:",
+     "options": [
+      "Kasprowy Wierch",
+      "Śnieżka",
+      "Rysy",
+      "Giewont"
+     ],
+     "correct": 2,
+     "explanation": "Rysy mają 2499 m n.p.m. i leżą w Tatrach."
+    },
+    {
+     "id": "geo1.q2",
+     "points": 10,
+     "area": "geo",
+     "text": "Polska leży nad Morzem:",
+     "options": [
+      "Czarnym",
+      "Północnym",
+      "Śródziemnym",
+      "Bałtyckim"
+     ],
+     "correct": 3,
+     "explanation": "Polska ma dostęp do Morza Bałtyckiego."
+    },
+    {
+     "id": "geo1.q3",
+     "points": 10,
+     "area": "geo",
+     "text": "Najdłuższa rzeka Polski to:",
+     "options": [
+      "Odra",
+      "Wisła",
+      "Bug",
+      "Warta"
+     ],
+     "correct": 1,
+     "explanation": "Wisła płynie przez całą Polskę, od gór do morza."
+    },
+    {
+     "id": "geo1.q4",
+     "points": 10,
+     "area": "geo",
+     "text": "Kolorem niebieskim na mapie zaznacza się:",
+     "options": [
+      "miasta",
+      "góry",
+      "wody",
+      "lasy"
+     ],
+     "correct": 2,
+     "explanation": "Niebieski oznacza rzeki, jeziora i morza."
+    },
+    {
+     "id": "geo1.q5",
+     "points": 10,
+     "area": "geo",
+     "text": "Po której stronie nieba rano wschodzi Słońce?",
+     "options": [
+      "na północy",
+      "na wschodzie",
+      "na zachodzie",
+      "na południu"
+     ],
+     "correct": 1,
+     "explanation": "Słońce wschodzi na wschodzie, a zachodzi na zachodzie."
+    },
+    {
+     "id": "geo1.q6",
+     "points": 10,
+     "area": "geo",
+     "text": "Ile jest kontynentów na Ziemi?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "Jest 7 kontynentów: Europa, Azja, Afryka, Ameryka Północna, Ameryka Południowa, Australia i Antarktyda."
+    },
+    {
+     "id": "geo1.q7",
+     "points": 10,
+     "area": "geo",
+     "text": "Stolicą Czech jest:",
+     "options": [
+      "Wiedeń",
+      "Budapeszt",
+      "Praga",
+      "Bratysława"
+     ],
+     "correct": 2,
+     "explanation": "Stolicą Czech jest Praga. Czechy to nasz sąsiad od południa."
+    },
+    {
+     "id": "geo1.q8",
+     "points": 15,
+     "area": "geo",
+     "text": "Igła kompasu zawsze wskazuje:",
+     "options": [
+      "wschód",
+      "południe",
+      "zachód",
+      "północ"
+     ],
+     "correct": 3,
+     "explanation": "Igła magnetyczna kompasu wskazuje północ."
+    },
+    {
+     "id": "geo1.q9",
+     "points": 15,
+     "area": "geo",
+     "text": "Największe jezioro w Polsce to:",
+     "options": [
+      "Morskie Oko",
+      "Śniardwy",
+      "Hańcza",
+      "Mamry"
+     ],
+     "correct": 1,
+     "explanation": "Śniardwy leżą na Mazurach."
+    },
+    {
+     "id": "geo1.q10",
+     "points": 15,
+     "area": "geo",
+     "text": "Ile województw ma Polska?",
+     "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+     ],
+     "correct": 2,
+     "explanation": "Polska jest podzielona na 16 województw."
+    },
+    {
+     "id": "geo1.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Półwysep Helski leży nad:",
+     "options": [
+      "jeziorem Śniardwy",
+      "rzeką Wisłą",
+      "Morzem Bałtyckim",
+      "Morzem Czarnym"
+     ],
+     "correct": 2,
+     "explanation": "Hel to wąski pas lądu wchodzący w Morze Bałtyckie."
+    },
+    {
+     "id": "geo1.q12",
+     "points": 15,
+     "area": "geo",
+     "text": "Z którym państwem Polska NIE graniczy?",
+     "options": [
+      "z Litwą",
+      "ze Słowacją",
+      "z Ukrainą",
+      "z Węgrami"
+     ],
+     "correct": 3,
+     "explanation": "Sąsiedzi Polski to Niemcy, Czechy, Słowacja, Ukraina, Białoruś, Litwa i Rosja."
+    },
+    {
+     "id": "geo1.q13",
+     "points": 15,
+     "area": "geo",
+     "text": "Najwyższy szczyt świata to:",
+     "options": [
+      "Kilimandżaro",
+      "Mount Everest",
+      "Mont Blanc",
+      "Rysy"
+     ],
+     "correct": 1,
+     "explanation": "Mount Everest leży w Himalajach."
+    },
+    {
+     "id": "geo1.q14",
+     "points": 15,
+     "area": "geo",
+     "text": "Wisła wypływa z gór:",
+     "options": [
+      "Bieszczadów",
+      "Tatr",
+      "Sudetów",
+      "Beskidów"
+     ],
+     "correct": 3,
+     "explanation": "Źródła Wisły są na Baraniej Górze w Beskidzie Śląskim."
+    },
+    {
+     "id": "geo1.q15",
+     "points": 20,
+     "area": "geo",
+     "text": "Na którym kontynencie leży Egipt?",
+     "options": [
+      "w Ameryce Południowej",
+      "w Europie",
+      "w Afryce",
+      "w Azji"
+     ],
+     "correct": 2,
+     "explanation": "Egipt leży w północno-wschodniej Afryce."
+    },
+    {
+     "id": "geo1.q16",
+     "points": 20,
+     "area": "geo",
+     "text": "Największy ocean na Ziemi to Ocean:",
+     "options": [
+      "Atlantycki",
+      "Arktyczny",
+      "Spokojny",
+      "Indyjski"
+     ],
+     "correct": 2,
+     "explanation": "Ocean Spokojny, czyli Pacyfik, jest największy."
+    },
+    {
+     "id": "geo1.q17",
+     "points": 20,
+     "area": "geo",
+     "text": "Najdłuższa rzeka Europy to:",
+     "options": [
+      "Dunaj",
+      "Wisła",
+      "Ren",
+      "Wołga"
+     ],
+     "correct": 3,
+     "explanation": "Wołga płynie przez Rosję i ma ponad 3500 km."
+    },
+    {
+     "id": "geo1.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Stolicą Hiszpanii jest:",
+     "options": [
+      "Madryt",
+      "Barcelona",
+      "Lizbona",
+      "Sewilla"
+     ],
+     "correct": 0,
+     "explanation": "Stolicą Hiszpanii jest Madryt. Lizbona to stolica Portugalii."
+    },
+    {
+     "id": "geo1.q19",
+     "points": 20,
+     "area": "geo",
+     "text": "Odra uchodzi do:",
+     "options": [
+      "Morza Bałtyckiego",
+      "Dunaju",
+      "Wisły",
+      "Morza Czarnego"
+     ],
+     "correct": 0,
+     "explanation": "Odra wpada do Zalewu Szczecińskiego, który łączy się z Bałtykiem."
+    },
+    {
+     "id": "geo1.q20",
+     "points": 20,
+     "area": "geo",
+     "text": "Kiedy w Polsce jest lato, w Australii jest:",
+     "options": [
+      "jesień",
+      "zima",
+      "lato",
+      "wiosna"
+     ],
+     "correct": 1,
+     "explanation": "Australia leży na drugiej półkuli, więc pory roku są tam odwrotne."
+    },
+    {
+     "id": "geo1.q21",
+     "points": 20,
+     "area": "geo",
+     "text": "Pustynia Sahara leży w:",
+     "options": [
+      "Ameryce Południowej",
+      "Afryce",
+      "Australii",
+      "Azji"
+     ],
+     "correct": 1,
+     "explanation": "Sahara to największa gorąca pustynia na świecie i leży w Afryce."
+    }
+   ]
+  },
+  {
+   "id": "geo2",
+   "name": "Geografia 2 – Polska",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "geo2.q1",
+     "points": 10,
+     "area": "geo",
+     "text": "Gdzie zwykle jest północ na mapie?",
+     "options": [
+      "u góry",
+      "na dole",
+      "po lewej",
+      "po prawej"
+     ],
+     "correct": 0,
+     "explanation": "Mapy rysuje się z północą u góry."
+    },
+    {
+     "id": "geo2.q2",
+     "points": 10,
+     "area": "geo",
+     "text": "Po której stronie nieba zachodzi Słońce?",
+     "options": [
+      "na zachodzie",
+      "na południu",
+      "na północy",
+      "na wschodzie"
+     ],
+     "correct": 0,
+     "explanation": "Słońce zachodzi na zachodzie."
+    },
+    {
+     "id": "geo2.q3",
+     "points": 10,
+     "area": "geo",
+     "text": "Które miasto leży nad morzem?",
+     "options": [
+      "Łódź",
+      "Wrocław",
+      "Gdynia",
+      "Kraków"
+     ],
+     "correct": 2,
+     "explanation": "Gdynia to miasto portowe nad Bałtykiem."
+    },
+    {
+     "id": "geo2.q4",
+     "points": 10,
+     "area": "geo",
+     "text": "Która rzeka płynie przez Warszawę?",
+     "options": [
+      "Wisła",
+      "Bug",
+      "Warta",
+      "Odra"
+     ],
+     "correct": 0,
+     "explanation": "Warszawa leży nad Wisłą."
+    },
+    {
+     "id": "geo2.q5",
+     "points": 10,
+     "area": "geo",
+     "text": "Która kraina w Polsce słynie z wielu jezior?",
+     "options": [
+      "Kujawy",
+      "Śląsk",
+      "Mazury",
+      "Podhale"
+     ],
+     "correct": 2,
+     "explanation": "Mazury to „kraina tysiąca jezior”."
+    },
+    {
+     "id": "geo2.q6",
+     "points": 10,
+     "area": "geo",
+     "text": "Mapa to:",
+     "options": [
+      "plan lekcji",
+      "pomniejszony rysunek terenu widziany z góry",
+      "obraz w muzeum",
+      "kalendarz"
+     ],
+     "correct": 1,
+     "explanation": "Mapa pokazuje teren z góry i w zmniejszeniu."
+    },
+    {
+     "id": "geo2.q7",
+     "points": 10,
+     "area": "geo",
+     "text": "Ile jest głównych kierunków świata?",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "correct": 1,
+     "explanation": "Północ, południe, wschód i zachód."
+    },
+    {
+     "id": "geo2.q8",
+     "points": 15,
+     "area": "geo",
+     "text": "Przez które miasto płynie Odra?",
+     "options": [
+      "Warszawa",
+      "Lublin",
+      "Kraków",
+      "Wrocław"
+     ],
+     "correct": 3,
+     "explanation": "Odra płynie przez Wrocław."
+    },
+    {
+     "id": "geo2.q9",
+     "points": 15,
+     "area": "geo",
+     "text": "Najwyższy szczyt Sudetów to:",
+     "options": [
+      "Tarnica",
+      "Babia Góra",
+      "Rysy",
+      "Śnieżka"
+     ],
+     "correct": 3,
+     "explanation": "Śnieżka ma 1603 m n.p.m."
+    },
+    {
+     "id": "geo2.q10",
+     "points": 15,
+     "area": "geo",
+     "text": "Spływ tratwami w Pieninach odbywa się rzeką:",
+     "options": [
+      "Bug",
+      "Wisła",
+      "Dunajec",
+      "Odra"
+     ],
+     "correct": 2,
+     "explanation": "Flisacy spływają Dunajcem."
+    },
+    {
+     "id": "geo2.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Poznań leży nad rzeką:",
+     "options": [
+      "Warta",
+      "Wisła",
+      "Odra",
+      "Bug"
+     ],
+     "correct": 0,
+     "explanation": "Przez Poznań płynie Warta."
+    },
+    {
+     "id": "geo2.q12",
+     "points": 15,
+     "area": "geo",
+     "text": "Z iloma państwami graniczy Polska?",
+     "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "Niemcy, Czechy, Słowacja, Ukraina, Białoruś, Litwa i Rosja."
+    },
+    {
+     "id": "geo2.q13",
+     "points": 15,
+     "area": "geo",
+     "text": "Morze Bałtyckie łączy się z Oceanem:",
+     "options": [
+      "Atlantyckim",
+      "Spokojnym",
+      "Arktycznym",
+      "Indyjskim"
+     ],
+     "correct": 0,
+     "explanation": "Przez cieśniny i Morze Północne Bałtyk łączy się z Atlantykiem."
+    },
+    {
+     "id": "geo2.q14",
+     "points": 15,
+     "area": "geo",
+     "text": "Pustynia Błędowska leży:",
+     "options": [
+      "w Afryce",
+      "w Australii",
+      "w Polsce",
+      "w Azji"
+     ],
+     "correct": 2,
+     "explanation": "To piaszczysta „pustynia” w województwie małopolskim i śląskim."
+    },
+    {
+     "id": "geo2.q15",
+     "points": 20,
+     "area": "geo",
+     "text": "W których górach leży najdalej na południe wysunięty punkt Polski?",
+     "options": [
+      "w Tatrach",
+      "w Bieszczadach",
+      "w Pieninach",
+      "w Sudetach"
+     ],
+     "correct": 1,
+     "explanation": "To okolice szczytu Opołonek w Bieszczadach."
+    },
+    {
+     "id": "geo2.q16",
+     "points": 20,
+     "area": "geo",
+     "text": "Który kraj jest sąsiadem Polski od wschodu?",
+     "options": [
+      "Białoruś",
+      "Niemcy",
+      "Słowacja",
+      "Czechy"
+     ],
+     "correct": 0,
+     "explanation": "Na wschodzie Polska graniczy z Białorusią i Ukrainą."
+    },
+    {
+     "id": "geo2.q17",
+     "points": 20,
+     "area": "geo",
+     "text": "W którym mieście są Zamek Królewski i Pałac Kultury i Nauki?",
+     "options": [
+      "w Krakowie",
+      "w Warszawie",
+      "w Łodzi",
+      "w Gdańsku"
+     ],
+     "correct": 1,
+     "explanation": "Oba budynki są w Warszawie."
+    },
+    {
+     "id": "geo2.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Słowiński Park Narodowy słynie z:",
+     "options": [
+      "ruchomych wydm",
+      "wodospadów",
+      "wulkanów",
+      "wysokich gór"
+     ],
+     "correct": 0,
+     "explanation": "Wydmy w okolicy Łeby przesuwają się z wiatrem."
+    },
+    {
+     "id": "geo2.q19",
+     "points": 20,
+     "area": "geo",
+     "text": "Stoisz twarzą na północ. Co masz po prawej stronie?",
+     "options": [
+      "południe",
+      "północ",
+      "wschód",
+      "zachód"
+     ],
+     "correct": 2,
+     "explanation": "Za plecami jest południe, a po prawej wschód."
+    },
+    {
+     "id": "geo2.q20",
+     "points": 20,
+     "area": "geo",
+     "text": "Które województwo leży nad morzem?",
+     "options": [
+      "śląskie",
+      "mazowieckie",
+      "pomorskie",
+      "małopolskie"
+     ],
+     "correct": 2,
+     "explanation": "Nad morzem leżą pomorskie, zachodniopomorskie i warmińsko-mazurskie."
+    },
+    {
+     "id": "geo2.q21",
+     "points": 20,
+     "area": "geo",
+     "text": "Skala mapy 1 : 100 oznacza, że 1 cm na mapie to w terenie:",
+     "options": [
+      "100 m",
+      "1 km",
+      "10 cm",
+      "1 m"
+     ],
+     "correct": 3,
+     "explanation": "1 cm × 100 = 100 cm, czyli 1 m."
+    }
+   ]
+  },
+  {
+   "id": "geo3",
+   "name": "Geografia 3 – świat",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "geo3.q1",
+     "points": 10,
+     "area": "geo",
+     "text": "Najzimniejszy kontynent to:",
+     "options": [
+      "Europa",
+      "Afryka",
+      "Antarktyda",
+      "Azja"
+     ],
+     "correct": 2,
+     "explanation": "Antarktydę pokrywa gruby lód."
+    },
+    {
+     "id": "geo3.q2",
+     "points": 10,
+     "area": "geo",
+     "text": "Stolicą Wielkiej Brytanii jest:",
+     "options": [
+      "Londyn",
+      "Dublin",
+      "Edynburg",
+      "Paryż"
+     ],
+     "correct": 0,
+     "explanation": "Stolicą jest Londyn. Dublin to stolica Irlandii."
+    },
+    {
+     "id": "geo3.q3",
+     "points": 10,
+     "area": "geo",
+     "text": "Na którym kontynencie leży Polska?",
+     "options": [
+      "w Ameryce Północnej",
+      "w Europie",
+      "w Afryce",
+      "w Azji"
+     ],
+     "correct": 1,
+     "explanation": "Polska leży w środkowej Europie."
+    },
+    {
+     "id": "geo3.q4",
+     "points": 10,
+     "area": "geo",
+     "text": "Największy kontynent to:",
+     "options": [
+      "Afryka",
+      "Azja",
+      "Europa",
+      "Australia"
+     ],
+     "correct": 1,
+     "explanation": "Azja jest największa i mieszka w niej najwięcej ludzi."
+    },
+    {
+     "id": "geo3.q5",
+     "points": 10,
+     "area": "geo",
+     "text": "Statua Wolności stoi w:",
+     "options": [
+      "Paryżu",
+      "Rzymie",
+      "Nowym Jorku",
+      "Londynie"
+     ],
+     "correct": 2,
+     "explanation": "Statua stoi w Nowym Jorku w USA."
+    },
+    {
+     "id": "geo3.q6",
+     "points": 10,
+     "area": "geo",
+     "text": "Wenecja słynie z:",
+     "options": [
+      "wysokich gór",
+      "kanałów zamiast ulic",
+      "lodowców",
+      "pustyni"
+     ],
+     "correct": 1,
+     "explanation": "W Wenecji pływa się łodziami."
+    },
+    {
+     "id": "geo3.q7",
+     "points": 10,
+     "area": "geo",
+     "text": "Stolicą Ukrainy jest:",
+     "options": [
+      "Lwów",
+      "Kijów",
+      "Mińsk",
+      "Moskwa"
+     ],
+     "correct": 1,
+     "explanation": "Stolicą Ukrainy jest Kijów. Mińsk to stolica Białorusi."
+    },
+    {
+     "id": "geo3.q8",
+     "points": 15,
+     "area": "geo",
+     "text": "Równik dzieli Ziemię na półkulę północną i:",
+     "options": [
+      "dolną",
+      "zachodnią",
+      "wschodnią",
+      "południową"
+     ],
+     "correct": 3,
+     "explanation": "Równik biegnie dookoła środka Ziemi."
+    },
+    {
+     "id": "geo3.q9",
+     "points": 15,
+     "area": "geo",
+     "text": "Najdłuższa rzeka Afryki to:",
+     "options": [
+      "Nil",
+      "Niger",
+      "Amazonka",
+      "Kongo"
+     ],
+     "correct": 0,
+     "explanation": "Nil płynie m.in. przez Egipt."
+    },
+    {
+     "id": "geo3.q10",
+     "points": 15,
+     "area": "geo",
+     "text": "Grenlandię pokrywa głównie:",
+     "options": [
+      "step",
+      "lód",
+      "dżungla",
+      "piasek pustyni"
+     ],
+     "correct": 1,
+     "explanation": "Większość Grenlandii to lądolód."
+    },
+    {
+     "id": "geo3.q11",
+     "points": 15,
+     "area": "geo",
+     "text": "Alpy leżą w:",
+     "options": [
+      "Europie",
+      "Azji",
+      "Afryce",
+      "Ameryce Południowej"
+     ],
+     "correct": 0,
+     "explanation": "Alpy leżą m.in. we Francji, Szwajcarii, Włoszech i Austrii."
+    },
+    {
+     "id": "geo3.q12",
+     "points": 15,
+     "area": "geo",
+     "text": "Stolicą Grecji jest:",
+     "options": [
+      "Saloniki",
+      "Ateny",
+      "Sparta",
+      "Rzym"
+     ],
+     "correct": 1,
+     "explanation": "Stolicą Grecji są Ateny."
+    },
+    {
+     "id": "geo3.q13",
+     "points": 15,
+     "area": "geo",
+     "text": "Który kraj nazywa się krajem kwitnącej wiśni?",
+     "options": [
+      "Chiny",
+      "Korea",
+      "Indie",
+      "Japonia"
+     ],
+     "correct": 3,
+     "explanation": "Japonia słynie z kwitnących wiśni."
+    },
+    {
+     "id": "geo3.q14",
+     "points": 15,
+     "area": "geo",
+     "text": "Wielki Mur znajduje się:",
+     "options": [
+      "w Indiach",
+      "w Egipcie",
+      "w Chinach",
+      "w Japonii"
+     ],
+     "correct": 2,
+     "explanation": "Wielki Mur Chiński ma tysiące kilometrów."
+    },
+    {
+     "id": "geo3.q15",
+     "points": 20,
+     "area": "geo",
+     "text": "Amazonka płynie przez:",
+     "options": [
+      "Australię",
+      "Azję",
+      "Afrykę",
+      "Amerykę Południową"
+     ],
+     "correct": 3,
+     "explanation": "Amazonka płynie przez największą puszczę świata."
+    },
+    {
+     "id": "geo3.q16",
+     "points": 20,
+     "area": "geo",
+     "text": "Największa wyspa świata to:",
+     "options": [
+      "Madagaskar",
+      "Grenlandia",
+      "Wielka Brytania",
+      "Islandia"
+     ],
+     "correct": 1,
+     "explanation": "Grenlandia leży między Atlantykiem a Oceanem Arktycznym."
+    },
+    {
+     "id": "geo3.q17",
+     "points": 20,
+     "area": "geo",
+     "text": "Kanał La Manche oddziela Francję od:",
+     "options": [
+      "Hiszpanii",
+      "Wielkiej Brytanii",
+      "Włoch",
+      "Niemiec"
+     ],
+     "correct": 1,
+     "explanation": "Pod kanałem biegnie tunel kolejowy."
+    },
+    {
+     "id": "geo3.q18",
+     "points": 20,
+     "area": "geo",
+     "text": "Wodospad Niagara leży na granicy USA i:",
+     "options": [
+      "Kuby",
+      "Brazylii",
+      "Meksyku",
+      "Kanady"
+     ],
+     "correct": 3,
+     "explanation": "Niagara leży między USA a Kanadą."
+    },
+    {
+     "id": "geo3.q19",
+     "points": 20,
+     "area": "geo",
+     "text": "Przez który ocean płynie się statkiem z Europy do Ameryki Północnej?",
+     "options": [
+      "Atlantycki",
+      "Indyjski",
+      "Spokojny",
+      "Arktyczny"
+     ],
+     "correct": 0,
+     "explanation": "Ocean Atlantycki leży między Europą a Ameryką."
+    },
+    {
+     "id": "geo3.q20",
+     "points": 20,
+     "area": "geo",
+     "text": "Gdy w Polsce jest południe (12:00), w Nowym Jorku jest:",
+     "options": [
+      "wieczór",
+      "noc",
+      "też południe",
+      "rano"
+     ],
+     "correct": 3,
+     "explanation": "Nowy Jork jest 6 godzin „za” Polską, więc tam jest 6:00."
+    },
+    {
+     "id": "geo3.q21",
+     "points": 20,
+     "area": "geo",
+     "text": "Na którym kontynencie mieszka najwięcej ludzi?",
+     "options": [
+      "w Europie",
+      "w Afryce",
+      "w Azji",
+      "w Ameryce Północnej"
+     ],
+     "correct": 2,
+     "explanation": "W Azji mieszka ponad połowa ludzi na świecie."
+    }
+   ]
+  },
+  {
+   "id": "his1",
+   "name": "Historia 1",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "his1.q1",
+     "points": 10,
+     "area": "kult",
+     "text": "Święto Niepodległości obchodzimy:",
+     "options": [
+      "1 września",
+      "1 czerwca",
+      "3 maja",
+      "11 listopada"
+     ],
+     "correct": 3,
+     "explanation": "11 listopada 1918 roku Polska odzyskała niepodległość."
+    },
+    {
+     "id": "his1.q2",
+     "points": 10,
+     "area": "kult",
+     "text": "Według legendy Lech założył gród:",
+     "options": [
+      "Poznań",
+      "Kraków",
+      "Warszawę",
+      "Gniezno"
+     ],
+     "correct": 3,
+     "explanation": "Lech zobaczył gniazdo orła i nazwał gród Gnieznem."
+    },
+    {
+     "id": "his1.q3",
+     "points": 10,
+     "area": "kult",
+     "text": "Godło Polski to:",
+     "options": [
+      "biały orzeł w koronie na czerwonym tle",
+      "biały lew na czerwonym tle",
+      "czerwony orzeł na białym tle",
+      "czarny orzeł na złotym tle"
+     ],
+     "correct": 0,
+     "explanation": "Biały orzeł ma złotą koronę, złoty dziób i złote szpony. Tło tarczy jest czerwone.",
+     "picture": {
+      "t": "godlo"
+     }
+    },
+    {
+     "id": "his1.q4",
+     "points": 10,
+     "area": "kult",
+     "text": "Legenda o Warsie i Sawie opowiada o powstaniu:",
+     "options": [
+      "Krakowa",
+      "Warszawy",
+      "Torunia",
+      "Gdańska"
+     ],
+     "correct": 1,
+     "explanation": "Od imion Warsa i Sawy pochodzi nazwa Warszawy."
+    },
+    {
+     "id": "his1.q5",
+     "points": 10,
+     "area": "kult",
+     "text": "Smoka wawelskiego według legendy pokonał:",
+     "options": [
+      "król Popiel",
+      "książę Lech",
+      "rybak Wars",
+      "szewczyk Skuba"
+     ],
+     "correct": 3,
+     "explanation": "Szewczyk podrzucił smokowi barana wypchanego siarką."
+    },
+    {
+     "id": "his1.q6",
+     "points": 10,
+     "area": "kult",
+     "text": "Mikołaj Kopernik ogłosił, że:",
+     "options": [
+      "Ziemia jest płaska",
+      "Ziemia krąży wokół Słońca",
+      "Księżyc świeci własnym światłem",
+      "Słońce krąży wokół Ziemi"
+     ],
+     "correct": 1,
+     "explanation": "Kopernik ogłosił, że to Ziemia krąży wokół Słońca. Wcześniej ludzie myśleli, że jest odwrotnie."
+    },
+    {
+     "id": "his1.q7",
+     "points": 10,
+     "area": "kult",
+     "text": "Maria Skłodowska-Curie była pierwszą kobietą, która otrzymała:",
+     "options": [
+      "złoty medal olimpijski",
+      "Nagrodę Nobla",
+      "koronę królewską",
+      "Oscara"
+     ],
+     "correct": 1,
+     "explanation": "Dostała Nagrodę Nobla dwa razy: z fizyki i z chemii."
+    },
+    {
+     "id": "his1.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Pierwszym historycznym władcą Polski był:",
+     "options": [
+      "Krak",
+      "Bolesław Chrobry",
+      "Lech",
+      "Mieszko I"
+     ],
+     "correct": 3,
+     "explanation": "Lech i Krak to postacie z legend, a Mieszko I żył naprawdę."
+    },
+    {
+     "id": "his1.q9",
+     "points": 15,
+     "area": "kult",
+     "text": "Chrzest Polski odbył się w roku:",
+     "options": [
+      "966",
+      "1000",
+      "1410",
+      "1918"
+     ],
+     "correct": 0,
+     "explanation": "Mieszko I przyjął chrzest w 966 roku."
+    },
+    {
+     "id": "his1.q10",
+     "points": 15,
+     "area": "kult",
+     "text": "Bitwa pod Grunwaldem odbyła się w roku:",
+     "options": [
+      "966",
+      "1410",
+      "1683",
+      "1918"
+     ],
+     "correct": 1,
+     "explanation": "Bitwa pod Grunwaldem była 15 lipca 1410 roku."
+    },
+    {
+     "id": "his1.q11",
+     "points": 15,
+     "area": "kult",
+     "text": "Pod Grunwaldem wojska polskie i litewskie walczyły z:",
+     "options": [
+      "Krzyżakami",
+      "Szwedami",
+      "Turkami",
+      "Tatarami"
+     ],
+     "correct": 0,
+     "explanation": "Pod Grunwaldem pokonano zakon krzyżacki."
+    },
+    {
+     "id": "his1.q12",
+     "points": 15,
+     "area": "kult",
+     "text": "Polska odzyskała niepodległość w roku:",
+     "options": [
+      "1410",
+      "1791",
+      "1918",
+      "1945"
+     ],
+     "correct": 2,
+     "explanation": "Po 123 latach niewoli Polska odzyskała niepodległość w 1918 roku."
+    },
+    {
+     "id": "his1.q13",
+     "points": 15,
+     "area": "kult",
+     "text": "Według legendy króla Popiela zjadły:",
+     "options": [
+      "myszy",
+      "smoki",
+      "wilki",
+      "kruki"
+     ],
+     "correct": 0,
+     "explanation": "Popiel schronił się w wieży, a myszy dostały się do niej i go zjadły."
+    },
+    {
+     "id": "his1.q14",
+     "points": 15,
+     "area": "kult",
+     "text": "O którym królu mówi się, że „zastał Polskę drewnianą, a zostawił murowaną”?",
+     "options": [
+      "Jan III Sobieski",
+      "Bolesław Chrobry",
+      "Władysław Jagiełło",
+      "Kazimierz Wielki"
+     ],
+     "correct": 3,
+     "explanation": "Kazimierz Wielki zbudował wiele zamków i murów miejskich."
+    },
+    {
+     "id": "his1.q15",
+     "points": 20,
+     "area": "kult",
+     "text": "Konstytucja 3 Maja została uchwalona w roku:",
+     "options": [
+      "966",
+      "1410",
+      "1791",
+      "1918"
+     ],
+     "correct": 2,
+     "explanation": "Była to pierwsza taka konstytucja w Europie."
+    },
+    {
+     "id": "his1.q16",
+     "points": 20,
+     "area": "kult",
+     "text": "Król Jan III Sobieski wsławił się zwycięstwem pod:",
+     "options": [
+      "Grunwaldem",
+      "Wiedniem",
+      "Cedynią",
+      "Płowcami"
+     ],
+     "correct": 1,
+     "explanation": "W 1683 roku pokonał Turków pod Wiedniem."
+    },
+    {
+     "id": "his1.q17",
+     "points": 20,
+     "area": "kult",
+     "text": "Józef Piłsudski jest związany przede wszystkim z:",
+     "options": [
+      "Konstytucją 3 Maja",
+      "chrztem Polski",
+      "bitwą pod Grunwaldem",
+      "odzyskaniem niepodległości"
+     ],
+     "correct": 3,
+     "explanation": "Piłsudski był Naczelnikiem Państwa w odrodzonej Polsce."
+    },
+    {
+     "id": "his1.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "Słowa „Mazurka Dąbrowskiego” napisał:",
+     "options": [
+      "Józef Wybicki",
+      "Henryk Dąbrowski",
+      "Adam Mickiewicz",
+      "Juliusz Słowacki"
+     ],
+     "correct": 0,
+     "explanation": "Józef Wybicki napisał pieśń w 1797 roku we Włoszech."
+    },
+    {
+     "id": "his1.q19",
+     "points": 20,
+     "area": "kult",
+     "text": "Który król przeniósł stolicę z Krakowa do Warszawy?",
+     "options": [
+      "Stefan Batory",
+      "Kazimierz Wielki",
+      "Zygmunt III Waza",
+      "Mieszko I"
+     ],
+     "correct": 2,
+     "explanation": "Zygmunt III Waza przeniósł dwór do Warszawy około 1596 roku."
+    },
+    {
+     "id": "his1.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Kolumna Zygmunta stoi w:",
+     "options": [
+      "Krakowie",
+      "Poznaniu",
+      "Warszawie",
+      "Gdańsku"
+     ],
+     "correct": 2,
+     "explanation": "Kolumna stoi na placu Zamkowym w Warszawie."
+    },
+    {
+     "id": "his1.q21",
+     "points": 20,
+     "area": "kult",
+     "text": "Która kolejność wydarzeń jest prawidłowa (od najdawniejszego)?",
+     "options": [
+      "Grunwald, chrzest Polski, Konstytucja 3 Maja, niepodległość",
+      "chrzest Polski, Konstytucja 3 Maja, Grunwald, niepodległość",
+      "chrzest Polski, Grunwald, Konstytucja 3 Maja, niepodległość",
+      "niepodległość, Konstytucja 3 Maja, Grunwald, chrzest Polski"
+     ],
+     "correct": 2,
+     "explanation": "966, potem 1410, 1791 i 1918."
+    }
+   ]
+  },
+  {
+   "id": "his2",
+   "name": "Historia 2",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "his2.q1",
+     "points": 10,
+     "area": "kult",
+     "text": "Święto Konstytucji 3 Maja obchodzimy:",
+     "options": [
+      "1 maja",
+      "3 maja",
+      "11 listopada",
+      "15 sierpnia"
+     ],
+     "correct": 1,
+     "explanation": "Konstytucję uchwalono 3 maja 1791 roku."
+    },
+    {
+     "id": "his2.q2",
+     "points": 10,
+     "area": "kult",
+     "text": "Legendarnym założycielem Krakowa był:",
+     "options": [
+      "Lech",
+      "Krak",
+      "Popiel",
+      "Wars"
+     ],
+     "correct": 1,
+     "explanation": "Od imienia Kraka pochodzi nazwa Krakowa."
+    },
+    {
+     "id": "his2.q3",
+     "points": 10,
+     "area": "kult",
+     "text": "Barwy narodowe Polski to:",
+     "options": [
+      "czerwień i zieleń",
+      "biel i niebieski",
+      "biel i czerwień",
+      "żółć i niebieski"
+     ],
+     "correct": 2,
+     "explanation": "Biel i czerwień to barwy Polski. Na fladze biały pas jest na górze, a czerwony na dole.",
+     "picture": {
+      "t": "flaga"
+     }
+    },
+    {
+     "id": "his2.q4",
+     "points": 10,
+     "area": "kult",
+     "text": "Gdzie koronowano większość królów Polski?",
+     "options": [
+      "w Warszawie",
+      "w Krakowie",
+      "w Gnieźnie",
+      "w Poznaniu"
+     ],
+     "correct": 1,
+     "explanation": "Koronacje odbywały się w katedrze na Wawelu."
+    },
+    {
+     "id": "his2.q5",
+     "points": 10,
+     "area": "kult",
+     "text": "Średniowieczny rycerz w czasie walki nosił:",
+     "options": [
+      "zbroję",
+      "garnitur",
+      "mundur strażaka",
+      "skafander"
+     ],
+     "correct": 0,
+     "explanation": "Zbroja chroniła rycerza."
+    },
+    {
+     "id": "his2.q6",
+     "points": 10,
+     "area": "kult",
+     "text": "Legenda o Złotej Kaczce dotyczy:",
+     "options": [
+      "Warszawy",
+      "Torunia",
+      "Gdańska",
+      "Krakowa"
+     ],
+     "correct": 0,
+     "explanation": "Złota Kaczka mieszkała w podziemiach Warszawy."
+    },
+    {
+     "id": "his2.q7",
+     "points": 10,
+     "area": "kult",
+     "text": "Toruń to rodzinne miasto:",
+     "options": [
+      "Mikołaja Kopernika",
+      "Fryderyka Chopina",
+      "Jana Pawła II",
+      "Marii Skłodowskiej-Curie"
+     ],
+     "correct": 0,
+     "explanation": "Kopernik urodził się w Toruniu w 1473 roku."
+    },
+    {
+     "id": "his2.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Fryderyk Chopin urodził się w:",
+     "options": [
+      "Gdańsku",
+      "Żelazowej Woli",
+      "Paryżu",
+      "Krakowie"
+     ],
+     "correct": 1,
+     "explanation": "Żelazowa Wola leży niedaleko Warszawy."
+    },
+    {
+     "id": "his2.q9",
+     "points": 15,
+     "area": "kult",
+     "text": "Maria Skłodowska-Curie urodziła się w:",
+     "options": [
+      "Warszawie",
+      "Paryżu",
+      "Toruniu",
+      "Krakowie"
+     ],
+     "correct": 0,
+     "explanation": "Urodziła się w Warszawie, a pracowała w Paryżu."
+    },
+    {
+     "id": "his2.q10",
+     "points": 15,
+     "area": "kult",
+     "text": "Żoną Mieszka I była czeska księżniczka:",
+     "options": [
+      "Bona",
+      "Dobrawa",
+      "Wanda",
+      "Jadwiga"
+     ],
+     "correct": 1,
+     "explanation": "Dzięki Dobrawie Mieszko przyjął chrzest."
+    },
+    {
+     "id": "his2.q11",
+     "points": 15,
+     "area": "kult",
+     "text": "Królowa Jadwiga była żoną:",
+     "options": [
+      "Jana III Sobieskiego",
+      "Mieszka I",
+      "Kazimierza Wielkiego",
+      "Władysława Jagiełły"
+     ],
+     "correct": 3,
+     "explanation": "Ich ślub połączył Polskę i Litwę."
+    },
+    {
+     "id": "his2.q12",
+     "points": 15,
+     "area": "kult",
+     "text": "Która królowa przywiozła z Włoch do Polski wiele warzyw, stąd nazwa „włoszczyzna”?",
+     "options": [
+      "Jadwiga",
+      "Marysieńka",
+      "Dobrawa",
+      "Bona Sforza"
+     ],
+     "correct": 3,
+     "explanation": "Królowa Bona była Włoszką."
+    },
+    {
+     "id": "his2.q13",
+     "points": 15,
+     "area": "kult",
+     "text": "Hejnał mariacki grany jest z wieży kościoła w:",
+     "options": [
+      "Warszawie",
+      "Krakowie",
+      "Gdańsku",
+      "Gnieźnie"
+     ],
+     "correct": 1,
+     "explanation": "Hejnał gra się co godzinę z wieży kościoła Mariackiego."
+    },
+    {
+     "id": "his2.q14",
+     "points": 15,
+     "area": "kult",
+     "text": "Według legendy Wanda była córką:",
+     "options": [
+      "Lecha",
+      "Popiela",
+      "Kraka",
+      "Piasta"
+     ],
+     "correct": 2,
+     "explanation": "Wanda, „co nie chciała Niemca”, była córką Kraka."
+    },
+    {
+     "id": "his2.q15",
+     "points": 20,
+     "area": "kult",
+     "text": "Pierwszą polską dynastią władców byli:",
+     "options": [
+      "Habsburgowie",
+      "Jagiellonowie",
+      "Wazowie",
+      "Piastowie"
+     ],
+     "correct": 3,
+     "explanation": "Mieszko I i Bolesław Chrobry byli Piastami."
+    },
+    {
+     "id": "his2.q16",
+     "points": 20,
+     "area": "kult",
+     "text": "Ile lat minęło od chrztu Polski (966) do bitwy pod Grunwaldem (1410)?",
+     "options": [
+      "434",
+      "444",
+      "454",
+      "544"
+     ],
+     "correct": 1,
+     "explanation": "1410 − 966 = 444."
+    },
+    {
+     "id": "his2.q17",
+     "points": 20,
+     "area": "kult",
+     "text": "Akademię Krakowską założył w 1364 roku król:",
+     "options": [
+      "Kazimierz Wielki",
+      "Bolesław Chrobry",
+      "Władysław Jagiełło",
+      "Zygmunt Stary"
+     ],
+     "correct": 0,
+     "explanation": "Dziś to Uniwersytet Jagielloński."
+    },
+    {
+     "id": "his2.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "Dzwon Zygmunt wisi:",
+     "options": [
+      "w katedrze na Wawelu",
+      "w kościele w Gnieźnie",
+      "na Jasnej Górze",
+      "w Pałacu Kultury"
+     ],
+     "correct": 0,
+     "explanation": "To najsłynniejszy polski dzwon."
+    },
+    {
+     "id": "his2.q19",
+     "points": 20,
+     "area": "kult",
+     "text": "Papież Jan Paweł II urodził się w:",
+     "options": [
+      "Wadowicach",
+      "Warszawie",
+      "Gnieźnie",
+      "Krakowie"
+     ],
+     "correct": 0,
+     "explanation": "Karol Wojtyła urodził się w Wadowicach."
+    },
+    {
+     "id": "his2.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Ile mniej więcej lat trwały zabory?",
+     "options": [
+      "10 lat",
+      "50 lat",
+      "123 lata",
+      "300 lat"
+     ],
+     "correct": 2,
+     "explanation": "Od 1795 do 1918 roku."
+    },
+    {
+     "id": "his2.q21",
+     "points": 20,
+     "area": "kult",
+     "text": "Która kolejność władców jest prawidłowa (od najdawniejszego)?",
+     "options": [
+      "Mieszko I, Bolesław Chrobry, Kazimierz Wielki, Jan III Sobieski",
+      "Bolesław Chrobry, Mieszko I, Kazimierz Wielki, Jan III Sobieski",
+      "Mieszko I, Kazimierz Wielki, Bolesław Chrobry, Jan III Sobieski",
+      "Mieszko I, Bolesław Chrobry, Jan III Sobieski, Kazimierz Wielki"
+     ],
+     "correct": 0,
+     "explanation": "Mieszko I był ojcem Chrobrego, Kazimierz żył w XIV wieku, a Sobieski w XVII wieku."
+    }
+   ]
+  },
+  {
+   "id": "his3",
+   "name": "Historia 3",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "his3.q1",
+     "points": 10,
+     "area": "kult",
+     "text": "Polski hymn zaczyna się od słów:",
+     "options": [
+      "„Boże, coś Polskę”",
+      "„Sto lat, sto lat”",
+      "„Nie rzucim ziemi”",
+      "„Jeszcze Polska nie zginęła”"
+     ],
+     "correct": 3,
+     "explanation": "To pierwsze słowa „Mazurka Dąbrowskiego”."
+    },
+    {
+     "id": "his3.q2",
+     "points": 10,
+     "area": "kult",
+     "text": "Dzień Flagi obchodzimy:",
+     "options": [
+      "1 czerwca",
+      "2 maja",
+      "3 maja",
+      "11 listopada"
+     ],
+     "correct": 1,
+     "explanation": "Dzień Flagi to 2 maja."
+    },
+    {
+     "id": "his3.q3",
+     "points": 10,
+     "area": "kult",
+     "text": "Kto napisał „Pana Tadeusza”?",
+     "options": [
+      "Jan Brzechwa",
+      "Henryk Sienkiewicz",
+      "Julian Tuwim",
+      "Adam Mickiewicz"
+     ],
+     "correct": 3,
+     "explanation": "„Pan Tadeusz” to epopeja Mickiewicza."
+    },
+    {
+     "id": "his3.q4",
+     "points": 10,
+     "area": "kult",
+     "text": "Malbork słynie z:",
+     "options": [
+      "kopalni soli",
+      "wysokich gór",
+      "plaży",
+      "zamku krzyżackiego"
+     ],
+     "correct": 3,
+     "explanation": "To jeden z największych zamków z cegły na świecie."
+    },
+    {
+     "id": "his3.q5",
+     "points": 10,
+     "area": "kult",
+     "text": "Kopalnia soli w Wieliczce leży niedaleko:",
+     "options": [
+      "Poznania",
+      "Warszawy",
+      "Krakowa",
+      "Gdańska"
+     ],
+     "correct": 2,
+     "explanation": "Wieliczka leży tuż obok Krakowa."
+    },
+    {
+     "id": "his3.q6",
+     "points": 10,
+     "area": "kult",
+     "text": "Kim był Pan Twardowski?",
+     "options": [
+      "postacią z legendy, która trafiła na Księżyc",
+      "sportowcem",
+      "królem Polski",
+      "malarzem"
+     ],
+     "correct": 0,
+     "explanation": "Według legendy Twardowski siedzi na Księżycu."
+    },
+    {
+     "id": "his3.q7",
+     "points": 10,
+     "area": "kult",
+     "text": "Co przedstawia herb Warszawy?",
+     "options": [
+      "syrenkę",
+      "niedźwiedzia",
+      "orła",
+      "smoka"
+     ],
+     "correct": 0,
+     "explanation": "Warszawska Syrenka ma miecz i tarczę."
+    },
+    {
+     "id": "his3.q8",
+     "points": 15,
+     "area": "kult",
+     "text": "Kto napisał „W pustyni i w puszczy”?",
+     "options": [
+      "Maria Konopnicka",
+      "Bolesław Prus",
+      "Adam Mickiewicz",
+      "Henryk Sienkiewicz"
+     ],
+     "correct": 3,
+     "explanation": "To powieść o Stasiu i Nel."
+    },
+    {
+     "id": "his3.q9",
+     "points": 15,
+     "area": "kult",
+     "text": "Kto namalował obraz „Bitwa pod Grunwaldem”?",
+     "options": [
+      "Józef Chełmoński",
+      "Jan Matejko",
+      "Leonardo da Vinci",
+      "Stanisław Wyspiański"
+     ],
+     "correct": 1,
+     "explanation": "Jan Matejko malował sceny z historii Polski."
+    },
+    {
+     "id": "his3.q10",
+     "points": 15,
+     "area": "kult",
+     "text": "Pierwszym Polakiem w kosmosie był:",
+     "options": [
+      "Jurij Gagarin",
+      "Neil Armstrong",
+      "Mirosław Hermaszewski",
+      "Robert Lewandowski"
+     ],
+     "correct": 2,
+     "explanation": "Hermaszewski poleciał w kosmos w 1978 roku."
+    },
+    {
+     "id": "his3.q11",
+     "points": 15,
+     "area": "kult",
+     "text": "Stanisław Moniuszko był:",
+     "options": [
+      "malarzem",
+      "kompozytorem",
+      "królem",
+      "astronomem"
+     ],
+     "correct": 1,
+     "explanation": "Skomponował m.in. operę „Straszny dwór”."
+    },
+    {
+     "id": "his3.q12",
+     "points": 15,
+     "area": "kult",
+     "text": "Ignacy Łukasiewicz wynalazł:",
+     "options": [
+      "samochód",
+      "lampę naftową",
+      "żarówkę",
+      "telefon"
+     ],
+     "correct": 1,
+     "explanation": "Lampa naftowa oświetlała domy i szpitale."
+    },
+    {
+     "id": "his3.q13",
+     "points": 15,
+     "area": "kult",
+     "text": "Z czego słynie Toruń?",
+     "options": [
+      "z krówek",
+      "z pierników",
+      "z obwarzanków",
+      "z oscypków"
+     ],
+     "correct": 1,
+     "explanation": "Toruńskie pierniki są znane od wieków."
+    },
+    {
+     "id": "his3.q14",
+     "points": 15,
+     "area": "kult",
+     "text": "Zamek w Malborku zbudowali:",
+     "options": [
+      "Krzyżacy",
+      "Tatarzy",
+      "Rzymianie",
+      "Szwedzi"
+     ],
+     "correct": 0,
+     "explanation": "Był siedzibą zakonu krzyżackiego."
+    },
+    {
+     "id": "his3.q15",
+     "points": 20,
+     "area": "kult",
+     "text": "Henryk Sienkiewicz otrzymał:",
+     "options": [
+      "Nagrodę Nobla",
+      "złoty medal olimpijski",
+      "koronę królewską",
+      "Oscara"
+     ],
+     "correct": 0,
+     "explanation": "Dostał literacką Nagrodę Nobla w 1905 roku."
+    },
+    {
+     "id": "his3.q16",
+     "points": 20,
+     "area": "kult",
+     "text": "W którym roku Polska wstąpiła do Unii Europejskiej?",
+     "options": [
+      "1918",
+      "1989",
+      "2004",
+      "2014"
+     ],
+     "correct": 2,
+     "explanation": "Polska jest w Unii od 1 maja 2004 roku."
+    },
+    {
+     "id": "his3.q17",
+     "points": 20,
+     "area": "kult",
+     "text": "Westerplatte jest związane z:",
+     "options": [
+      "Konstytucją 3 Maja",
+      "bitwą pod Grunwaldem",
+      "początkiem II wojny światowej",
+      "chrztem Polski"
+     ],
+     "correct": 2,
+     "explanation": "Obrona Westerplatte zaczęła się 1 września 1939 roku."
+    },
+    {
+     "id": "his3.q18",
+     "points": 20,
+     "area": "kult",
+     "text": "„Mazurek Dąbrowskiego” powstał:",
+     "options": [
+      "w Polsce",
+      "we Francji",
+      "w Niemczech",
+      "we Włoszech"
+     ],
+     "correct": 3,
+     "explanation": "Józef Wybicki napisał go w 1797 roku we Włoszech."
+    },
+    {
+     "id": "his3.q19",
+     "points": 20,
+     "area": "kult",
+     "text": "Pierwszą stolicą Polski było według tradycji:",
+     "options": [
+      "Wrocław",
+      "Gniezno",
+      "Warszawa",
+      "Kraków"
+     ],
+     "correct": 1,
+     "explanation": "Potem stolicą był Kraków, a później Warszawa."
+    },
+    {
+     "id": "his3.q20",
+     "points": 20,
+     "area": "kult",
+     "text": "Ile lat minęło od Konstytucji 3 Maja (1791) do odzyskania niepodległości (1918)?",
+     "options": [
+      "117",
+      "127",
+      "137",
+      "227"
+     ],
+     "correct": 1,
+     "explanation": "1918 − 1791 = 127."
+    },
+    {
+     "id": "his3.q21",
+     "points": 20,
+     "area": "kult",
+     "text": "Kim był Kazimierz Pułaski?",
+     "options": [
+      "astronomem",
+      "polskim bohaterem walk o niepodległość USA",
+      "królem Polski",
+      "malarzem"
+     ],
+     "correct": 1,
+     "explanation": "Pułaski walczył w Ameryce i jest tam bardzo szanowany."
+    }
+   ]
+  },
+  {
+   "id": "prz1",
+   "name": "Przyroda 1",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "prz1.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Które zwierzę jest płazem?",
+     "options": [
+      "jaszczurka",
+      "żółw",
+      "żaba",
+      "wąż"
+     ],
+     "correct": 2,
+     "explanation": "Żaba to płaz, a jaszczurka, wąż i żółw to gady."
+    },
+    {
+     "id": "prz1.q2",
+     "points": 10,
+     "area": "prz",
+     "text": "Woda zamarza w temperaturze:",
+     "options": [
+      "−50°C",
+      "0°C",
+      "10°C",
+      "100°C"
+     ],
+     "correct": 1,
+     "explanation": "W 0°C woda zamienia się w lód."
+    },
+    {
+     "id": "prz1.q3",
+     "points": 10,
+     "area": "prz",
+     "text": "Które drzewo jest iglaste?",
+     "options": [
+      "sosna",
+      "brzoza",
+      "dąb",
+      "klon"
+     ],
+     "correct": 0,
+     "explanation": "Sosna ma igły i szyszki."
+    },
+    {
+     "id": "prz1.q4",
+     "points": 10,
+     "area": "prz",
+     "text": "Owocem dębu jest:",
+     "options": [
+      "szyszka",
+      "kasztan",
+      "orzech",
+      "żołądź"
+     ],
+     "correct": 3,
+     "explanation": "Na dębie rosną żołędzie."
+    },
+    {
+     "id": "prz1.q5",
+     "points": 10,
+     "area": "prz",
+     "text": "Gwiazda najbliższa Ziemi to:",
+     "options": [
+      "Słońce",
+      "Księżyc",
+      "Gwiazda Polarna",
+      "Mars"
+     ],
+     "correct": 0,
+     "explanation": "Słońce jest gwiazdą. Księżyc i Mars nie są gwiazdami."
+    },
+    {
+     "id": "prz1.q6",
+     "points": 10,
+     "area": "prz",
+     "text": "Które zwierzę jest roślinożerne?",
+     "options": [
+      "sarna",
+      "lis",
+      "sowa",
+      "wilk"
+     ],
+     "correct": 0,
+     "explanation": "Sarna je trawę, liście i pędy."
+    },
+    {
+     "id": "prz1.q7",
+     "points": 10,
+     "area": "prz",
+     "text": "Którym narządem oddychamy?",
+     "options": [
+      "płucami",
+      "wątrobą",
+      "żołądkiem",
+      "nerkami"
+     ],
+     "correct": 0,
+     "explanation": "Powietrze trafia do płuc."
+    },
+    {
+     "id": "prz1.q8",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę jest gadem?",
+     "options": [
+      "ropucha",
+      "traszka",
+      "jaszczurka",
+      "żaba"
+     ],
+     "correct": 2,
+     "explanation": "Jaszczurka to gad. Żaba, traszka i ropucha to płazy."
+    },
+    {
+     "id": "prz1.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Który ptak zostaje w Polsce na zimę?",
+     "options": [
+      "kukułka",
+      "jaskółka",
+      "sikora",
+      "bocian"
+     ],
+     "correct": 2,
+     "explanation": "Sikory zimują u nas. Pozostałe ptaki odlatują."
+    },
+    {
+     "id": "prz1.q10",
+     "points": 15,
+     "area": "prz",
+     "text": "Jak nazywa się zamiana wody w parę wodną?",
+     "options": [
+      "topnienie",
+      "krzepnięcie",
+      "parowanie",
+      "zamarzanie"
+     ],
+     "correct": 2,
+     "explanation": "Woda paruje, na przykład gdy schnie pranie."
+    },
+    {
+     "id": "prz1.q11",
+     "points": 15,
+     "area": "prz",
+     "text": "Kręgowce to zwierzęta, które mają:",
+     "options": [
+      "kręgosłup",
+      "czułki",
+      "muszlę",
+      "skrzydła"
+     ],
+     "correct": 0,
+     "explanation": "Kręgowce mają kręgosłup: ryby, płazy, gady, ptaki i ssaki."
+    },
+    {
+     "id": "prz1.q12",
+     "points": 15,
+     "area": "prz",
+     "text": "Która planeta jest najbliżej Słońca?",
+     "options": [
+      "Ziemia",
+      "Wenus",
+      "Mars",
+      "Merkury"
+     ],
+     "correct": 3,
+     "explanation": "Kolejność od Słońca: Merkury, Wenus, Ziemia, Mars…"
+    },
+    {
+     "id": "prz1.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę jest bezkręgowcem?",
+     "options": [
+      "dżdżownica",
+      "żaba",
+      "karp",
+      "wróbel"
+     ],
+     "correct": 0,
+     "explanation": "Dżdżownica nie ma kręgosłupa."
+    },
+    {
+     "id": "prz1.q14",
+     "points": 15,
+     "area": "prz",
+     "text": "Ziemia okrąża Słońce w ciągu:",
+     "options": [
+      "1 roku",
+      "1 doby",
+      "1 miesiąca",
+      "1 tygodnia"
+     ],
+     "correct": 0,
+     "explanation": "Pełne okrążenie Słońca trwa rok."
+    },
+    {
+     "id": "prz1.q15",
+     "points": 20,
+     "area": "prz",
+     "text": "Jak rozwija się motyl?",
+     "options": [
+      "jajo, kijanka, poczwarka, motyl",
+      "jajo, gąsienica, poczwarka, motyl",
+      "gąsienica, jajo, poczwarka, motyl",
+      "jajo, poczwarka, gąsienica, motyl"
+     ],
+     "correct": 1,
+     "explanation": "Najpierw jajo, z niego gąsienica, która zamienia się w poczwarkę, a z niej wychodzi motyl."
+    },
+    {
+     "id": "prz1.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Dzień i noc są dlatego, że Ziemia:",
+     "options": [
+      "obraca się wokół własnej osi",
+      "krąży wokół Słońca",
+      "krąży wokół Księżyca",
+      "stoi w miejscu"
+     ],
+     "correct": 0,
+     "explanation": "Ziemia obraca się raz na dobę, więc raz jesteśmy po stronie Słońca, a raz w cieniu."
+    },
+    {
+     "id": "prz1.q17",
+     "points": 20,
+     "area": "prz",
+     "text": "Największe zwierzę na Ziemi to:",
+     "options": [
+      "płetwal błękitny",
+      "żyrafa",
+      "słoń afrykański",
+      "rekin wielorybi"
+     ],
+     "correct": 0,
+     "explanation": "Płetwal błękitny to wieloryb dłuższy niż autobus."
+    },
+    {
+     "id": "prz1.q18",
+     "points": 20,
+     "area": "prz",
+     "text": "Żubry w Polsce można spotkać przede wszystkim:",
+     "options": [
+      "w Sudetach",
+      "w Tatrach",
+      "na Helu",
+      "w Puszczy Białowieskiej"
+     ],
+     "correct": 3,
+     "explanation": "Puszcza Białowieska to najbardziej znana ostoja żubrów."
+    },
+    {
+     "id": "prz1.q19",
+     "points": 20,
+     "area": "prz",
+     "text": "Czym głównie żywi się kret?",
+     "options": [
+      "korzeniami marchwi",
+      "nasionami",
+      "grzybami",
+      "dżdżownicami i owadami"
+     ],
+     "correct": 3,
+     "explanation": "Kret jest owadożerny i szuka pod ziemią dżdżownic."
+    },
+    {
+     "id": "prz1.q20",
+     "points": 20,
+     "area": "prz",
+     "text": "Jak nazywa się proces, w którym rośliny wytwarzają tlen i pokarm dzięki światłu?",
+     "options": [
+      "kwitnienie",
+      "fotosynteza",
+      "zapylanie",
+      "parowanie"
+     ],
+     "correct": 1,
+     "explanation": "Fotosynteza zachodzi w zielonych liściach."
+    },
+    {
+     "id": "prz1.q21",
+     "points": 20,
+     "area": "prz",
+     "text": "Ile skrzydeł ma pszczoła?",
+     "options": [
+      "2",
+      "4",
+      "6",
+      "8"
+     ],
+     "correct": 1,
+     "explanation": "Pszczoła ma dwie pary skrzydeł, czyli 4."
+    }
+   ]
+  },
+  {
+   "id": "prz2",
+   "name": "Przyroda 2",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "prz2.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Ssaki karmią swoje młode:",
+     "options": [
+      "owadami",
+      "mlekiem",
+      "nasionami",
+      "miodem"
+     ],
+     "correct": 1,
+     "explanation": "Dlatego nazywamy je ssakami."
+    },
+    {
+     "id": "prz2.q2",
+     "points": 10,
+     "area": "prz",
+     "text": "Które zwierzę jest drapieżnikiem?",
+     "options": [
+      "zając",
+      "wilk",
+      "krowa",
+      "sarna"
+     ],
+     "correct": 1,
+     "explanation": "Wilk poluje na inne zwierzęta."
+    },
+    {
+     "id": "prz2.q3",
+     "points": 10,
+     "area": "prz",
+     "text": "Z kwiatu rośliny powstaje:",
+     "options": [
+      "liść",
+      "korzeń",
+      "łodyga",
+      "owoc"
+     ],
+     "correct": 3,
+     "explanation": "Z zapylonego kwiatu rozwija się owoc z nasionami."
+    },
+    {
+     "id": "prz2.q4",
+     "points": 10,
+     "area": "prz",
+     "text": "Chmury powstają z:",
+     "options": [
+      "kurzu",
+      "dymu",
+      "pary wodnej",
+      "piasku"
+     ],
+     "correct": 2,
+     "explanation": "Para wodna ochładza się i tworzy kropelki."
+    },
+    {
+     "id": "prz2.q5",
+     "points": 10,
+     "area": "prz",
+     "text": "Lód to woda w stanie:",
+     "options": [
+      "gazowym",
+      "mieszanym",
+      "stałym",
+      "ciekłym"
+     ],
+     "correct": 2,
+     "explanation": "Lód jest twardy, ma stały kształt."
+    },
+    {
+     "id": "prz2.q6",
+     "points": 10,
+     "area": "prz",
+     "text": "Kret, jeż i nietoperz jedzą głównie:",
+     "options": [
+      "trawę",
+      "owoce",
+      "ryby",
+      "owady"
+     ],
+     "correct": 3,
+     "explanation": "To zwierzęta owadożerne."
+    },
+    {
+     "id": "prz2.q7",
+     "points": 10,
+     "area": "prz",
+     "text": "Szkielet człowieka składa się z:",
+     "options": [
+      "mięśni",
+      "skóry",
+      "kości",
+      "włosów"
+     ],
+     "correct": 2,
+     "explanation": "Szkielet to wszystkie nasze kości."
+    },
+    {
+     "id": "prz2.q8",
+     "points": 15,
+     "area": "prz",
+     "text": "Biedronka to:",
+     "options": [
+      "płaz",
+      "ślimak",
+      "owad",
+      "pająk"
+     ],
+     "correct": 2,
+     "explanation": "Biedronka ma 6 nóg, jak każdy owad."
+    },
+    {
+     "id": "prz2.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Tęcza powstaje, gdy:",
+     "options": [
+      "jest ciemna noc",
+      "pada gęsty śnieg",
+      "światło słońca przechodzi przez krople deszczu",
+      "wieje silny wiatr"
+     ],
+     "correct": 2,
+     "explanation": "Krople rozszczepiają światło na kolory."
+    },
+    {
+     "id": "prz2.q10",
+     "points": 15,
+     "area": "prz",
+     "text": "Czym żywi się bocian?",
+     "options": [
+      "trawą",
+      "nasionami",
+      "owocami",
+      "m.in. żabami"
+     ],
+     "correct": 3,
+     "explanation": "Bociany jedzą żaby, myszy i owady."
+    },
+    {
+     "id": "prz2.q11",
+     "points": 15,
+     "area": "prz",
+     "text": "Najbliżej Ziemi krąży:",
+     "options": [
+      "Księżyc",
+      "Wenus",
+      "Słońce",
+      "Mars"
+     ],
+     "correct": 0,
+     "explanation": "Księżyc to naturalny satelita Ziemi."
+    },
+    {
+     "id": "prz2.q12",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę oddycha skrzelami?",
+     "options": [
+      "foka",
+      "delfin",
+      "wieloryb",
+      "szczupak"
+     ],
+     "correct": 3,
+     "explanation": "Szczupak to ryba. Delfin, foka i wieloryb to ssaki, które oddychają płucami."
+    },
+    {
+     "id": "prz2.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Ile planet jest w Układzie Słonecznym?",
+     "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "correct": 1,
+     "explanation": "Merkury, Wenus, Ziemia, Mars, Jowisz, Saturn, Uran i Neptun."
+    },
+    {
+     "id": "prz2.q14",
+     "points": 15,
+     "area": "prz",
+     "text": "Z czego robi się papier?",
+     "options": [
+      "z drewna",
+      "z wełny",
+      "z piasku",
+      "z gliny"
+     ],
+     "correct": 0,
+     "explanation": "Papier robi się z masy z drewna."
+    },
+    {
+     "id": "prz2.q15",
+     "points": 20,
+     "area": "prz",
+     "text": "Które drzewo iglaste zrzuca igły na zimę?",
+     "options": [
+      "jodła",
+      "modrzew",
+      "sosna",
+      "świerk"
+     ],
+     "correct": 1,
+     "explanation": "Modrzew jesienią żółknie i gubi igły."
+    },
+    {
+     "id": "prz2.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Największa planeta Układu Słonecznego to:",
+     "options": [
+      "Saturn",
+      "Mars",
+      "Jowisz",
+      "Ziemia"
+     ],
+     "correct": 2,
+     "explanation": "Jowisz jest ogromny, zmieściłoby się w nim ponad 1000 Ziem."
+    },
+    {
+     "id": "prz2.q17",
+     "points": 20,
+     "area": "prz",
+     "text": "Pszczoły zapylają kwiaty, przenosząc:",
+     "options": [
+      "nasiona",
+      "liście",
+      "pyłek",
+      "wodę"
+     ],
+     "correct": 2,
+     "explanation": "Pyłek przyczepia się do pszczoły."
+    },
+    {
+     "id": "prz2.q18",
+     "points": 20,
+     "area": "prz",
+     "text": "Ile serc ma ośmiornica?",
+     "options": [
+      "1",
+      "2",
+      "3",
+      "8"
+     ],
+     "correct": 2,
+     "explanation": "Ośmiornica ma 3 serca."
+    },
+    {
+     "id": "prz2.q19",
+     "points": 20,
+     "area": "prz",
+     "text": "Woda w przyrodzie paruje, tworzy chmury, a potem:",
+     "options": [
+      "spada jako deszcz lub śnieg",
+      "znika na zawsze",
+      "zamienia się w piasek",
+      "zamienia się w powietrze"
+     ],
+     "correct": 0,
+     "explanation": "Tak krąży woda w przyrodzie."
+    },
+    {
+     "id": "prz2.q20",
+     "points": 20,
+     "area": "prz",
+     "text": "Które zwierzę zmienia kolor skóry?",
+     "options": [
+      "żyrafa",
+      "słoń",
+      "kameleon",
+      "zebra"
+     ],
+     "correct": 2,
+     "explanation": "Kameleon zmienia kolor m.in. w zależności od nastroju i temperatury."
+    },
+    {
+     "id": "prz2.q21",
+     "points": 20,
+     "area": "prz",
+     "text": "Do jakiej grupy zwierząt należy wieloryb?",
+     "options": [
+      "do ryb",
+      "do gadów",
+      "do płazów",
+      "do ssaków"
+     ],
+     "correct": 3,
+     "explanation": "Wieloryb oddycha płucami i karmi młode mlekiem."
+    }
+   ]
+  },
+  {
+   "id": "prz3",
+   "name": "Przyroda 3",
+   "group": "topic",
+   "grade": 3,
+   "questions": [
+    {
+     "id": "prz3.q1",
+     "points": 10,
+     "area": "prz",
+     "text": "Które zwierzę śpi w dzień, a poluje w nocy?",
+     "options": [
+      "kura",
+      "wróbel",
+      "sowa",
+      "krowa"
+     ],
+     "correct": 2,
+     "explanation": "Sowa dobrze widzi w ciemności."
+    },
+    {
+     "id": "prz3.q2",
+     "points": 10,
+     "area": "prz",
+     "text": "Dlaczego wiele ptaków jesienią odlatuje?",
+     "options": [
+      "brakuje im pożywienia",
+      "nudzi im się",
+      "uciekają przed ludźmi",
+      "chcą zwiedzać świat"
+     ],
+     "correct": 0,
+     "explanation": "Zimą trudno znaleźć owady i robaki."
+    },
+    {
+     "id": "prz3.q3",
+     "points": 10,
+     "area": "prz",
+     "text": "Który owoc rośnie na krzaku?",
+     "options": [
+      "śliwka",
+      "porzeczka",
+      "jabłko",
+      "gruszka"
+     ],
+     "correct": 1,
+     "explanation": "Porzeczki rosną na krzewach."
+    },
+    {
+     "id": "prz3.q4",
+     "points": 10,
+     "area": "prz",
+     "text": "W jakiej temperaturze wrze woda?",
+     "options": [
+      "0°C",
+      "50°C",
+      "100°C",
+      "200°C"
+     ],
+     "correct": 2,
+     "explanation": "Woda wrze w 100°C."
+    },
+    {
+     "id": "prz3.q5",
+     "points": 10,
+     "area": "prz",
+     "text": "Do oddychania człowiek potrzebuje:",
+     "options": [
+      "soli",
+      "tlenu",
+      "cukru",
+      "piasku"
+     ],
+     "correct": 1,
+     "explanation": "Tlen jest w powietrzu."
+    },
+    {
+     "id": "prz3.q6",
+     "points": 10,
+     "area": "prz",
+     "text": "Który grzyb jest trujący?",
+     "options": [
+      "muchomor sromotnikowy",
+      "borowik",
+      "maślak",
+      "kurka"
+     ],
+     "correct": 0,
+     "explanation": "Muchomor sromotnikowy jest śmiertelnie trujący. Nie zbieraj grzybów bez dorosłego."
+    },
+    {
+     "id": "prz3.q7",
+     "points": 10,
+     "area": "prz",
+     "text": "Ząb, który wyrasta po zębie mlecznym, to ząb:",
+     "options": [
+      "drewniany",
+      "sztuczny",
+      "stały",
+      "kolejny mleczny"
+     ],
+     "correct": 2,
+     "explanation": "Zęby stałe mają nam służyć całe życie."
+    },
+    {
+     "id": "prz3.q8",
+     "points": 15,
+     "area": "prz",
+     "text": "Mrówki mieszkają w:",
+     "options": [
+      "dziupli",
+      "mrowisku",
+      "norze",
+      "ulu"
+     ],
+     "correct": 1,
+     "explanation": "Mrowisko to dom mrówek."
+    },
+    {
+     "id": "prz3.q9",
+     "points": 15,
+     "area": "prz",
+     "text": "Ul to dom:",
+     "options": [
+      "kretów",
+      "bobrów",
+      "mrówek",
+      "pszczół"
+     ],
+     "correct": 3,
+     "explanation": "W ulu pszczoły robią miód."
+    },
+    {
+     "id": "prz3.q10",
+     "points": 15,
+     "area": "prz",
+     "text": "Bóbr buduje:",
+     "options": [
+      "gniazda na drzewach",
+      "mrowiska",
+      "tamy na rzekach",
+      "ule"
+     ],
+     "correct": 2,
+     "explanation": "Bobry ścinają drzewa i budują tamy."
+    },
+    {
+     "id": "prz3.q11",
+     "points": 15,
+     "area": "prz",
+     "text": "Które zwierzę nosi młode w torbie?",
+     "options": [
+      "zając",
+      "kangur",
+      "lis",
+      "wiewiórka"
+     ],
+     "correct": 1,
+     "explanation": "Kangur to torbacz."
+    },
+    {
+     "id": "prz3.q12",
+     "points": 15,
+     "area": "prz",
+     "text": "Krew krąży w naszym ciele dzięki pracy:",
+     "options": [
+      "serca",
+      "żołądka",
+      "mózgu",
+      "płuc"
+     ],
+     "correct": 0,
+     "explanation": "Serce pompuje krew."
+    },
+    {
+     "id": "prz3.q13",
+     "points": 15,
+     "area": "prz",
+     "text": "Zaćmienie Słońca następuje, gdy Słońce zasłoni:",
+     "options": [
+      "kometa",
+      "Mars",
+      "Księżyc",
+      "Ziemia"
+     ],
+     "correct": 2,
+     "explanation": "Księżyc staje między Ziemią a Słońcem."
+    },
+    {
+     "id": "prz3.q14",
+     "points": 15,
+     "area": "prz",
+     "text": "Która roślina jest w Polsce pod ochroną?",
+     "options": [
+      "koniczyna",
+      "szarotka",
+      "pokrzywa",
+      "mniszek lekarski"
+     ],
+     "correct": 1,
+     "explanation": "Szarotka rośnie w Tatrach i nie wolno jej zrywać."
+    },
+    {
+     "id": "prz3.q15",
+     "points": 20,
+     "area": "prz",
+     "text": "Najszybsze zwierzę lądowe to:",
+     "options": [
+      "gepard",
+      "lew",
+      "koń",
+      "struś"
+     ],
+     "correct": 0,
+     "explanation": "Gepard biega szybciej niż 100 km/h."
+    },
+    {
+     "id": "prz3.q16",
+     "points": 20,
+     "area": "prz",
+     "text": "Ile mniej więcej trwa ciąża słonicy?",
+     "options": [
+      "5 lat",
+      "prawie 2 lata",
+      "1 miesiąc",
+      "9 miesięcy"
+     ],
+     "correct": 1,
+     "explanation": "Słonica nosi młode około 22 miesięcy."
+    },
+    {
+     "id": "prz3.q17",
+     "points": 20,
+     "area": "prz",
+     "text": "Która planeta jest nazywana Czerwoną Planetą?",
+     "options": [
+      "Jowisz",
+      "Mars",
+      "Wenus",
+      "Saturn"
+     ],
+     "correct": 1,
+     "explanation": "Mars ma rdzawoczerwoną powierzchnię."
+    },
+    {
+     "id": "prz3.q18",
+     "points": 20,
+     "area": "prz",
+     "text": "Ile mniej więcej trwa okrążenie Ziemi przez Księżyc?",
+     "options": [
+      "1 dzień",
+      "1 rok",
+      "1 tydzień",
+      "około miesiąca"
+     ],
+     "correct": 3,
+     "explanation": "Księżyc okrąża Ziemię w około 27 dni."
+    },
+    {
+     "id": "prz3.q19",
+     "points": 20,
+     "area": "prz",
+     "text": "Czym oddychają kijanki?",
+     "options": [
+      "skrzelami",
+      "przez dziób",
+      "nie oddychają",
+      "płucami"
+     ],
+     "correct": 0,
+     "explanation": "Kijanki żyją w wodzie i mają skrzela."
+    },
+    {
+     "id": "prz3.q20",
+     "points": 20,
+     "area": "prz",
+     "text": "Które zwierzę jest najbliżej spokrewnione z człowiekiem?",
+     "options": [
+      "pies",
+      "szympans",
+      "delfin",
+      "papuga"
+     ],
+     "correct": 1,
+     "explanation": "Szympans to małpa człekokształtna."
+    },
+    {
+     "id": "prz3.q21",
+     "points": 20,
+     "area": "prz",
+     "text": "Dlaczego latem jest cieplej niż zimą?",
+     "options": [
+      "promienie Słońca padają bardziej pionowo, a dzień jest dłuższy",
+      "Księżyc grzeje mocniej",
+      "Słońce świeci mocniej",
+      "Ziemia jest wtedy bliżej Słońca"
+     ],
+     "correct": 0,
+     "explanation": "Latem Słońce jest wyżej na niebie. Ziemia jest najbliżej Słońca w styczniu."
+    }
+   ]
+  }
+ ]
+}

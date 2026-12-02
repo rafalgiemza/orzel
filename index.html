@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Testy próbne przed konkursem Orzeł Edukacji Wczesnoszkolnej – klasy 2 i 3.">
+  <title>Testy próbne – Orzeł</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23ffd23f'/%3E%3Cpath d='M14 34c6-10 14-14 18-14s12 4 18 14c-6-3-11-3-14-1l-4 9-4-9c-3-2-8-2-14 1z' fill='%23d7263d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true">
+      <circle cx="32" cy="32" r="30" fill="#ffd23f"/>
+      <path d="M14 34c6-10 14-14 18-14s12 4 18 14c-6-3-11-3-14-1l-4 9-4-9c-3-2-8-2-14 1z" fill="#d7263d"/>
+      <circle cx="32" cy="22" r="6" fill="#d7263d"/><path d="M36 22l5 2-5 1z" fill="#3a2a00"/>
+      <circle cx="33.5" cy="21" r="1.2" fill="#fff"/>
+    </svg>
+    <div><h1>Testy próbne</h1><p class="sub">Klikaj odpowiedzi. Na końcu zobaczysz swój wynik.</p></div>
+  </header>
+
+  <section id="home">
+    <button class="toggle" id="mode" aria-pressed="true"><span class="sw"><i></i></span><span><b>Podpowiedzi w trakcie testu</b><span class="sub" id="modetxt"></span></span></button>
+    <h2 class="sect">Testy ogólne – klasa 2</h2>
+    <div class="grid" id="tests"></div>
+    <p class="sub" style="margin-top:18px">Testy 7–10 mają proporcje tematów najbliższe prawdziwemu konkursowi. Każdy test ma 21 zadań: 7 za 10 pkt, 7 za 15 pkt i 7 za 20 pkt. Najwięcej można zdobyć 315 pkt.</p>
+    <h2 class="sect">Testy tematyczne – klasa 3</h2>
+    <p class="sub" style="margin:0 0 14px">Poziom konkursowy: trochę trudniej niż w szkole. Też 21 zadań i 315 pkt.</p>
+    <div class="grid" id="topics"></div>
+    <div class="card prog">
+      <p class="msg" id="donetxt"></p>
+      <div class="bar"><i id="donebar"></i></div>
+      <button class="btn main" id="abtn">Analiza</button>
+    </div>
+  </section>
+
+  <section id="analysis" class="hide">
+    <div class="card">
+      <h2 style="font-size:30px">Analiza wyników</h2>
+      <p class="sub" id="anote"></p>
+      <table class="at"><thead><tr><th>Obszar</th><th class="num">Wynik</th><th></th><th class="num">Dobrze</th></tr></thead><tbody id="atable"></tbody></table>
+      <p class="msg" id="aweak" style="margin-top:16px"></p>
+      <div class="nav">
+        <button class="btn main" id="acopy">Kopiuj wynik</button>
+        <button class="btn" id="aback">Wróć do testów</button>
+        <button class="btn" id="aclear">Wyczyść wyniki</button>
+      </div>
+      <p class="sub" id="copymsg"></p>
+      <textarea id="copytxt" class="hide" rows="11" style="width:100%;font:15px Nunito;margin-top:8px"></textarea>
+    </div>
+  </section>
+
+  <section id="quiz" class="hide">
+    <div class="card">
+      <div class="top"><span class="pill" id="pts"></span><span class="count" id="cnt"></span></div>
+      <div class="bar"><i id="prog"></i></div>
+      <p class="q" id="qtext"></p>
+      <div class="words" id="words"></div>
+      <div class="opts" id="opts"></div>
+      <div class="hint hide" id="hint" aria-live="polite"></div>
+      <div class="nav">
+        <button class="btn" id="prev">← Wstecz</button>
+        <button class="btn main" id="next">Dalej →</button>
+      </div>
+      <div class="dots" id="dots" aria-label="Przejdź do zadania"></div>
+    </div>
+    <p style="margin-top:16px"><button class="btn" id="quit">Wróć do listy testów</button></p>
+  </section>
+
+  <section id="result" class="hide">
+    <div class="card">
+      <div class="score">
+        <h2 id="rtitle" style="font-size:28px"></h2>
+        <div class="big" id="rpts"></div>
+        <p class="sub" id="rmax"></p>
+        <p class="msg" id="rmsg"></p>
+      </div>
+      <div class="stats" id="rstats"></div>
+      <div class="nav">
+        <button class="btn main" id="again">Spróbuj jeszcze raz</button>
+        <button class="btn" id="home2">Inny test</button>
+      </div>
+      <h2 style="font-size:24px;margin-top:26px">Sprawdź swoje odpowiedzi</h2>
+      <ol class="rev" id="rev"></ol>
+    </div>
+  </section>
+</div>
+
+<div class="modal hide" id="modal"><div class="card">
+  <p class="msg" id="mtext"></p>
+  <div class="nav" style="justify-content:center">
+    <button class="btn" id="mno">Wracam</button>
+    <button class="btn main" id="myes">OK</button>
+  </div>
+</div></div>
+
+
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
